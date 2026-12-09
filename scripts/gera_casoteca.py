@@ -24,6 +24,7 @@ COLUNAS = [
     ("orgao", "Órgão"), ("classe", "Classe"), ("data_decisao", "Data da decisão"),
     ("fonte", "Fonte"), ("link_fonte", "Link da fonte"), ("levantamento", "Levantamento"),
     ("verificacao", "Verificação"), ("pendencias", "Pendências"),
+    ("pecas", "Peças (íntegras em textos/)"),
 ]
 
 
@@ -77,7 +78,7 @@ def main():
     with open(RAIZ / "indice.csv", "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["id", "grupo", "eixo", "tipo_problema", "processo", "orgao", "data_decisao",
-                    "topicos_curso", "verificacao", "ficha", "link_fonte"])
+                    "topicos_curso", "verificacao", "ficha", "link_fonte", "pecas"])
         for grupo, lista in (("casoteca", casos), ("reserva", reserva)):
             for c in lista:
                 arq = nome_ficha(c)
@@ -85,7 +86,7 @@ def main():
                 w.writerow([c["id"], grupo, c["eixo"], c["tipo_problema"], c["processo"], c["orgao"],
                             c["data_decisao"], c["topicos_curso"],
                             "não verificado" if c["verificacao"].startswith("NÃO") else "conferido",
-                            f"fichas/{arq}", c["link_fonte"]])
+                            f"fichas/{arq}", c["link_fonte"], c.get("pecas", "")])
     print(f"{len(casos)} fichas, {len(reserva)} de reserva")
 
 

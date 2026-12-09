@@ -1,0 +1,588 @@
+(Gerada automaticamente pelo sistema.)
+      
+      Documento 1
+      
+      Tipo documento: 
+      ACÓRDÃO
+      
+      Evento: 
+      JUNTADA - DOCUMENTO - ACÓRDÃO
+      
+      Data: 
+      01/10/2026 16:55:24
+      
+      Usuário.: 
+      1170 - PÉRICLES AURÉLIO LIMA DE QUEIROZ - MAGISTRADO.
+      
+      Processo: 
+      7000429-44.2026.7.00.0000
+      
+      Sequência Evento: 
+      32
+      Processo 7000429-44.2026.7.00.0000/STM, Evento 32, ACOR1, Página 1
+      an
+      
+      Eis
+      Gs A FEEERTNA DO ao
+      
+      Crer E Eee
+      Poder Judiciário
+      SUPERIOR TRIBUNAL MILITAR
+      
+      EMBARGOS DE DECLARAÇÃO CRIMINAL Nº 7000429-44.2026.7.00.0000/DF
+      
+      RELATOR: MINISTRO PÉRICLES AURÉLIO LIMA DE QUEIROZ
+      
+      EMBARGANTE: CLAUDIO ALDO FERREIRA
+      ADVOGADO(A): WILLIAM BARBOSA PIMENTEL DA SILVA (OAB SP426170)
+      
+      EMBARGANTE: ALTONIEL SALVADOR DOS SANTOS
+      ADVOGADO(A): MARIO ROSSI VALE (OAB SP322847)
+      
+      EMBARGADO(A): MINISTÉRIO PÚBLICO MILITAR
+      
+      EMENTA
+      
+      DIREITO PROCESSUAL PENAL MILITAR E DIREITO PENAL MILITAR. EMBARGOS DE
+      DECLARAÇÃO EM APELAÇÃO CRIMINAL. COMÉRCIO ILEGAL DE ARMA DE FOGO DE USO
+      RESTRITO. COMPETÊNCIA DA JUSTIÇA MILITAR DA UNIÃO (JMU). CISÃO PROCESSUAL.
+      CADEIA DE CUSTÓDIA DIGITAL E PROVA PERICIAL. EMBARGOS DO PRIMEIRO
+      EMBARGANTE REJEITADOS. EMBARGOS DO SEGUNDO EMBARGANTE PARCIALMENTE
+      PROVIDOS APENAS PARA A INTEGRAÇÃO DA FUNDAMENTAÇÃO, SEM EFEITOS
+      INFRINGENTES.
+      
+      1. Embargos de Declaração opostos por dois civis contra Acórdão do Tribunal Pleno que, por
+      unanimidade, rejeitou as preliminares e negou provimento aos seus Recursos de Apelação Criminal e
+      manteve a condenação de ambos pela prática do crime do art. 17, § 1º, c/c o art. 19, da Lei
+      10.826/2003, às penas individuais de 18 anos de reclusão e 360 dias-multa. Os fatos versam sobre a
+      participação dos Réus no comércio clandestino de metralhadoras de elevado poder destrutivo
+      subtraídas do Arsenal de Guerra de São Paulo. O primeiro Embargante suscita preliminar de
+      incompetência da JMU, nulidades por cisão processual, quebra da cadeia de custódia e fragilidade de
+      perícia fonética, além de vícios na dosimetria. O segundo Embargante alega omissão quanto à falta de
+      individualização da pena em relação ao Corréu e bis in idem na dosimetria.
+      
+      2. As questões em discussão consistem em: i. definir se a JMU detém competência para processar e
+      julgar civil por conduta que atenta contra o patrimônio sob Administração Militar; ii. estabelecer se a
+      cisão processual decorrente de processo com réus presos atende à celeridade e ao devido processo
+      legal; iii. determinar se a alegação genérica de manipulação de prova digital por inteligência artificial
+      invalida laudo pericial oficial sem demonstração de vício concreto; iv. verificar a idoneidade da utilização
+      de prova emprestada submetida ao contraditório diferido; v. delimitar se a conduta praticada por civil
+      que inspeciona e embala armamento subtraído de depósito militar caracteriza o delito do art. 17, § 1º,
+      da Lei 10.826/2003; vi. definir se a fixação da mesma sanção penal ao corréu ofende o princípio da
+      individualização da pena quando fundamentada na gravidade concreta da conduta do agente; vii.
+      estabelecer se a valoração negativa do calibre do armamento na pena-base cumulada com a causa de
+      aumento do art. 19 da Lei 10.826/2003 configura bis in idem.
+      
+      3. O art. 9º, inciso III, alínea "a", do Código Penal Militar atrai a competência da JMU quando a conduta
+      do civil atenta diretamente contra patrimônio e bens sob Administração Militar.
+      
+      4. A separação dos processos fundamenta-se no art. 106 do Código de Processo Penal Militar para
+      assegurar a razoável duração do processo e evitar tumulto processual diante da existência de réus
+      presos.
+      
+      5. A arguição de manipulação digital exige a comprovação de vício real e concreto no arquivo periciado,
+      e cabe à Defesa o ônus de ilidir a autenticidade respaldada por laudos e órgãos periciais oficiais.
+      
+      6. A prova emprestada, obtida mediante prévia autorização judicial e submetida ao contraditório
+      diferido, atende às garantias constitucionais da ampla defesa.
+      
+      7. O crime de comércio ilegal de arma de fogo de uso restrito constitui tipo misto alternativo e delito de
+      perigo abstrato, cuja consumação abrange ações logísticas de intermediação, recebimento e ocultação
+      de armamento.
+      Processo 7000429-44.2026.7.00.0000/STM, Evento 32, ACOR1, Página 2
+      
+      8. A imposição de reprimenda idêntica a corréu atende ao princípio da individualização da pena quando
+      a conduta própria do agente apresenta gravidade concreta e reprovabilidade autônoma suficientes para
+      atingir o patamar máximo cominado.
+      
+      9. A valoração das características concretas de metralhadoras de guerra na pena-base não se
+      confunde com a aplicação abstrata da causa de aumento prevista para armas de uso restrito no art. 19
+      da Lei 10.826/2003, o que afasta o alegado bis in idem.
+      
+      10. Embargos do primeiro Embargante não providos. Embargos do segundo Embargante providos em
+      parte, sem efeitos infringentes.
+      
+      ACÓRDÃO
+      
+      Vistos, relatados e discutidos estes autos, acordam os ministros do Superior Tribunal Militar, em sessão
+      de julgamento, sob a presidência da Ministra MARIA ELIZABETH GUIMARÃES TEIXEIRA ROCHA, na
+      conformidade do Extrato da Ata do Julgamento, por unanimidade, em rejeitar os Embargos de Declaração opostos
+      por CLÁUDIO ALDO FERREIRA e acolher parcialmente aqueles opostos por ALTONIEL SALVADOR ALMEIDA,
+      com efeito estritamente integrativo, para somente suprir a omissão referente à individualização da pena em relação
+      ao corréu e sanar a contradição no que tange à inexistência de "bis in idem" na dosimetria, nos termos da
+      fundamentação, sem atribuição de efeitos infringentes e com a manutenção integral do Acórdão proferido nos autos
+      da Ação Penal nº 7000284-93.2024.7.02.0002/SP. O Ministro GUIDO AMIN NAVES encontra-se em gozo de férias.
+      Presidência da Ministra MARIA ELIZABETH GUIMARÃES TEIXEIRA ROCHA. Presente o Subprocurador-Geral da
+      Justiça Militar, Dr. Osmar Machado Fernandes.
+      
+      Brasília, 24 de setembro de 2026.
+      
+      RELATÓRIO
+      
+      Cuidam-se de Embargos de Declaração opostos por Cláudio Aldo Ferreira e Altoniel Salvador
+      Almeida, civis, contra o Acórdão proferido por este Tribunal Pleno nos autos da Apelação Criminal 7000284-
+      93.2024.7.02.0002/SP (Evento 112 da AP). No julgamento originário, esta Corte, por unanimidade de votos, rejeitou
+      as preliminares arguidas e, no mérito, negou provimento a ambos os Apelos defensivos, para manter na íntegra a
+      Sentença que os condenou como incursionados no art. 17, § 1º, c/c o art. 19, ambos da Lei 10.826/2003, às penas
+      individuais de 18 anos de reclusão, em regime inicial fechado, além de 360 dias-multa.
+      
+      O Acórdão embargado assentou que os fatos versam sobre a participação dos Acusados no comércio
+      clandestino de metralhadoras calibre.50 e 7,62 mm, subtraídas do Arsenal de Guerra de São Paulo (AGSP) no dia
+      7.9.23. Ficou consignado que a Justiça Militar da União (JMU) detém competência para julgar civis quando a
+      conduta atenta contra o patrimônio sob Administração Militar, nos termos do art. 9º, inciso III, alínea "a", do Código
+      Penal Militar (CPM). Firmou-se que a cisão processual se fundamentou no art. 106 do Código de Processo Penal
+      Militar (CPPM) para assegurar a celeridade do feito originário com Réus presos. Ademais, atestou-se a higidez da
+      prova digital e da perícia fonética oficial, bem como a perfeita correlação acusatória.
+      
+      Inconformado, o embargante Cláudio Aldo Ferreira aponta omissões, contradições e obscuridades no
+      julgado. Em suas Razões recursais, sustenta a incompetência da JMU para processar civil por fato posterior sem
+      conduta funcional direta. Aduz que o Acórdão se omitiu quanto a precedentes do Supremo Tribunal Federal (STF) e
+      da Corte Interamericana de Direitos Humanos (CIDH). Alega contradição na cisão processual pelo julgamento da
+      Ação derivada antes do núcleo principal. Alega omissões, contradições e obscuridades sobre o acesso a
+      procedimentos sigilosos, a quebra da cadeia de custódia digital, a distribuição do ônus probatório, a fragilidade da
+      perícia fonética, a falta de correlação entre Denúncia e condenação, a atipicidade do art. 17 da Lei 10.826/2003, o
+      uso inadequado de inquérito policial e a incerteza quanto à natureza da prisão.
+      
+      Por sua vez, o embargante Altoniel Salvador Almeida opôs Embargos de Declaração, nos quais alega
+      ausência de fundamentação na dosimetria da pena. Sustenta violação ao princípio da individualização da pena por
+      ter recebido a mesma sanção de 18 anos aplicada ao corréu Cláudio Aldo Ferreira, a quem atribui condutas de
+      maior gravidade. Afirma haver omissão quanto às circunstâncias judiciais da pena-base fixada no patamar máximo
+      de 12 anos. Aduz a ocorrência de bis in idem na valoração do calibre do armamento tanto para elevar a pena-base
+      quanto para incidir a majorante do art. 19 da Lei 10.826/2003, além de contradição na valoração da personalidade.
+      
+      A douta Procuradoria-Geral de Justiça Militar (PGJM), em Parecer assinado pelo Subprocurador-Geral
+      de Justiça Militar Dr. Osmar Machado Fernandes (Evento 9 destes autos ), manifestou-se, preliminarmente, pelo
+      não conhecimento dos Embargos de Declaração por ostentarem nítido caráter de rediscussão de matéria decidida.
+      No mérito, opinou pela rejeição de ambos os Aclaratórios, por entender que o Acórdão examinou de forma
+      Processo 7000429-44.2026.7.00.0000/STM, Evento 32, ACOR1, Página 3
+      
+      exauriente e motivada todas as teses defensivas:
+      
+      Resta evidenciada, portanto, a inexistência de qualquer omissão, obscuridade, ambiguidade ou contradição interna no
+      julgado. Desse modo, é nítida a intenção dos Recorrentes de transformar os Embargos de Declaração em verdadeiro
+      instrumento de reapreciação do mérito recursal, com o fito de obter nova manifestação desta Corte acerca de
+      matérias já suficientemente apreciadas e decididas de forma unânime.
+      
+      É o Relatório.
+      
+      VOTO
+      
+      1. Admissibilidade
+      
+      Os Embargos de Declaração fundamentam-se no art. 542 do CPPM, dispositivo que exige a indicação
+      explícita de ambiguidade, obscuridade, contradição ou omissão no Acórdão.
+      
+      No que tange à tempestividade, não se verifica nos autos qualquer indicativo de intempestividade, visto
+      que os Recursos foram interpostos dentro do prazo legal. Quanto à legitimidade e ao interesse recursal, os
+      Embargantes são partes sucumbentes no julgamento da Apelação, encontram-se regularmente representados por
+      Advogados constituídos e demonstram interesse na integração do julgado, na medida em que indicam, de forma
+      estruturada, os pontos que reputam omissos, contraditórios ou obscuros.
+      
+      A PGJM suscita, em sede preliminar, o não conhecimento dos Embargos de Declaração, sob a
+      alegação de que a via eleita é manifestamente incabível e de que as insurgências extrapolam os estreitos limites da
+      fundamentação vinculada do art. 542 do CPPM, a configurar mera rediscussão de mérito.
+      
+      Quanto à preliminar, todavia, esta não merece acolhimento em sede de admissibilidade. A avaliação
+      sobre a efetiva existência dos vícios de omissão, contradição, obscuridade ou ambiguidade apontados pelas
+      Defesas constitui matéria própria do exame de mérito dos aclaratórios, e não questão de conhecimento do recurso.
+      Preenchidos os pressupostos objetivos e subjetivos, impõe-se o conhecimento dos Embargos de Declaração,
+      reservando-se à análise meritória a verificação da procedência ou improcedência de cada alegação formulada pelo
+      Embargante.
+      
+      Com essas considerações, voto por rejeitar a preliminar da PGJM e por conhecer dos Embargos de
+      Declaração.
+      
+      2. Mérito
+      
+      2.1 Embargos de Declaração de Cláudio Aldo Ferreira
+      
+      No tocante ao mérito recursal, insurge-se o embargante Cláudio Aldo Ferreira contra o Acórdão que
+      negou provimento ao seu Recurso de Apelação, sustentando, em primeiro plano, a existência de omissão quanto à
+      competência material desta JMU para processar e julgar civil em tempo de paz, além de alegar contradição entre o
+      reconhecimento da conexão probatória e a afirmação de ausência de prejuízo pela cisão processual.
+      
+      Não se vislumbra qualquer omissão, contradição ou obscuridade no julgado quanto à fixação da
+      competência da JMU. O Acórdão embargado dedicou tópico específico ao enfrentamento da matéria e assentou, de
+      modo expresso e fundamentado, que a competência desta Justiça especializada decorre do art. 124 da Constituição
+      da República de 1988 (CR/88), bem como do art. 9º, inciso III, alínea "a", do CPM. Consignou-se que a jurisdição
+      castrense não se circunscreve à condição funcional de militar ostentada pelo agente, mas visa precipuamente a
+      resguardar os bens jurídicos e o patrimônio sob Administração Militar contra condutas lesivas tipificadas em lei.
+      
+      Na hipótese dos autos, a conduta imputada a Cláudio Aldo Ferreira envolveu a conferência, a
+      embalagem e a destinação clandestina de armamentos pesados de elevado poder destrutivo, consistentes em treze
+      metralhadoras calibre .50, oito metralhadoras 7,62 mm e um fuzil, todos subtraídos do AGSP. O julgado explicitou
+      que, ainda que o envolvimento do Acusado tenha se dado em momento posterior à consumação material da
+      subtração do depósito militar, a imputação acusatória demonstrou que ele detinha pleno conhecimento da
+      procedência ilícita do material bélico e de que negociava patrimônio sob Administração Militar, o que atrai a
+      incidência do art. 9º, inciso III, alínea "a", do CPM, a caracterizar crime militar por extensão.
+      
+      A alegação de que o Colegiado teria incorrido em vício de fundamentação por não realizar o cotejo
+      pormenorizado dos precedentes do STF e da CIDH não configura efetiva omissão. O Voto condutor fundamentou
+      com clareza a ratio decidendi aplicável ao caso concreto, a demonstrar que a regra constitucional do art. 124 da
+      CR/88 autoriza o julgamento de civis quando a conduta atinge diretamente o patrimônio e as Instituições Militares,
+      em total compatibilidade com a ordem constitucional. Ademais, com a edição da Lei 13.774/2018, o julgamento de
+      civis na primeira instância passou a ser exercido monocraticamente pelo Juiz Federal da Justiça Militar, de modo a
+      Processo 7000429-44.2026.7.00.0000/STM, Evento 32, ACOR1, Página 4
+      
+      garantir a observância estrita do juiz natural e do devido processo legal.
+      
+      O inconformismo do Embargante quanto à aplicação do art. 9º, inciso III, alínea "a", do CPM revela
+      pretensão de rediscutir a tese jurídica já apreciada e rechaçada por unanimidade por este Tribunal Superior,
+      desiderato para o qual os aclaratórios não se prestam. A divergência subjetiva da Defesa em relação à
+      interpretação conferida pela Corte aos preceitos legais e constitucionais não constitui lacuna ou obscuridade no
+      julgado.
+      
+      Da mesma forma, improcede a tese de contradição referente à cisão processual autorizada com
+      fundamento no art. 106, alíneas "b" e "c", do CPPM. O Acórdão embargado enfrentou a preliminar em capítulo
+      próprio, demonstrando que a separação dos feitos constituiu providência legítima, proporcional e necessária para
+      preservar a garantia da razoável duração do processo e evitar tumulto processual, haja vista o estágio avançado em
+      que já se encontrava a Ação Penal Militar (APM) 7000059-73.2024.7.02.0002/SP, na qual já haviam sido inquiridas
+      23 testemunhas e havia 5 acusados presos preventivamente.
+      
+      A existência de conexão probatória não impõe o simultaneus processus de maneira absoluta quando as
+      circunstâncias do caso concreto recomendam o desmembramento para assegurar a celeridade e a efetividade da
+      prestação jurisdicional, consoante autoriza a legislação adjetiva militar. O julgamento da Apelação interposta por
+      Cláudio Aldo Ferreira e por seu Corréu de forma autônoma não causou qualquer prejuízo à ampla defesa ou ao
+      contraditório, uma vez que a instrução processual deste feito observou todas as fases do devido processo legal, a
+      oportunizar a produção ampla de provas e a impugnação de todos os elementos acusatórios.
+      
+      A contradição que autoriza o manejo dos embargos de declaração é aquela estritamente interna,
+      verificada entre os fundamentos do próprio acórdão ou entre a fundamentação e a sua conclusão dispositiva. O
+      argumento defensivo de que a conexão reconhecida geraria incompatibilidade lógica com o julgamento separado
+      constitui insurgência quanto ao critério adotado pela Corte, e não contradição textual intrínseca ao Acórdão.
+      
+      Desse modo, ficam rechaçadas as alegações de omissão e de contradição articuladas quanto à
+      competência da JMU e à cisão processual.
+      
+      Em relação à validade das provas digitais, à cadeia de custódia dos vídeos e à idoneidade da perícia
+      fonética, sustenta o Embargante a ocorrência de omissões no Acórdão, ao aduzir que a Decisão colegiada não teria
+      esclarecido a origem dos arquivos audiovisuais, teria invertido indevidamente o ônus probatório ao aplicar o art. 296
+      do CPPM e teria desconsiderado as críticas formuladas pelo Assistente técnico da Defesa.
+      
+      Ao contrário do que assevera o Embargante, o Acórdão embargado examinou as questões suscitadas
+      acerca da higidez do acervo probatório digital. O julgado registrou que os arquivos de vídeo utilizados para
+      demonstrar a conduta do Acusado não surgiram de fonte anônima desprovida de controle, mas foram obtidos no
+      curso de diligências integradas e paralelas realizadas por múltiplos órgãos de inteligência estatal, incluindo as
+      Polícias Civis do Estado de São Paulo e do Estado do Rio de Janeiro, bem como o Exército Brasileiro, o que afasta
+      a alegação de manipulação, montagem ou criação fraudulenta por inteligência artificial.
+      
+      O Acórdão foi categórico ao estabelecer que a mera alegação abstrata e genérica sobre a possibilidade
+      de manipulação digital ou de uso de inteligência artificial não tem o condão de anular a prova técnica carreada aos
+      autos, razão pela qual incumbe à Defesa demonstrar a existência de vício real, adulteração concreta ou quebra de
+      autenticidade no arquivo periciado, na esteira do princípio da autorresponsabilidade probatória consagrado no art.
+      296 do CPPM. Inexiste, nesse ponto, contradição com o postulado da presunção de inocência, porquanto a higidez
+      do vestígio foi respaldada pelos Laudos e informações oficiais juntadas aos autos, cabendo a quem contesta a
+      autenticidade documental produzir elementos concretos que infirmem a fé pública dos atos periciais e investigativos
+      regulares.
+      
+      No que se refere ao Laudo Pericial 238.314/2024, atinente à identificação de locutor por perícia
+      fonética, o Acórdão embargado enfrentou a controvérsia. Rejeitou-se a tese de imprestabilidade do Laudo oficial ao
+      consignar que os peritos do Instituto de Criminalística utilizaram metodologia científica integral, composta por
+      exames fonético-linguísticos, análise espectrográfica e parâmetros de biometria forense, de modo a operar com
+      universo de comparação mais amplo e robusto do que a simples amostra isolada da audiência de custódia
+      questionada pelo Assistente técnico defensivo.
+      
+      Ademais, o julgado destacou que o assistente técnico contratado pela Defesa, Dr. Ricardo Molina,
+      admitiu em seu próprio parecer e em Juízo não ter submetido ao seu exame outros arquivos cruciais de áudio e
+      vídeo coligidos na Operação Transloading, os quais corroboraram a identidade vocal do Acusado, a demonstrar a
+      fragilidade da manifestação técnica particular quando confrontada com o Laudo do órgão pericial oficial do Estado.
+      
+      Quanto à idoneidade do padrão vocal extraído do Inquérito Policial 10355523.2022.4.01.4000, em
+      trâmite perante a 3ª Vara Federal da Seção Judiciária do Estado do Piauí, o Acórdão embargado ressaltou que a
+      utilização dos elementos atendeu plenamente à legalidade do rastro probatório. O compartilhamento do material
+      Processo 7000429-44.2026.7.00.0000/STM, Evento 32, ACOR1, Página 5
+      
+      deu-se mediante expressa autorização judicial do Juízo federal de origem, de modo que a prova emprestada foi
+      submetida ao contraditório diferido no âmbito desta Ação Penal, com ampla oportunidade de vista, contestação e
+      apresentação de quesitos e pareceres pela Defesa técnica, a exemplo do que ocorreu durante a instrução criminal.
+      
+      Nesse cenário, não se constata qualquer omissão ou vulneração às garantias do contraditório, da
+      ampla defesa ou da Súmula Vinculante 14 do STF. O Colegiado manifestou-se quanto à validade da prova
+      emprestada, à higidez da cadeia de custódia e à aptidão do Laudo Pericial 238.314/2024 para comprovar que
+      pertencia a Cláudio Aldo Ferreira a voz constante dos registros audiovisuais nos quais o armamento militar subtraído
+      era inspecionado e embalado para entrega a organizações criminosas.
+      
+      Portanto, afasto os vícios apontados quanto à cadeia de custódia digital, à prova pericial fonética e ao
+      empréstimo probatório.
+      
+      Prossegue o Embargante com a arguição de vícios concernentes à tipicidade da conduta prevista no
+      art. 17 da Lei 10.826/2003, à observância do princípio da correlação entre a Denúncia e a Sentença, ao emprego da
+      expressão "controle indireto" da oficina mecânica, bem como à dosimetria penal, em especial no tocante à utilização
+      de dados do Inquérito Policial 10355523.2022.4.01.4000 e à menção à multirreincidência.
+      
+      No que diz respeito à tipicidade penal, o Acórdão embargado assentou que o crime de comércio ilegal
+      de arma de fogo, tipificado no art. 17, § 1º, da Lei 10.826/2003, constitui tipo misto alternativo e delito de perigo
+      abstrato. A sua consumação perfectibiliza-se com a prática de qualquer um dos núcleos verbais descritos na norma
+      incriminadora, inserindo-se na previsão típica as condutas que compõem a logística de circulação clandestina dos
+      artefatos bélicos, como receber, ocultar, ter em depósito ou intermediar a comercialização.
+      
+      O julgado rechaçou a tese de atipicidade por ausência de habitualidade profissional, ao consignar que a
+      figura equiparada do § 1º do art. 17 do Estatuto do Desarmamento abrange o comércio irregular ou clandestino
+      exercido mediante estrutura mínima e com inequívoco intuito de lucro, prescindindo de habitualidade mercantil
+      continuada ou de que o agente faça da ilicitude sua atividade profissional exclusiva. A estabilidade da atuação
+      criminosa de Cláudio Aldo Ferreira ficou evidenciada no contexto fático delineado pelas investigações policiais, as
+      quais apontaram seu envolvimento com grupos organizados voltados à negociação de material bélico pesado de
+      uso proibido ou restrito.
+      
+      Acerca da alegada ofensa ao princípio da correlação entre a peça acusatória e o édito condenatório, o
+      Acórdão embargado demonstrou que a condenação operou legítima emendatio libelli, instituto admitido no processo
+      penal, haja vista que o Acusado impugna os fatos descritos na Denúncia e não a capitulação jurídica atribuída pelo
+      órgão acusador. As ações de conferir, vistoriar e embalar metralhadoras de grosso calibre, ocorridas no interior de
+      oficina mecânica no dia imediatamente subsequente à subtração praticada no Arsenal de Guerra, inserem-se
+      materialmente nos núcleos típicos de receber, ter em depósito e ocultar o armamento militar clandestino, o que
+      afasta a hipótese de mutatio libelli indevida ou de surpresa à Defesa.
+      
+      A menção ao "controle indireto" da oficina mecânica na fundamentação do julgado decorreu da análise
+      global do conjunto probatório coligido aos autos, o qual comprovou que o espaço físico era utilizado pelos agentes
+      para o recebimento, guarda provisória e a preparação logística das armas desviadas antes da entrega final a
+      facções criminosas. Trata-se de conclusão fática e jurídica motivada, e não de fórmula obscura apta a gerar
+      ambiguidade no julgamento.
+      
+      Quanto à dosimetria da pena, o Acórdão embargado demonstrou a correção dos critérios empregados
+      com base no art. 69 do CPM. A fixação da pena-base acima do mínimo legal decorreu da extrema gravidade
+      concreta da infração, da elevada intensidade do dolo e da extensão extraordinária do dano institucional e social
+      potencializado pela circulação clandestina de 13 metralhadoras calibre .50 e de metralhadoras 7,62 mm subtraídas
+      de Organização Militar.
+      
+      A alegação de contradição referente ao uso do Inquérito Policial 10355523.2022.4.01.4000, em curso
+      na 3ª Vara Federal da Seção Judiciária do Estado do Piauí, não encontra suporte no texto do Acórdão. O julgado
+      embargado esclareceu que os informes constantes da mencionada investigação federal não foram empregados a
+      título de maus antecedentes ou de reincidência para exasperar a pena privativa de liberdade, mas serviram
+      unicamente como subsídio fático para calibrar a capacidade econômica do Réu na fixação do valor unitário dos
+      dias-multa, a considerar a movimentação financeira superior a R$ 4.000.000,00 identificada no núcleo familiar do
+      Acusado pelo Relatório de Inteligência Financeira.
+      
+      Por fim, no que concerne à referência à multirreincidência, a fundamentação do Voto contextualizou os
+      antecedentes dos agentes no julgamento conjunto dos Recursos defensivos. A valoração de condenações
+      definitivas pretéritas para subsidiar a exasperação da pena-base ou impedir a fixação de regime inicial mais brando
+      observou a individualização judicial das penas de cada um dos Corréus, sem que se verifique qualquer
+      generalização indevida ou vício de motivação a ser integrado.
+      Processo 7000429-44.2026.7.00.0000/STM, Evento 32, ACOR1, Página 6
+      
+      Dessa forma, rejeito as insurgências atinentes à tipicidade, à correlação acusatória e à dosimetria da
+      sanção penal.
+      
+      Ao final, o Embargante sustenta a ocorrência de omissão no julgado quanto à natureza jurídica da sua
+      segregação cautelar, sob a afirmação de que o Acórdão não teria enfrentado a contemporaneidade e a necessidade
+      da prisão preventiva, além de requerer pronunciamento expresso sobre extensa lista de preceitos constitucionais,
+      convencionais e legais para fins de prequestionamento expresso e ficto.
+      
+      A alegação de omissão sobre a situação prisional não se prospera. O Acórdão embargado dedicou
+      capítulo autônomo à análise da manutenção da prisão preventiva, ao consignar, de forma inequívoca, que a medida
+      possui natureza estritamente cautelar, fundamentada nos artigos 254 e 255, alíneas "a", "b" e "c", do CPPM.
+      
+      O julgado ressaltou que a legalidade e a indispensabilidade da custódia preventiva do Embargante já
+      haviam sido objeto de três exames sucessivos e recentes no âmbito deste Tribunal: em primeira oportunidade, por
+      ocasião do indeferimento de liminar no Habeas Corpus 7000874-96.2025.7.00.0000, em 24.12.2025; em seguida,
+      por Decisão monocrática deste Relator proferida nos autos da Apelação no dia 5.2.2026 (Evento 52 ); por fim, pelo
+      julgamento colegiado de mérito do mencionado Writ na Sessão realizada entre 6 e 9.4.2026, ocasião em que o
+      Plenário denegou a ordem por unanimidade.
+      
+      Assentou-se no Acórdão que o exíguo lapso temporal decorrido desde o último pronunciamento
+      colegiado, aliado à ausência de alteração substancial no quadro fático-jurídico da causa, evidenciava a
+      desnecessidade de reexame exaustivo da matéria no bojo do julgamento da Apelação, a restar plenamente
+      observada a exigência de contemporaneidade e de revisão periódica preconizada no ordenamento processual.
+      Portanto, foi expressamente afastada qualquer alegação de execução provisória de pena, de modo a subsistir a
+      prisão em virtude de título cautelar legítimo e hígido.
+      
+      No que se refere ao pleito de prequestionamento explícito dos artigos 1º, inciso III; 5º, caput, incisos
+      XXXV, XXXVI, XXXIX, XLVI, LIII, LIV, LV, LVI, LVII e LXI; 93, inciso IX; 124; 129, inciso I; e 142, todos da CR/88;
+      dos artigos 7º, 8º e 25 da Convenção Americana sobre Direitos Humanos; do art. 9º, inciso III, alínea "a", do CPM;
+      dos artigos 106, alíneas "b" e "c", 538 e 542 do CPPM; do art. 315, § 2º, inciso VI, do Código de Processo Penal
+      (CPP); do art. 1.025 do Código de Processo Civil (CPC); e dos artigos 17 e 19 da Lei 10.826/2003, esta Corte adota
+      o entendimento pacificado de que o julgador não está compelido a rebater, um a um, todos os dispositivos
+      normativos ou precedentes invocados pelas partes, desde que enfrente fundamentadamente as questões
+      essenciais postas a julgamento.
+      
+      A manifestação fundamentada do órgão colegiado sobre as teses controvertidas atende ao dever de
+      motivação das decisões judiciais consagrado no art. 93, inciso IX, da CR/88, estando configurado o
+      prequestionamento implícito das matérias federais e constitucionais ventiladas, apto a permitir o eventual acesso às
+      instâncias extraordinárias. Por conseguinte, revela-se improcedente o pedido de reconhecimento de
+      prequestionamento ficto nos moldes do art. 1.025 do CPC, uma vez que inexiste qualquer omissão, obscuridade,
+      contradição ou ambiguidade no Acórdão embargado.
+      
+      Em conclusão, entendo que não subsiste as alegações formuladas pelo embargante Cláudio Aldo
+      Ferreira, razão pela qual voto, no mérito, por sua integral rejeição, de modo a manter inalterado o Acórdão
+      proferido no julgamento da Apelação 7000284-93.2024.7.02.0002.
+      
+      2.2 Embargos de Declaração de Altoniel Salvador Almeida
+      
+      Quanto ao Recurso interposto por Altoniel Salvador Almeida, insurge-se o Embargante sob a alegação
+      de que o Acórdão embargado teria incorrido em omissão relevante ao não justificar a fixação de penas idênticas de
+      18 anos de reclusão para ele e para o corréu Cláudio Aldo Ferreira. Sustenta a Defesa que tal equiparação violaria
+      o princípio constitucional da individualização da pena (art. 5º, inciso XLVI, da CR/88), uma vez que o Voto condutor
+      atribuiu ao Corréu condutas de maior densidade lesiva, consistentes na liderança de organização criminosa armada
+      voltada ao narcotráfico internacional e em movimentações financeiras milionárias.
+      
+      Ao compulsar o Acórdão embargado, constata-se que, com efeito, a questão atinente ao cotejo
+      analítico entre as condutas de ambos os Acusados não foi objeto de enfrentamento explícito no corpo do julgado
+      colegiado, o que justifica o conhecimento e o acolhimento parcial dos Aclaratórios nesta oportunidade, para suprir a
+      lacuna detectada e prestar os devidos esclarecimentos jurídicos, sem alteração do resultado da condenação.
+      
+      Dito isso, a alegada desproporção na dosimetria entre os Réus não conduz à redução da reprimenda
+      imposta ao Embargante. A existência de um corréu com circunstâncias pessoais e fáticas mais gravosas não gera,
+      de forma mecânica ou automática, o direito subjetivo à fixação de uma pena menor para o outro agente. A
+      dosimetria penal não consiste em uma operação matemática de comparação linear ou relativa entre acusados, mas
+      sim em um juízo axiológico e valorativo da conduta individual de cada agente perante as balizas abstratas
+      cominadas pelo legislador.
+      Processo 7000429-44.2026.7.00.0000/STM, Evento 32, ACOR1, Página 7
+      
+      A despeito dos melhores esforços hermenêuticos para garantir a mais estrita individualização da
+      sanção, existem hipóteses concretas, como a verificada neste processo, em que a atuação de cada um dos
+      envolvidos revela-se suficientemente grave, autônoma e reprovável para justificar, por si só, a exasperação da
+      pena-base e da pena definitiva no patamar máximo permitido pelo ordenamento penal.
+      
+      Na espécie, a atuação de Altoniel Salvador Almeida não se resumiu a um ato de somenos importância
+      ou a uma colaboração periférica. Foi demonstrado nos autos da APM que o Embargante atuou como o elo
+      imprescindível na intermediação da comercialização clandestina de quatro metralhadoras calibre.50 subtraídas do
+      AGSP. Foi o Embargante quem forneceu o canal logístico e o contato do comprador clandestino sediado na região
+      de fronteira em Paranhos-MS, o que permitiu a circulação interestadual e transfronteiriça de armamento bélico
+      pesado em troca de vantagem patrimonial direta no valor de R$ 10.000,00.
+      
+      Sua conduta, portanto, ostenta gravidade concreta, pois colocou em risco a soberania nacional, o
+      patrimônio das Forças Armadas e a segurança pública de toda a sociedade. Soma-se a isso a multirreincidência do
+      Embargante, que possui extenso histórico de condenações criminais transitadas em julgado por crimes patrimoniais
+      e violentos, circunstâncias judiciais que legitimam a exasperação da pena-base no teto legal de 12 anos de reclusão
+      e a incidência da majorante do art. 19 da Lei 10.826/2003, culminando na pena final de 18 anos de reclusão.
+      
+      O fato de o corréu Cláudio Aldo Ferreira ter exercido liderança em estrutura criminosa e movimentado
+      cifras superiores não atenua o desvalor intrínseco da conduta praticada por Altoniel Salvador Almeida. A reprimenda
+      de 18 anos de reclusão decorre da exasperação máxima admitida pela moldura legal do tipo incriminador com a
+      respectiva causa de aumento, escala que se esgotou para ambos os Sentenciados diante da excepcional gravidade
+      das ações que cada um deles, individualmente, perpetrou.
+      
+      O princípio da individualização da pena não impõe ao julgador a redução forçada ou artificial da
+      reprimenda de um agente culpado apenas para criar uma distância numérica em relação a outro comparsa cuja
+      conduta também mereceu o teto da sanção. A garantia constitucional do art. 5º, inciso XLVI, da CR/88, é
+      plenamente respeitada quando a sanção imposta reflete com exatidão a medida da culpabilidade própria do
+      sentenciado.
+      
+      A jurisprudência do STF consolidou a orientação de que a fixação da mesma sanção para corréus não
+      afronta a individualização da pena quando fundamentada na gravidade concreta dos fatos e em circunstâncias
+      judiciais desfavoráveis que autorizem, autonomamente, a resposta penal adotada, conforme se colhe do seguinte
+      julgado:
+      
+      Ementa: HABEAS CORPUS. PENAL. PACIENTE CONDENADO PELO CRIME DE PECULATO. [...]. FIXAÇÃO DA
+      MESMA PENA PARA O PACIENTE E CORRÉU. OFENSA AO PRINCÍPIO DA INDIVIDUALIZAÇÃO DA PENA.
+      INOCORRÊNCIA. [...]. I – Esta Corte já assentou entendimento no sentido de que não viola o princípio da
+      individualização da pena a fixação da mesma pena-base para corréus se as circunstâncias judiciais são comuns.
+      Precedentes. II – [...]. IV – Ordem denegada. (STF. HC 108858, Rel. Min. Ricardo Lewandowski, Segunda Turma,
+      julgado em 25.10.2011, publicado em 17.11.2011).
+      
+      Portanto, ao integrar a fundamentação do julgado colegiado, assenta-se que a imposição de pena
+      idêntica a ambos os Réus atende aos postulados da proporcionalidade, da razoabilidade e da individualização da
+      pena, de modo a suprir a omissão arguida pela Defesa técnica, razão pela qual se mantém inalterado o quantum de
+      18 anos de reclusão imposto ao Embargante.
+      
+      Em segundo capítulo de impugnação, o Embargante alega a ocorrência de omissão e contradição por
+      suposto bis in idem na operação de cálculo da pena. Sustenta que o Acórdão teria incorrido em dupla valoração
+      indevida da mesma circunstância fática ao utilizar a natureza das metralhadoras calibre.50 tanto para exasperar a
+      pena-base na primeira fase da dosimetria quanto para fazer incidir a causa especial de aumento de pena prevista
+      no art. 19 da Lei 10.826/2003 na terceira fase.
+      
+      Com o fito de aperfeiçoar a prestação jurisdicional e afastar qualquer dúvida ou aparente contradição
+      no julgado, acolhe-se parcialmente o Recurso neste ponto, estritamente para prestar esclarecimentos integrativos
+      sobre a perfeita autonomia e a distinção substancial dos fundamentos jurídicos aplicados em cada uma das etapas
+      dosimétricas.
+      
+      A causa de aumento de pena disciplinada no art. 19 da Lei 10.826/2003 incide em virtude de uma
+      escolha político-normativa e abstrata do legislador brasileiro, a qual estabeleceu uma proteção qualificada e um
+      controle mais rigoroso sobre determinadas categorias de armamentos previamente definidos pela regulamentação
+      do Poder Executivo como de uso proibido ou restrito. Cuida-se de opção de política criminal voltada a reprimir com
+      maior severidade a circulação clandestina de qualquer artefato que desborde da esfera de uso civil permitido,
+      abrangendo indistintamente desde pistolas de calibres restritos até fuzis e metralhadoras.
+      
+      Por outro lado, a valoração negativa procedida na primeira fase da dosimetria, com fulcro no art. 69 do
+      CPM, não decorreu do simples enquadramento normativo das armas como de uso restrito, mas do fato material e
+      Processo 7000429-44.2026.7.00.0000/STM, Evento 32, ACOR1, Página 8
+      
+      objetivo de que os artefatos concretamente comercializados pelo Embargante consistiam em metralhadoras
+      pesadas calibre.50 M2 HB Browning.
+      
+      Trata-se de armamento bélico dotado de excepcional poder de destruição, com capacidade antiaérea e
+      poder de fogo capaz de perfurar blindagens leves e derrubar aeronaves, isto é, material destinado exclusivamente
+      ao emprego tático das Forças Armadas em cenários de conflito armado.
+      
+      A considerável disparidade do poder vulnerante entre uma metralhadora de guerra calibre.50 e outros
+      armamentos portáteis, que também se encontram genericamente classificados sob a categoria normativa de uso
+      restrito, evidencia a extrema gravidade concreta da conduta do agente, o que justifica a exasperação da pena-base
+      pelo maior desvalor da ação e pela extensão do perigo social gerado.
+      
+      Inexiste, portanto, qualquer identidade de fundamentos ou sobreposição valorativa. Enquanto a
+      majorante da terceira fase opera como elemento do tipo derivado com esteio na qualificação legal do artefato
+      (opção político-legislativa abstrata), a exasperação da pena-base na primeira fase traduz a necessária resposta
+      judicial à gravidade material e à lesividade incomensurável do armamento pesado negociado (circunstâncias
+      judiciais concretas do art. 69 do CPM).
+      
+      A jurisprudência do STF é assente no entendimento de que a valoração da gravidade concreta e do
+      elevado poder de fogo do armamento constitui fundamento idôneo para a fixação da pena-base acima do patamar
+      mínimo, sem que isso configure qualquer nulidade ou dupla punição na dosimetria penal, conforme consignado no
+      seguinte precedente:
+      
+      Ementa: AGRAVO REGIMENTAL EM HABEAS CORPUS. PORTE ILEGAL DE ARMA DE FOGO DE USO
+      RESTRITO (ART. 16, CAPUT, DA LEI 10.826/2003). FIXAÇÃO DA PENA-BASE ACIMA DO MÍNIMO LEGAL
+      DEVIDAMENTE JUSTIFICADA. [...]. 2. Pena-base adequadamente estabelecida com arrimo no reconhecimento
+      desfavorável da circunstância judicial atinente às circunstâncias do crime, pois o paciente foi surpreendido, em local
+      movimentado, com uma submetralhadora desprovida de código de rastreamento e devidamente municiada com dez
+      cartuchos íntegros, “tendo o laudo pericial atestado que a arma apresentava vestígios de disparo recente”. [...]. (STF.
+      HC 162345 AgR, Rel. Min. Alexandre de Moraes, Primeira Turma, julgado em 22.10.2018, publicado em 29.10.2018).
+      
+      Desse modo, está plenamente demonstrada a higidez da cadeia dosimétrica e a compatibilidade dos
+      critérios valorativos empregados, de forma que inexiste violação à legalidade penal ou vedação ao bis in idem.
+      Integra-se o julgado com tais fundamentos, com a manutenção da pena-base no teto legal de 12 anos de reclusão,
+      a qual, cumulada com o aumento legal de metade previsto no art. 19 da Lei 10.826/2003, perfaz a sanção definitiva
+      e inalterada de 18 anos de reclusão.
+      
+      No que concerne à alegação de vício referente à valoração negativa da personalidade do agente, o
+      Embargante aduz que o Acórdão teria atribuído ao agente “personalidade voltada à prática criminosa”, sem
+      explicitar elementos empíricos autônomos colhidos sob o contraditório, o que confunde tal vetorial com os
+      antecedentes ou com a reincidência.
+      
+      Todavia, tal insurgência não merece acolhimento, porquanto inexistente qualquer omissão ou carência
+      de fundamentação no julgado sobre o tema. Conforme se extrai do Voto condutor, a aferição da periculosidade e do
+      modo de vida do Sentenciado foi expressamente motivada pelo conjunto probatório coligido aos autos, destacando-
+      se que o Réu é multirreincidente específico e ostenta reiteradas condenações penais transitadas em julgado, o que
+      demonstra a habitualidade na prática de infrações penais graves e a sua inserção no comércio clandestino de
+      armamento bélico pesado.
+      
+      A valoração conjunta das circunstâncias judiciais desfavoráveis, com esteio nas balizas normativas do
+      art. 69 do CPM, observou o dever constitucional de motivação das decisões judiciais. A jurisprudência desta Corte e
+      dos Tribunais pátrios autoriza que a existência de múltiplos títulos condenatórios definitivos seja sopesada tanto
+      para caracterizar os maus antecedentes e a reincidência quanto para evidenciar a inclinação reiterada para o ilícito,
+      inexistindo qualquer nulidade na análise procedida.
+      
+      Ademais, constata-se com clareza que os argumentos defensivos relativos à suposta generalidade da
+      motivação ou à ausência de critérios quantitativos traduzem mero inconformismo com o resultado do julgamento e
+      com o livre convencimento motivado externado pela unanimidade do Colegiado.
+      
+      Nesse sentido, impõe-se a rejeição dos Embargos de Declaração quanto a este ponto específico, a fim
+      de manter hígida a fundamentação que reconheceu a presença de circunstâncias judiciais manifestamente
+      desfavoráveis ao Embargante.
+      
+      Quanto ao pleito subsidiário formulado pela Defesa técnica acerca do prequestionamento para eventual
+      manejo de recursos perante o STF, conforme pontuado na análise do Corréu, a manifestação fundamentada do
+      órgão colegiado sobre as teses controvertidas atende ao dever de motivação das decisões judiciais consagrado no
+      art. 93, inciso IX, da CR/88, circunstância que configura o prequestionamento implícito das matérias federais e
+      Processo 7000429-44.2026.7.00.0000/STM, Evento 32, ACOR1, Página 9
+      
+      constitucionais ventiladas, apto a permitir o eventual acesso às instâncias extraordinárias.
+      
+      Ante o exposto, quanto aos Embargos de Declaração opostos por Altoniel Salvador Almeida, voto por
+      dar-lhes parcial provimento, com efeito estritamente integrativo, tão somente para suprir a omissão referente à
+      individualização da pena em relação ao Corréu e sanar a contradição no que tange à inexistência de bis in idem na
+      dosimetria, nos termos da fundamentação supra, sem atribuição de efeitos infringentes e com a manutenção integral
+      do Acórdão proferido nos autos da Apelação Criminal 7000284-93.2024.7.02.0002/SP, inclusive no que diz respeito
+      à pena final de 18 anos de reclusão e 360 dias-multa imposta ao Embargante.
+      
+      Documento eletrônico assinado por PÉRICLES AURÉLIO LIMA DE QUEIROZ, Ministro Relator , na forma do artigo 1º, inciso III, da Lei 11.419. A
+      conferência da autenticidade do documento está disponível no endereço eletrônico
+      https://eproc2g.stm.jus.br/eproc_2g_prod/externo_controlador.php?acao=consulta_autenticidade_documentos, mediante o preenchimento do código
+      verificador 40001388393v6 e do código CRC 2c92d4bb.
+      
+      Informações adicionais da assinatura:
+      Signatário (a): PÉRICLES AURÉLIO LIMA DE QUEIROZ
+      Data e Hora: 01/10/2026, às 16:55:24
+      
+      7000429-44.2026.7.00.0000 40001388393 .V6
+
+Ao responder, cite as pecas usadas com o link 'Original' de cada uma — o usuario clica e abre o arquivo do processo.

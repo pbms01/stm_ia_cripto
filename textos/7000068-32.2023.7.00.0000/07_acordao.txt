@@ -1,0 +1,395 @@
+Documento:40001357997
+                  	
+          	
+          	
+                  	
+      
+      
+      
+                                  	
+       
+                               	Poder Judiciário
+      
+       
+      SUPERIOR TRIBUNAL MILITAR
+       
+                                  	
+      
+                          	
+      
+      
+                                  	
+      
+                          	
+      
+                          	
+                                  	
+      Apelação Criminal  Nº 7000068-32.2023.7.00.0000/RS
+      
+                          	
+      
+                          	
+      
+                  	RELATORA: Ministra MARIA ELIZABETH GUIMARÃES TEIXEIRA ROCHA
+      
+      
+                          	
+      
+                                                                 	APELANTE: MINISTÉRIO PÚBLICO MILITAR
+      
+      
+      APELADO: RAQUEL APOLINÁRIO DA SILVA
+      
+      APELADO: EDUARLA CRISTINA ANASTARI APOLINÁRIO
+      
+      APELADO: ANTÔNIO DONIZETE DA SILVA
+      
+      
+      
+                          	
+      
+                                  	EMENTA
+      
+                          	
+      
+      APELAÇÃO. FRAUDE À LICITAÇÃO. ART. 90 DA LEI 8.666/1993. APLICAÇÃO DA LEI NO TEMPO. NORMA REVOGADA MAIS BENÉFICA. TEORIA DO DOMÍNIO DO FATO. NÃO DEMONSTRAÇÃO DA CONDUTA CRIMINOSA DOS SÓCIOS/ADMINISTRADORES DAS SOCIEDADES EMPRESARIAIS. DESPROVIMENTO. DECISÃO POR MAIORIA.
+      
+      Especificamente quanto à frustração do caráter competitivo da licitação, sua tipificação agora está no art. 337-F do Código Penal. Considerando que o apenamento previsto na lei revogada é mais benéfico aos réus, por força dos princípios da irretroatividade da lei penal maléfica e da ultratividade da lei penal mais benéfica, devem ser considerados os termos da Lei nº 8.666/1993, em seu art. 90.
+      
+      A imputação criminal capitulada pelo Parquet das Armas na Peça Pórtico não destaca objetivamente as condutas dos apelados, pessoas físicas, sócias de sociedades empresariais, nos pregões supostamente fraudados. A teoria do domínio do fato não condena quem, sem ela, seria absolvido. Portanto, sob o norte da Teoria Roxiniana, ninguém pode ser autor por meramente ocupar uma posição, mas por agir em função de um fato típico.
+      
+      Não há prova, com grau de certeza, de que as pessoas físicas tenham ajustado, entre si, fraude à competição, participado do pregão eletrônico, acessado o site da concorrência e ofertado as propostas e os lances no certame.
+      
+      Apelo ministerial desprovido. Decisão por maioria.
+      
+      
+                                  	ACÓRDÃO
+      
+                          	
+      
+      Vistos, relatados e discutidos estes autos, acordam os Ministros do Superior Tribunal Militar, em sessão de julgamento virtual, sob a Presidência do Ministro Dr. JOSÉ COÊLHO FERREIRA, na conformidade do Extrato da Ata do julgamento, por unanimidade, em conhecer; e, por maioria, em negar provimento ao apelo ministerial, para manter, na íntegra, por seus próprios e jurídicos fundamentos, a Sentença absolutória. 
+      
+      
+      Brasília, 30 de novembro de 2023.
+      
+      
+                                  	RELATÓRIO
+      
+                          	
+      
+      Trata-se de Apelação interposta pelo MINISTÉRIO PÚBLICO MILITAR contra a Sentença do Juiz Federal da Justiça Militar da União da 3ª Auditoria da 3ª CJM, de 26/10/2022, que julgou improcedente a Ação Penal Militar, para absolver os civis EDUARLA CRISTINA ANASTARI APOLINÁRIO, RAQUEL APOLINÁRIO DA SILVA e ANTÔNIO DONIZETE DA SILVA da incursão no art. 90 da Lei nº 8.666/1993, com fundamento no art. 439, alínea “e”, do Código de Processo Penal Militar.
+      
+      Narra a Denúncia (evento 57 do apenso), in verbis:
+      
+      (…) “1º FATO - Pregão Eletrônico nº 03/2017 (3º Batalhão de Engenharia de Combate - Cachoeira do Sul/RS)
+      
+      No mês de maio de 2017, por meio do Portal de Compras do Governo Federal (www.comprasgovernamentais.gov.br), no transcurso do Pregão Eletrônico para registro de preços nº 03/2017, realizado pelo 3º Batalhão de Engenharia de Combate, organização militar com sede em Cachoeira do Sul/RS (evento 8, doc. 16) as denunciadas EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA, representantes das sociedades empresariais Apoll Comércio de Móveis e Materiais de Construção e R. V. Comércio de Produtos de Limpeza Ltda, respectivamente, agindo conjuntamente e com o mesmo desiderato fraudaram, mediante ajuste, combinação ou qualquer outro expediente o caráter competitivo do procedimento licitatório - Pregão Eletrônico nº 03/2017, com o intuito de obterem, para si ou para outrem, vantagem decorrente da adjudicação (evento 8, doc. 31). 
+      
+      Segundo o apurado, durante o certame, a empresa R. V. juntou aos itens 80, 81 e 82 do Pregão Eletrônico nº 03/2017, documentos relacionados à sociedade empresarial APOLL (evento 8, doc. 16, fls. 92-97). 
+      
+      Informações obtidas no site comprasnet.gov.br, apontam que os arquivos eletrônicos juntados ao item 80, anexados pelas empresas R. V. COMÉRICIO DE PRODUTOS DE LIMPEZA LTDA e APOLL COMÉRCIO DE MÓVEIS E MATERIAIS DE CONSTRUÇÃO LTDA possuem a mesma denominação "3_Batalhao-deEngenhariade-Combate-3-2017.pdf". Após o respectivo download (link antes referido) restou confirmado tratarem-se de arquivos de mesmo tamanho e de idêntico conteúdo, ambos referentes a proposta da empresa APOLL, quando em condições normais cada licitante deveria apresentar a sua própria proposta. Idêntica situação ocorreu com os itens 81 e 82 (evento 8, doc. 31). 
+      
+      As investigações apontaram que as empresas R. V. (CNPJ 10.872.057/0001-34) e APOLL (CNPJ 16.889.292/0001-03) enviaram suas propostas utilizando o mesmo endereço de IP (protocolo de internet), número pelo qual o computador é identificado em uma rede. Ficou demonstrado, através do sistema comprasnet que os lances de ambas as empresas partiram dos IPs 52.57.73.149, 177.105.90.158 e 179.126.94.96 (evento 8, doc. 31), apesar de terem assinado, anteriormente, declarações de elaboração de propostas independentes (evento 8, doc.11).
+      
+      Verifica-se que tanto a Polícia Federal (evento 8, doc. 31), quanto o Centro de Telemática de Área do Exército (evento 37, doc. 90-91, fls 534-538), afirmam que somente seria possível a utilização do mesmo endereço de IP se as empresas tivessem utilizando um mesmo roteador de internet. Isto demonstra que as empresas compartilhavam o mesmo endereço comercial, o que fortalece a suspeita de fraude. 
+      
+      Assim, o fato de uma empresa enviar documentação de empresa concorrente, participante do mesmo certame, sendo que ambas possuíam o escopo de adjudicar o objeto da licitação, torna evidente o acerto entre as acusadas no sentido de fraudar, mediante ajuste e combinação, o caráter competitivo do procedimento licitatório. 
+      
+      Além disso, as sócias das empresas possuem estreita relação de parentesco, compartilhando inclusive o mesmo endereço residencial, o que fortalece os indícios de fraudes, de restrição à competitividade e do conluio entre licitantes. A empresa APOLL, tem como sócias, a denunciada Eduarla Cristina Anastari Apolinário (1% do capital social) e Maria do Carmo da Silva (99% do capital social), enquanto a empresa R. V. COMÉRCIO, tinha, à época dos fatos, a denunciada Raquel Apolinário da Silva (99% do capital social) e Vanessa Apolinário da Silva (1% do capital social). Conforme consta dos registros na Junta Comercial do Estado de São Paulo, RAQUEL e VANESSA são filiação [SUPRIMIDA] residem na [LOGRADOURO SUPRIMIDO], Vila Industrial, Franca/SP. Já EDUARLA CRISTINA, prima de Raquel e Vanessa, reside na mesma rua, porém na casa de n° 1130 (evento 40, doc. 95, fls. 561- 603; evento 8, doc. 18). 
+      
+      Ademais, consta do cadastro de fornecedores do Comprasnet, que ambas as empresas informaram o mesmo número de telefone fixo, [TELEFONE SUPRIMIDO] (evento 8, doc. 18), ficando patente existir um liame entre os responsáveis pelas referidas pessoas jurídicas. 
+      
+      Dessa forma, permite-se concluir pela existência de sociedades empresariais de fachada, a fim de fraudar a concorrência e aumentar as chances de lograr êxito na licitação. No caso, verifica-se que as duas sociedades empresariais juntaram o mesmo documento no sistema Comprasnet, fato que indica a existência, de fato, de apenas uma sociedade empresarial e outra de fachada para possibilitar maior participação no certame eletrônico. 
+      
+      Embora a Nota de Empenho nº 2017NE800309, de 31 de agosto de 2017, no valor de R$ 3.690,00 (três mil, seiscentos e noventa reais) em favor da empresa APOLL COMÉRCIO DE MÓVEIS E MATERIAIS DE CONSTRUÇÃO LTDA, referente à adjudicação do item 80, tenha sido anulada pela Autoridade Militar após tomar conhecimento da fraude (evento 8, doc. 16, fls. 82-83), não exime de responsabilidade as ora denunciadas, isto porque, as condutas por elas praticadas caracterizam-se como delito formal, que se consuma independentemente do efetivo dano ao erário. 
+      
+      Assim, as denunciadas EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA com tais condutas, praticaram o delito previsto no artigo 90 da Lei 8.666/90 (Frustrar ou fraudar, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo do procedimento licitatório, com o intuito de obter, para si ou para outrem, vantagem decorrente da adjudicação do objeto da licitação). 
+      
+      2º FATO: Pregão Eletrônico nº 05/2017 (13º Grupo de Artilharia de Campanha - Cachoeira do Sul/RS) 
+      
+      No mês de novembro de 2017, por meio do Portal de Compras do Governo Federal (www.comprasgovernamentais.gov.br) no transcurso do Pregão Eletrônico para registro de preços nº 05/2017, realizado pelo 13º Grupo de Artilharia de Campanha, organização militar com sede em Cachoeira do Sul/RS (evento 37, docs. 70-89, fls. 95-501) os denunciados EDUARLA CRISTINA ANASTARI APOLINÁRIO, RAQUEL APOLINÁRIO DA SILVA e ANTÔNIO DONIZETE DA SILVA, representantes das sociedades empresariais APOLL Comércio de Móveis e Materiais de Construção, R. V. Comércio de Produtos de Limpeza Ltda e A. DONIZETE DA SILVA - ME, respectivamente, agindo conjuntamente e com o mesmo desiderato, fraudaram, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo da licitação Pregão Eletrônico n° 05/2017, destinado à aquisição de material de construção. 
+      
+      Segundo o apurado, durante o certame, as empresas APOLL (CNPJ 16.889.292/0001-03), R. V. (CNPJ 10.872.057/0001-34) e A. DONIZETE DA SILVA - ME (CNPJ 06.164.562/001-57), representadas pelos ora denunciados, efetuaram inúmeros lances nos itens 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69 e 70 do Pregão Eletrônico nº 05/2017, do 13º GAC, utilizando-se provavelmente de uma inteligência artificial (programa de computador), com parâmetros pré-definidos, com o objetivo de fraudar a concorrência e aumentar as chances de lograr êxito na licitação. 
+      
+      Relatórios obtidos através do portal comprasnet mostram que, em todos os itens acima referidos, as três empresas incluíram propostas com o mesmo valor, em intervalos de milésimos de segundos, conforme demonstrado em tabela anexa (ANEXO 1), elaborada a partir de dados constantes do evento 37, docs. 60- 70, fls. 57- 83. 
+      
+      As investigações apontaram que as três empresas mandaram suas propostas/lances aos itens 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69 e 70 utilizando o mesmo endereço de IP (protocolo de internet), número pelo qual o computador é identificado em uma rede. Ficou demonstrado, através do sistema comprasnet que a inclusão das propostas partiram do IP 52.67.73.149 e, o envio dos lances a partir do IP 186.210.136.54 (evento 37, docs. 60-70, fls. 57-83). 
+      
+      Apurações feitas, tanto pela Polícia Federal (evento 8, doc. 31), quanto pelo Centro de Telemática de Área do Exército (evento 37, doc. 90-91, fls 534 - 538), apontam que a utilização dos mesmos endereços de IPs somente seriam possíveis se as empresas tivessem utilizando um mesmo roteador de internet, ou seja, utilizando um mesmo espaço físico. 
+      
+      Assim, o fato de uma empresa encaminhar propostas idênticas, enviadas de um mesmo computador de empresa concorrente, participante do mesmo certame, sendo que ambas possuíam o escopo de adjudicar o objeto da licitação, torna evidente o acerto entre os acusados no sentido de fraudar, mediante ajuste e combinação, o caráter competitivo do procedimento licitatório. 
+      
+      Em depoimentos prestados à Polícia Federal (evento 8, doc. 25), EDUARLA CRISTINA (APOLL) afirmou que nos pregões eletrônicos contava com o auxílio de Elisa Apolinário da Silva e Washington José dos Santos. Já RAQUEL APOLINÁRIO (R. V. COMÉRICIO), disse que a sua empresa conta com a ajuda de ANTÔNIO DONIZETE (proprietário da empresa A. DONIZETE DA SILVA - ME) e Washington José dos Santos. Assim, verifica-se que a mesma pessoa cuidaria das licitações de duas empresas e, ainda, contando com a ajuda do proprietário da empresa A. Donizete da Silva. 
+      
+      Ademais, constatou-se que os denunciados e os demais sócios das empresas possuem estreitos vínculos de afinidade e de parentesco (evento 40, doc. 95, fls. 561- 603; evento 8, doc. 18). Eduarla e Raquel são primas e Antônio Donizete é ex-cunhado de Raquel (evento 37, doc. 90, fl. 527). Dessa forma, os denunciados organizaram a participação na licitação simulando uma aparente disputa, a qual na verdade não existiu. 
+      
+      A ausência de independência quanto a elas, visto que a formalização das propostas seguia o mesmo parâmetro (a mesma faixa de preços) e partiam dos mesmos computadores, o que demonstram o prévio conhecimento dos valores e o ajuste entre os denunciados. 
+      
+      Em assim agindo, os denunciados conjuntamente e, com o mesmo desiderato, fraudaram, mediante ajuste, o caráter competitivo do Pregão Eletrônico nº 05/2017, realizado pelo 13º Grupo de Artilharia de Campanha. 
+      
+      Embora as referidas empresas não tenham sido vencedoras nos itens mencionados, o simples fato das mesmas terem arranjado acordos para determinar a vitória de uma delas, simulando uma aparente disputa, a qual na verdade não existiu, isto, por si só, já caracteriza o delito do art. 90 da Lei 8.666/90. Conforme o ensinamento do Professor Marçal Justem Filho, na obra "Comentários à Lei de Licitações e Contratos Administrativos", não é necessário que haja frustração ou fraude da eficácia total da licitação, basta que alguns aspectos do certame sejam atingidos. 
+      
+      Da mesma forma, à luz da jurisprudência do STJ o crime do artigo 90 da Lei 8.666/93 é formal, de consumação antecipada, bastando para se consumar a demonstração de que a competição foi frustrada, independentemente de demonstração de recebimento de vantagem indevida pelo agente e comprovação de dano ao erário. 
+      
+      Assim, os denunciados EDUARLA CRISTINA ANASTARI APOLINÁRIO, RAQUEL APOLINÁRIO DA SILVA e ANTÔNIO DONIZETE DA SILVA, com tais condutas, praticaram o delito previsto no artigo 90 da Lei 8.666/90 (fraudar, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo do procedimento licitatório). 
+      
+      Ante todo o exposto, o MINISTÉRIO PÚBLICO MILITAR denuncia EDUARLA CRISTINA ANASTARI APOLINÁRIO (2x), RAQUEL APOLINÁRIO DA SILVA (2x) e ANTÔNIO DONIZETE DA SILVA, como incursos no delito previsto no art. 90 da Lei nº 8.666/90, c/c art. 9º, III, "a" (com a redação dada pela Lei nº 13.491/17), do Código Penal Militar. (...)”. 
+      
+      A Denúncia foi formulada com base no Inquérito Policial Militar (IPM) nº 70000067-66.2019.7.03.0303, tendo sido ofertada pelo MPM em 13/2/2020 e recebida pelo Juízo em 20/2/2020.
+      
+      Os acusados foram devidamente citados por meio de carta precatória.
+      
+      As agentes EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA constituíram defesa particular, sendo representadas pelo Dr. DENILSON PEREIRA AFONSO DE CARVALHO (evento 90 do IPM).
+      
+      Em Sessão de 1º/3/2021, foram realizadas as inquirições das testemunhas ministeriais: o 2º Ten MARCEL GOMES DA SILVEIRA, o Maj JOSUÉ CRISTIANO DA SILVA LEMES e o Maj JEFERSON ESPINOLA DE OLIVEIRA. O Parquet Milicien, no referido ato processual, insistiu na oitiva do 1º Ten EDUARDO HENRIQUE JARDIM DIAS, que não compareceu (evento 103 do apenso), ouvido em 12/5/2021.
+      
+      Em 16/5/2021, a Defesa das acusadas apresentou rol de testemunhas e requereu a rejeição da Denúncia nos termos do art. 78, alínea “d”, do CPPM e do art. 395, inciso II, do CPP, por incompetência do Juízo, bem como a absolvição sumária das agentes pela inexistência de infração penal, por ausência de dolo específico, consoante o art. 386, inciso III, do CPP; e, por fim, a realização de perícia técnica de informática (evento 139 do apenso). De igual modo, em 31/5/2021, a DPU apresentou rol de testemunhas para a defesa de seu assistido (evento 152 do apenso).
+      
+      Após Contraditório (evento 153 do apenso), o Juízo primevo, em Decisão proferida no dia 21/6/2021, indeferiu os pedidos de rejeição da Denúncia e de absolvição sumária formulada pela Defesa, reconhecendo a competência da Justiça Militar da União para processar e julgar o feito.
+      
+      No dia 9/9/2021, foi juntado o Laudo Pericial de informática, pugnado pela Defesa das rés EDUARDA e RAQUEL (evento 221 do apenso).
+      
+      As testemunhas defensivas, ARTHUR DE OLIVEIRA, WASHIGTON JOSÉ DOS SANTOS e MARCELO ROBERTO DE OLIVEIRA, foram ouvidas em 1º/12/2021 (evento 245 do apenso).
+      
+      De igual modo, os acusados foram devidamente qualificados e interrogados na forma da lei (evento 327 do apenso).
+      
+      Na fase do art. 427 do CPPM, as partes nada requereram (eventos 339 e 330 do apenso).
+      
+      No tocante ao art. 428 do CPPM, o MPM, em suas Alegações Escritas, sustentou que estariam devidamente comprovadas a materialidade e a autoria delitivas, estando ausentes as causas de exclusão da tipicidade, antijuridicidade ou culpabilidade. Ao final, pleiteou a condenação de todos os acusados nas tenazes do art. 90 da Lei nº 8.666/90 c/c o art. 9º, inciso II, alínea “c” (com a redação dada pela Lei nº 13.491/2017), do Código Penal Militar (evento 343 do apenso).
+      
+      A seu turno, a Defesa das agentes EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA pugnou pela absolvição das assistidas, pois inexistiria prova de terem concorrido para a infração penal, nos termos do art. 439, alínea “c”, do CPPM. Ainda, asseverou a inexistência de prova suficiente para a condenação, acorde o art. 439, alínea “e”, do CPPM, em atenção ao princípio do in dubio pro reo. Subsidiariamente, requereu, no caso de condenação, fosse a pena-base fixada no mínimo legal, afastando qualquer agravante ou majorante, devendo ser fixado o regime inicialmente aberto para o cumprimento de pena. Por fim, pediu a substituição da pena privativa de liberdade por restritivas de direitos, ex vi do art. 44 do CP, e a suspensão condicional da pena, nos termos do art. 77 do CP (evento 350 do apenso).
+      
+      Ademais, a DPU pleiteou a absolvição do acusado ANTÔNIO DONIZETE DA SILVA, com fulcro no art. 439, alíneas “b”, “d” ou “e”, do CPPM. Ainda, em caso de condenação, a fixação da pena-base no mínimo legal, bem como a concessão do benefício da suspensão condicional da pena e o direito de recorrer em liberdade (evento 351 do apenso), e, em preliminar, alegou a incompetência da JMU.
+      
+      Em 26/10/2022, o douto Juiz Federal da JMU da 3ª Auditoria da 3ª CJM, monocraticamente, julgou improcedente a Denúncia para absolver os acusados da incursão do crime capitulado no art. 90 da Lei nº 8.666/1993, com fulcro no art. 439, alínea “e”, do CPPM.
+      
+      O Órgão Acusatório, intimado eletronicamente em 6/11/2022 (evento 380 da APM), interpôs o presente recurso de Apelação em 11/11/2022 (eventos 382 da APM). Em suas Razões, requereu a reforma do Decisum de piso para condenar os apelados EDUARLA CRISTINA ANASTARI APOLINÁRIO (2X), RAQUEL APOLINÁRIO DA SILVA (2X) e ANTÔNIO DONIZETE DA SILVA nas penas do art. 90 da Lei nº 8.666/90 c/c o art. 9º, inciso II, alínea “c” (com a redação dada pela Lei nº 13.491/17), do CPM (evento 1, doc. 1).
+      
+      Em Contrarrazões, as Defesas constituídas pugnaram pelo desprovimento do Recurso do Parquet castrense, a fim de que fosse mantida a Sentença absolutória a quo. Ainda, o causídico, representante das acusadas EDUARLA e RAQUEL, pleiteou, em caso de reforma da Decisão, a fixação da pena-base no mínimo legal, afastando qualquer agravante ou majorante e a fixação do regime inicialmente aberto. Também, requereu a substituição da pena privativa de liberdade por restritivas de direitos, acorde preconiza o art. 44 do CP, e, de forma residual, a suspensão condicional da pena, nos termos do art. 77 do CP (evento 1, doc. 3).
+      
+      A douta Procuradoria-Geral da Justiça Militar, em Parecer da lavra da Subprocuradora-Geral da Justiça Militar Dra. Arilma Cunha da Silva, opinou pelo conhecimento do Recurso do MPM, contudo, no mérito, pronunciou-se pelo desprovimento do Apelo ministerial (evento 7).
+      
+      O Ministro-Revisor teve vista dos autos.
+      
+      É o Relatório.
+      
+      
+                                  	VOTO
+      
+                          	
+      
+      O Recurso é cabível, tempestivo e foi interposto por parte legítima e interessada, devendo ser conhecido.
+      
+      Insurge-se o Ministério Público Militar contra a Sentença do Juiz Federal da Justiça Militar da União da 3ª Auditoria da 3ª CJM, de 26/10/2022, que julgou improcedente a Ação Penal Militar, para absolver os civis EDUARLA CRISTINA ANASTARI APOLINÁRIO, RAQUEL APOLINÁRIO DA SILVA e ANTÔNIO DONIZETE DA SILVA, da incursão no art. 90 da Lei nº 8.666/1993, com fundamento no art. 439, alínea “e”, do Código de Processo Penal Militar.
+      
+      A Peça Pórtico narra, em apertada síntese, que as rés EDUARLA CRISTINA e RAQUEL APOLINÁRIO teriam frustrado o caráter competitivo do Pregão eletrônico nº 3/2017, realizado pelo 3º BECmb, e, ainda, as rés, juntamente com o acusado ANTÔNIO DONIZETE, teriam frustrado o caráter competitivo do Pregão Eletrônico nº 5/2017, realizado pelo 13º GAC, com o intuito de obterem, para si ou para outrem, vantagem decorrente da habilitação do objeto das mencionadas licitações.
+      
+      Da análise dos argumentos recursais, não assiste razão ao Órgão Acusatório.
+      
+      O tipo penal imputado aos acusados está previsto no art. 90 da Lei 8.666/1993, in verbis:
+      
+      Art. 90. Frustrar ou fraudar, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo do procedimento licitatório, com o intuito de obter, para si ou para outrem, vantagem decorrente da adjudicação do objeto da licitação: (Revogado pela Lei nº 14.133, de 2021).
+      
+      Pena: Detenção, de 2 (dois) a 4 (quatro) anos, e multa.
+      
+       No tocante à suposta revogação da Lei nº 8.666/1993 pela Lei nº 14.133/2021, corroboro a interpretação adotada pelo Juízo de piso quanto à utilização da figura típica inserta na lei licitatória pretérita, uma vez que as condutas dos agentes estavam amparadas pelo pálio da lei anterior por ser mais benéfica aos réus. In litteris:
+      
+      (...) “Embora o referido tipo penal, à semelhança dos demais crimes constantes da mencionada lei, tenha sido revogado pela superveniência da Lei nº 14.133/2021, não há que se falar em abolitio criminis. 
+      
+      Isto porque, os delitos ali previstos agora constam do Código Penal Brasileiro, por vezes com apenamentos mais severos, caracterizando a continuidade normativo-típica. Especificamente quanto à frustração do caráter competitivo de licitação, sua tipificação agora está no artigo 337-F do Código Penal.
+      
+      Considerando que o apenamento previsto na lei revogada é mais benéfico aos réus, por força dos princípios da irretroatividade da lei penal maléfica e da ultratividade da lei penal mais benéfica, devem ser considerados os termos da lei nº 8.666/1993. 
+      
+      O bem jurídico tutelado é a regularidade e a lisura do procedimento licitatório, visando proteger a competitividade do certame. 
+      
+      É crime comum, cujo sujeito ativo pode ser qualquer pessoa. 
+      
+      No entanto, o sujeito passivo é o ente que instaurou o procedimento licitatório, bem como eventuais concorrentes prejudicados. 
+      
+      O delito de fraude à licitação é formal e independe do resultado naturalístico para sua consumação. A súmula 645 do STJ dispõe que "o crime de fraude à licitação é formal, e sua consumação prescinde da comprovação do prejuízo ou da obtenção de vantagem.” (Grifo nosso.)
+      
+       A prova documental anexada ao feito deixa claro que as empresas APOLL (CNPJ 16.889.292/0001-03) e R. V. COMÉRCIO DE PRODUTOS DE LIMPEZA LTDA (CNPJ 10.872.057/0001-34) participaram do Pregão Eletrônico nº 3/2017, realizado pelo 3º Batalhão de Engenharia de Combate, situado na cidade de Cachoeira do Sul/RS e a empresa A. DONIZETE DA SILVA – ME (CNPJ 06.164.562/001-57), juntamente com as outras duas empresas, participou do Pregão Eletrônico nº 5/2017, realizado pelo 13º Grupo de Artilharia de Campanha, também situado na cidade de Cachoeira do Sul/RS.
+      
+      Ademais, depreendem-se dos autos os termos assinados pelos agentes, acorde destacaram as provas extraídas do portal de compras do governo Federal (www.comprasgovernamentais.gov.br), e declaração que assinaram no momento das habilitações para participarem dos Pregões Eletrônicos nº 3/2017, realizado pelo 3º Batalhão de Engenharia de Combate - 3º BECmb e nº 5/2017, realizado pelo 13º Grupo de Artilharia de Campanha - 13º GAC AP.
+      
+      No entanto, nos termos da Exordial Acusatória, há duas condutas distintas a serem observadas in specie: a das rés EDUARLA CRISTINA e RAQUEL APOLINÁRIO, relacionada ao Pregão nº 3/2017, realizado pelo 3º Batalhão de Engenharia de Combate; e a destas, em conluio com o réu ANTÔNIO DOZINETE, ao participarem do Pregão nº 5/2017, realizado pelo 13º Grupo de Artilharia de Campanha.
+      
+      Antes, perfaz-se necessário o recorte doutrinário do delito previsto no art. 90 da Lei nº 8.666/1993, aqui encampado com espeque na Lei nº 13.491/2017, ampliadora competencial da Justiça Militar da União, com fulcro no art. 9º, inciso III, do CPM.
+      
+      Nesse conspecto, destaca-se que o delito em testilha não configurou o instituto da abolitio criminis, com os seus peculiares efeitos descriminalizantes. Dessa forma, no contexto, desqualifica-se a figura da "Lei supressiva de incriminação", preconizada no art. 2º do CPM.
+      
+      Daí, cabe ressaltar que estar-se-á diante de um caso de ultratividade de lei penal, uma vez que se aplica aos fatos, ora analisados, a Lei nº 8.666/93, considerando sua vigência à época do suposto cometimento do delito (2017), mesmo que agora o dispositivo tipificado no art. 90 da citada legislação não esteja mais em vigor, em face de sua revogação pela Lei nº 14.133/21.
+      
+      Para que haja o crime previsto na referida norma, devem as condutas dos recorridos estar amoldadas no tipo penal de maneira que percorra todas as suas elementares. Não preenchidos os elementos descritos na norma proibitiva, não se pode afirmar a consubstanciação da conduta ao delito em comento. Esse foi o posicionamento do Conselho Julgador.
+      
+      Vale ressaltar que a Lei de Licitação (Lei nº 8.666/93) não foi revogada pela norma que entrou em vigor recentemente (Lei nº 14.133/21). Apenas os crimes previstos na norma antiga é que sofreram alterações e passaram a ser punidos com maior gravidade.
+      
+      As mesmas imputações que recaíram sobre os apelados encontram-se aperfeiçoadas nos ditames da Lei nº 14.133/2021, sem qualquer substancial modificação.
+      
+      A simples confrontação de disposições de ambos os Diplomas Legais propicia essa conclusão. Logo, a tipologia do crime em questão permanece válida, porquanto manteve a descrição penal em sua essência.
+      
+      Com efeito, o Capítulo II-B da Lei nº 14.133/2021 promoveu a realocação das tipificações adstritas ao campo das licitações (antes estabelecidas na Lei nº 8.666/93), introduzindo-as no Código Penal comum.
+      
+      A contemporânea descrição típica e antijurídica de condutas, pertinentes ao certame licitatório, encontra-se nos arts. "337-E" a "337-P" do CP comum, estando chancelada e adequada.
+      
+      Ademais, o novel diploma legal manteve a incriminação das condutas atinentes à órbita licitatória, não resultando em norma mais benigna. Dessa forma, a retroatividade, prevista nos §§ 1º e 2º do art. 2º do CPM, não pode ser aplicada (tratando da "Lei supressiva de incriminação").
+      
+      Ao reverso, no caso em estudo, à luz do teor da descrição típica outrora trazida no art. 90 da Lei nº 8.666/93, o "sucessor" art. 337-F incluído no CP comum (Lei nº 14.133/2021), estabeleceu sanção mais elevada em relação àquela anteriormente prevista na Lei de Licitações, qual seja, reclusão, de 4 (quatro) a 8 (oito) anos, e multa, configurando o dobro da pena anterior.
+      
+      Nesses termos, a nova penalização revelou-se mais gravosa. Assim, a violação típica atribuída aos ora apelados deve seguir a vertente da incriminação original, apresentada na pretensão acusatória e calcada na mencionada disposição da Lei nº 8.666/93, em seu art. 90.
+      
+      A disposição penalizadora em apreço, aplicada aos agentes em tela, continua plenamente válida, pois contempla a situação fática dos réus e, ainda, inexiste ruptura na sua incidência, diante do fenômeno jurídico da sucessão de leis.
+      
+      Portanto, aplica-se, no caso dos presentes autos, o previsto na legislação vigente à época dos fatos.
+      
+      A licitação, na qual se inseriu o pregão eletrônico, é um processo administrativo que visa garantir igualdade de condições a todos os que queiram realizar um contrato com o ente público, de maneira que a sociedade tenha a certeza de que o dinheiro público esteja sendo bem empregado.
+      
+      Os inúmeros casos de desvios de verbas públicas em processos licitatórios são corriqueiros e, normalmente, se dão pela má-fé daqueles que praticam os atos ilícitos no intuito de burlar o processo competitivo, em benefício próprio ou alheio.
+      
+      A legislação específica em comento protege não somente a Administração Pública, mas, também, as partes envolvidas no processo licitatório.
+      
+      Dessa feita, a norma legal proibitiva, capitulada no art. 90 da Lei nº 8.666/93, visa resguardar a moralidade administrativa e a efetiva lisura na execução dos contratos, razão pela qual não é aceitável haver, entre o ente público e o particular, fornecimento de produtos ou prestação de serviço sem as formalidades legais, sob pena de serem responsabilizados criminalmente pelo fato praticado.
+      
+      No tocante à análise do presente case, é fundamental observar que, corroborando a exegese do Juízo de piso, a imputação criminal capitulada pelo Parquet das Armas na Peça Pórtico não destaca objetivamente as condutas dos apelados, pessoas físicas, sócias de sociedades empresariais, em ambos os pregões aqui supostamente fraudados, o de nº 3/2017, do 3º Batalhão de Engenharia de Combate, e o Pregão nº 5/2017, do 13º Grupo de Artilharia de Campanha.
+      
+      Ademais, conforme muito bem delineou o Juízo primevo, a Teoria do Domínio do Fato, de Claus Roxin, consagra o destaque da responsabilização criminal, nomeadamente na adequação do conceito de autor, de forma capciosa.
+      
+      A partir de seu primoroso trabalho de conclusão de curso, “Autoria e domínio do fato” (Täterschaft und Tatherrschaft), Claus Roxin, em 1963, inaugurou novas concepções na busca por uma melhor definição do conceito de autor.
+      
+      Suas conclusões parecem renovar-se periodicamente no âmbito da doutrina e da jurisprudência, vez por outra aparecendo em julgados importantes ou ensaios doutrinários renomados.
+      
+      A solidez dos fundamentos da tese vem se mantendo incólume, a despeito do expressivo transcurso do tempo. A par do merecido reconhecimento alcançado, desde a sua concepção até os dias atuais, o texto fomenta debates constantes sobre sua certa ou incerta interpretação e aplicação.
+      
+      A teoria do domínio do fato ganhou contornos dogmáticos voltados ao efetivo dimensionamento do fenômeno de autoria de Hans Welzel, considerando que as referências até então registradas eram objeto de considerações esparsas sem a conotação científica posta atualmente.1
+      
+      Entretanto, mesmo voltada para distinguir autoria de participação, a obra de Welzel tinha escopo bem mais restrito do que a de Roxin. Essencialmente, a ideia de domínio final do fato proclamava a compreensão de compleição do todo, que estaria associada à figura do autor, e à restrição do domínio sobre si para designar o partícipe.
+      
+      A concepção de Roxin também buscava distinguir autoria e participação, todavia, propunha métodos que iam além das proposições de Welzel. Não há uma redução ao mote de definir quem teria, em tese, a consciência do todo ou não para o fim de predicar o agir pela autoria ou pela participação.
+      
+      De início, registre-se que o primeiro marco distintivo não é dogmático, mas puramente axiológico. A compreensão do domínio do fato para Roxin impõe ao autor o papel central do acontecer típico (Zentralgestalt des tatbestandsmäßigen Geschehens). Essa compreensão é uma dimensão interpretativa valorativa que funciona como norma hipotética (metanorma), na qual há gravitação do agir tipificado ao redor do autor.
+      
+      A partir dessa concepção ideal, que estabelece uma centralidade pressuposta, inerente à figura do autor, a tese desce aos degraus das categorias dogmáticas da dimensão da autoria. Há, primeiramente, um valor a ser compreendido (o autor como centro do acontecer típico) e, a partir daí, as regras a serem aplicadas à luz desse primado.
+      
+      Destaca SALES e COSTA2, in verbis:
+      
+      “Além de pensar o domínio funcional sobre a própria conduta (autoria direta) ou sobre o fato em si - quando agentes organizam e segmentam tarefas para executar de forma fracionada a conduta típica (coautoria) - a obra constrói um novo modelo de nexo entre conduta e resultado baseado no domínio sobre a vontade de terceiros, sem desconsiderar que esse terceiro pode ser alguém consciente do resultado que pretende alcançar de forma associativa (autoria mediata). Esta última categoria, referente ao domínio sobre terceiros, pode ocorrer sob três formas: pela (i) coação exercida sobre o ‘homem da frente’; (ii) indução do ‘homem da frente’ em erro; (iii) domínio por meio de aparato de poder.
+      
+      O ponto mais destacado e controvertido da obra do professor Roxin diz respeito a sua particular compreensão sobre o domínio da  vontade  por  meio de aparatos organizados de poder ou, simplesmente, domínio por organização. Esta categoria, consoante o que se infere da obra,  assenta-se  em quatro  pressupostos  fundamentais: (i) o  poder  de  mando  dentro  da  organização; (ii) a  desvinculação  do  direito  pelo  aparato  de  poder; (iii)  a  fungibilidade  do  executor  direto  e,  por  fim,  um  pressuposto  acrescentado  posteriormente,  que  é (iv) a  disposição  essencialmente  elevada  dos  executores  diretos  ao cometimento  do  fato”. (Grifos nossos.)
+      
+       Nessa esteira, trata-se da clássica situação em que o chamado autor de escritório emite ordens e estrutura toda uma organização  para o  cometimento  de  fatos  típicos,  devendo  ser  punido  como  autor  mediato, mesmo que o executor direto também seja visto como autor e responsável pelo ocorrido.
+      
+      Para além, a adequada interpretação da teoria impõe sufragá-la como técnica para definir a condição de autor, e não como um método para preencher lacunas causais. Nesse sentido, tornam-se contestáveis quaisquer interpretações que também tentem mitigar a necessidade das duas facetas do dolo (consciência e vontade) em face do autor intelectual da infração penal.
+      
+      O conhecimento da infração penal, sem a respectiva vontade, não é suficiente para induzir à conclusão de que tal pessoa concorreu para o crime, uma vez que a teoria do domínio do fato não deveria se confundir com a omissão imprópria (crimes comissivos por omissão).
+      
+      Conclui-se, portanto, sob o norte da Teoria Roxiniana, que ninguém pode ser autor por meramente ocupar uma posição, mas por agir em função de um fato típico. O que se observa é que a teoria do domínio do fato não condena quem, sem ela, seria absolvido.
+      
+      A posição de comando associada ao domínio do fato não se digna a legitimar um animus hipotético decorrente, tão somente, da mera suposição de que o cume de uma organização impinge ao seu ocupante um pertencimento inerente a todo e qualquer produto de crimes oriundos da atividade da organização.
+      
+      A compreensão é a de que, para que ocorra o domínio das ações, o autor, além de concorrer para o fato, tem de dominá-lo; quem concorre, sem dominar, nunca será autor sob esse prisma. Trata-se de uma qualidade especial conferida à autoria que, diga-se de passagem, já se faz presente.
+      
+      Em 8/9/2020, em célebre voto do Ministro Rogério Schietti, no REsp 1.854.893, de sua relatoria, perante a 6ª Turma do STJ, o Magistrado foi pedagógico acerca da interpretação dos recentes julgados:
+      
+      (...) “Apreciando um recurso especial em que se analisava a potencial ocorrência do delito de sonegação fiscal previsto no artigo 1º do inciso II da Lei 8.137/90, o Ministro  foi preciso ao restringir o escopo da teoria do domínio do fato até então malversada, sob sua ótica, pelas instâncias ordinárias. No caso concreto, a acusada assumiu a propriedade de uma empresa de composição gráfica em virtude do falecimento de seu cônjuge e estaria respondendo a ação, segundo a corte de origem, com base na sua condição de proprietária calcada na teoria do domínio do fato.
+      
+      A despeito do empreendimento dispor de profissionais contratados para gerir a contabilidade fiscal, os quais efetivamente operavam a apuração e recolhimento de tributos, a sócia seria responsável pela ocorrência de supressão indevida de ICMS. Destaca-se que não havia no pronunciamento das instâncias ordinárias nenhum registro de qualquer ação da proprietária relacionando a acusada ao delito. Tudo estaria reduzido a sua condição de sócia e proprietária. 
+      
+      O Ministro assentou ser equivocado afirmar que o indivíduo é autor do crime porque detém o domínio do fato se, no plano fático, não há nenhuma circunstância que estabeleça o nexo entre sua conduta e o resultado lesivo. Não haveria, portanto, como considerar, com base na teoria do domínio do fato, que a posição de gestor, diretor ou sócio administrador de uma empresa implique uma presunção de que houve a participação no delito, se não houver, no plano ôntico, alguma circunstância que o vincule à prática delitiva.”3 (Grifo nosso.)
+      
+       In specie, o leading case se amolda à perfeição.
+      
+      Noutro giro, deve-se coibir um recorrente erro axiológico do Estado acusador no sentido de utilizar a teoria do domínio do fato como instrumental de preenchimento de lacuna causal, segundo a máxima de que o integrante de uma posição estratégica é presumivelmente um autor em potencial pelas responsabilidades que detém na organização. A prevalecer essa distorção, serviria a teoria, ao arrepio da intenção de Roxin, como institucionalização da responsabilidade objetiva.
+      
+      Assim, Roxin afiançou que apenas organizações de natureza criminosa, que se encontrem, nesse sentido, dissociadas, apartadas da ordem jurídica, como máfias, grupos terroristas ou ditaduras, conferem ao superior que emite ordens o domínio sobre a atuação concreta e responsável dos executores de suas ordens.
+      
+      Nesse sentindo, nas empresas, conforme se destaca no presente pleito, caso o superior emita ordens ilegais e não haja outro fundamento para a autoria mediata (como erro ou coação), há, em regra, apenas instigação. Segundo a própria doutrina alemã, “nesses casos não se age com o aparato, mas contra o aparato”.4
+      
+      O fundamento da autoria mediata por domínio da organização não repousaria em um poder de mando, mas no funcionamento clandestino, na conformação completamente apartada da ordem jurídica.
+      
+      Assim, corroboro na íntegra a fundamentação do Magistrado de piso, em sua análise vestibular, in litteris:
+      
+      (...) “Ocorre que o simples fato das rés figurarem no contrato social das empresas como sócias-administradoras não permite concluir que fraudaram o procedimento licitatório. 
+      
+      A assinatura dos termos no portal de compras do governo Federal e a declaração que assinaram no momento das habilitações para participarem dos Pregões Eletrônicos nº 03/2017, realizado pelo 3º Batalhão de Engenharia de Combate - 3º BECmb, não comprovam que elas tenham fraudado, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo do procedimento licitatório. Tais documentos provam tão somente que suas empresas desejavam participar do procedimento administrativo. 
+      
+      O Parquet Militar não se desincumbiu de pormenorizar e indicar as condutas das administradoras Eduarla e Raquel. O simples fato deles figurarem como administradoras das empresas APOLL e R. V, respectivamente, não as fazem autoras de prática delitiva, em tese praticada.
+      
+      (...)
+      
+      Como já destacado, analisando o conjunto probatório, verifica-se que não há quaisquer elementos a indicarem que EDUARLA CRISTINA ANASTARI APOLINÁRIO, RAQUEL APOLINÁRIO DA SILVA, tenham praticado os verbos nucleares de frustrar ou fraudar, mediante ajuste ou combinação, o caráter competitivo do procedimento licitatório.
+      
+      (...) 
+      
+      Nesse interim, não há prova, com grau de certeza que uma condenação requer, de que as Rés tenham ajustado, entre si, fraude à competição. Não há nada que comprove que elas tenham pessoalmente participado do pregão eletrônico. Não consta também que elas tenham acessado o ComprasNet e ofertado as propostas e lances no certame. 
+      
+      Pelo contrário, consta que na empresa, as administradoras delegavam responsabilidades, o que é extremamente natural nas sociedades empresariais”. (Grifos nossos.)
+      
+       Além disso, depreende-se do interrogatório de todos os acusados, que eles exerciam a administração das pessoas jurídicas que presentavam, asseverando, quando do evento destacado na Denúncia, que havia profissionais contratados para disputarem as concorrências públicas selecionadas. Para além, afirmaram que a função era desempenhada por estagiários de direito e terceirizados.
+      
+      Daí, a celeuma cinge-se na suposta atividade fraudulenta das referidas pessoas jurídicas, em habilitarem-se nos certames da Força Terrestre, utilizando-se de mesmos aparatos eletrônicos, inclusive computadores, com mesmo número de IP, para simular disputa na concorrência pública, e, por conseguinte, obterem vantagens na contratação.
+      
+      Há, pois, nos autos, um amplo acervo probatório que demonstra de forma inequívoca, que as pessoas jurídicas presentadas pelos denunciados, habilitaram-se nos certames, no tocante a itens específicos do edital. No entanto, conforme intepretação do Juízo primevo, o MPM não se incumbiu de individualizar as condutas dos agentes, de forma a pormenorizar o agir de cada um na suposta atividade ilícita.
+      
+      Acorde as declarações dos réus, no ano de 2017, todas as empresas que administravam possuíam um corpo de funcionários, terceirizados e estagiários, cuja função era a submissão das empresas nos processos licitatórios. Ainda, eles foram unânimes no sentindo de que só começaram a lidar diretamente com o procedimento de concorrência pública após a instalação do período pandêmico, quando, por necessidade econômica, tiveram que reduzir quase por completo o quadro de funcionários.
+      
+      Outrossim, corroboraram a versão dos acusados as testemunhas de defesa. O Sr. Washington José dos Santos (evento 244, vídeos 1 e 2, da APM) declarou que era funcionário da empresa RV e que a apelada RAQUEL APOLINÀRIO era diretora financeira, não realizando pregões eletrônicos à época em que lá trabalhava.
+      
+      Noutro giro, as testemunhas ministeriais apenas demonstraram a participação efetiva das pessoas jurídicas nos referidos pregões, porém, não destacaram que os acusados pessoalmente foram os responsáveis pelos lances nas concorrências públicas ou que instruíram seus funcionários para que os fizessem.
+      
+      No tocante à argumentação do Parquet das Armas de que o grau de parentesco entre os acusados demonstrou o intuito de suposto conluio fraudulento, não há comprovação efetiva da referida empreitada. Certo é que RAQUEL APOLINÁRIO é prima de EDUARLA CRISTINA, e que ANTÕNIO DOZINETE foi casado com a irmã de RAQUEL APOLINÁRIO. No entanto, a relação parental, por si só, não consagra a fraude, apenas que os três eram sócios administradores das empresas que possuíam um mesmo ramo de atividade econômica.
+      
+      Ainda, esclarece a Sentença:
+      
+      (...) “Noutro giro, narra o Ministério Público que ambas as empresas possuem o mesmo número de telefone, [TELEFONE SUPRIMIDO], no cadastro do ComprasNet, o que evidenciaria existência de sociedade empresarial de fachada. 
+      
+      No entanto o endereço constante no evento 8, documento 9, p. 14 e p. 44, conforme esclarece a Defesa, trata dos dados do escritório de contabilidade, na época contratado pelas duas empresas. A própria Ré Eduarla informou que o cadastro da empresa no sistema do ComprasNet foi realizado pelo escritório de contabilidade. 
+      
+      Além disso, a testemunha Arthur de Oliveira, auxiliar contábil, afirmou que o escritório de contabilidade prestava serviços para as empresas e que estas se localizam em endereços distintos. 
+      
+      Por fim, quanto à alegação de que as empresas teriam usado o mesmo endereço IP para realizarem os lances, os próprios Laudos Periciais juntados ao feito destacam que é possível empresas utilizarem mesmo endereço IP, estando em locais distintos (...).     
+      
+      No que pese a demonstração do relatório técnico (evento 37, fls. 534/538 do IPM), de que os lances das empresas R. V. COMÉRCIO DE PRODUTOS DE LIMPEZA LTDA, APOLL COMÉRCIO DE MÓVEIS E MATERIAIS DE CONSTRUÇÃO LTDA e A. DONIZETE DA SILVA – ME, nos dois pregões destacados pelo MPM, foram emitidos por mesmo endereço IP, há nos autos prova de que é possível a identificação de instrumentos eletrônicos em lugares diversos apresentarem o mesmo número de identificação, acorde depoimentos do Maj. Jeferson Espinola de Oliveira e do Maj Josué Cristiano da Silva, que foram uníssonos em afirmar que, em uma mesma estrutura de rede, os computadores que acessarem a internet, por meio de um roteador, podem ter registrado o mesmo endereço IP, mas não é possível afirmar que todos os dispositivos estariam no mesmo espaço físico. Mais uma vez, cito o Decisum:
+      
+      “Os peritos foram claros em afirmar que é possível que o mesmo endereço de IP seja referente a localidades distintas, pois em razão da falta de IPs livres na versão IPv 4, as empresas provedoras têm compartilhado o IP entre diversos clientes simultaneamente (sistema de compartilhamento do protocolo IP – CGNAT) para continuar expandindo suas redes e conectando mais gente, sendo possível que o mesmo endereço de IP seja referente a localidades diversas, desde que as diferentes redes locais se comuniquem com o mesmo ISP (empresa provedora) e este adote o CGNAT, ou seja, ambos clientes de um mesmo ISP podem ter o mesmo endereço IP ao acessar a internet. 
+      
+      É plenamente possível que acessos à internet em diferentes localidades tenham o mesmo endereço de IP se estão sob o mesmo ISP”. (Grifo nosso.)
+      
+      Por derradeiro, quanto à alegação da Acusação de que as empresas teriam se valido de inteligência artificial, com parâmetros pré-definidos, com o objetivo de fraudar a concorrência, aumentando as chances de lograr êxito na licitação, bem como que o intervalo entre os lances nos pregões se deu em milésimos de segundos, melhor sorte não assiste ao MPM.
+      
+      A modalidade de pregão, como corolário licitatório, por si, já pressupõe lances quase que simultâneos em sistema virtual, como característica primordial da competição, o que muitas vezes desencadeia respostas instantâneas dos concorrentes para garantirem êxito no procedimento, o que descortina o argumento acusatório.
+      
+      Dessa forma, tendo em vista a afronta à teoria do domínio do fato, em especial pela não demonstração da autoria imediata e/ou mediata do ilícito licitatório, deve-se imperar o princípio do in dubio pro reo, o que, a contragolpe, consubstancia a mantença da absolvição dos apelados.
+      
+      Ex positis, voto no sentido de conhecer e de negar provimento ao Apelo ministerial, para manter, íntegra, por seus próprios e jurídicos fundamentos, a Sentença absolutória.
+      
+      
+                          	
+      Documento eletrônico assinado por MARIA ELIZABETH GUIMARÃES TEIXEIRA ROCHA, Ministra Relatora, na forma do artigo 1º, inciso III, da Lei 11.419. A conferência da autenticidade do documento está disponível no endereço eletrônico https://eproc2g.stm.jus.br/eproc_2g_prod/externo_controlador.php?acao=consulta_autenticidade_documentos, mediante o preenchimento do código verificador 40001357997v5 e do código CRC ef29e0e8.
+      
+      Informações adicionais da assinatura:
+      Signatário (a): MARIA ELIZABETH GUIMARÃES TEIXEIRA ROCHA
+      Data e Hora: 9/2/2024, às 16:31:45
+      
+      
+      
+       
+      
+      
+      1. HEGLER. Die Merkmale des Verbrechens. In: ZStW 36 (1915). p. 19 e ss., p. 184 e ss.
+      
+      2. SALES, Pedro Henrique Ramos e COSTA, Adriano Sousa. A teoria do domínio do fato e sua extensão punitiva. Disponível em: https://www.conjur.com.br/2020-nov-03/academia-policia-teoria-dominio-fato-extensao-punitiva. Acesso em: 14/3/2023.
+      
+      3. SALES, Pedro Henrique Ramos e COSTA, Adriano Sousa. A teoria do domínio do fato e sua extensão punitiva. Disponível em: https://www.conjur.com.br/2020-nov-03/academia-policia-teoria-dominio-fato-extensao-punitiva. Acesso em: 14/3/2023.
+      
+      4. Schunemann, Leipziger Kommentar, § 25, nm. 130 e ss; FS Roxin, 2011, p.803 e ss.
+      
+       
+      
+                                  	
+                                  	    	
+                                          	7000068-32.2023.7.00.0000
+                                  	
+          	
+                                  	    	
+                                          	40001357997
+                                          	.V5

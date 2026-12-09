@@ -1,0 +1,346 @@
+Documento:40001355890
+                  	
+          	
+          	
+                  	
+      
+      
+      
+                                  	
+       
+                               	Poder Judiciário
+      
+       
+      SUPERIOR TRIBUNAL MILITAR
+       
+                                  	
+      
+                          	
+      
+      
+                                  	
+      
+                          	
+      
+                          	
+                                  	
+      Apelação Criminal  Nº 7000083-98.2023.7.00.0000/PR
+      
+                          	
+      
+                          	
+      
+                  	RELATOR: Ministro CARLOS AUGUSTO AMARAL OLIVEIRA
+      
+      
+                          	
+      
+                                                                 	APELANTE: MINISTÉRIO PÚBLICO MILITAR
+      
+      
+      APELADO: RAQUEL APOLINÁRIO DA SILVA
+      ADVOGADO(A): DENILSON PEREIRA AFONSO DE CARVALHO (OAB SP205939)
+      
+      APELADO: EDUARLA CRISTINA ANASTARI APOLINÁRIO
+      ADVOGADO(A): DENILSON PEREIRA AFONSO DE CARVALHO (OAB SP205939)
+      
+      
+      
+                          	
+      
+                                  	EMENTA
+      
+                          	
+      
+      APELAÇÃO. FRAUDE. CARÁTER COMPETITIVO. PROCEDIMENTO LICITATÓRIO (ART. 90 LEI Nº 8.666/1993) ABSOLVIÇÃO. MPM. IRRESIGNAÇÃO. ENDEREÇOS IGUAIS DE IP. PROPOSTAS IDÊNTICAS. LANCES SUCESSIVOS. ÍNFIMO ESPAÇO DE TEMPO. AUTORIA E MATERIALIDADE. COMPROVAÇÃO. SENTENÇA ABSOLUTÓRIA REFORMADA. DECISÃO POR MAIORIA.
+      
+      Incidem no crime previsto no art. 90 da Lei nº 8.666/93, titulares de empresas diversas que fraudam o caráter competitivo de procedimento licitatório por meio do envio de propostas com igual descrição e valores e de sucessivos lances com parâmetros pré-definidos, em exíguo tempo, nos mesmos endereços de IP, de modo a favorecer suas chances de obter êxito na contratação.
+      
+      O crime do art. 90 da Lei nº 8.666/1993 é formal e prescinde de qualquer prejuízo ao Erário, bastando a fraude ou a frustação no caráter competitivo do procedimento licitatório, por meio de ajuste, combinação ou outro expediente. Inteligência do Enunciado da Súmula nº 645 do STJ.
+      
+      Todas as elementares do tipo estão presentes. As apeladas agiram de forma livre e consciente, buscando o resultado pretendido, vilipendiando o princípio da competividade entre os participantes em benefícios próprios.
+      
+      Comprovadas a autoria e a materialidade delitivas, e não havendo nos autos nenhum elemento que exclua ou atenue a culpabilidade das apeladas, a Sentença deve ser reformada com a condenação de ambas.
+      
+      Provido o apelo do Ministério Público Militar.
+      
+      Decisão por maioria.
+      
+      
+                                  	ACÓRDÃO
+      
+                          	
+      
+      Vistos, relatados e discutidos estes autos, acordam os ministros do Superior Tribunal Militar, em sessão de julgamento virtual, sob a presidência do Ministro Ten Brig Ar FRANCISCO JOSELI PARENTE CAMELO, na conformidade do Extrato da Ata do Julgamento, por unanimidade, em conhecer do Apelo ministerial e, por maioria, em dar-lhe provimento para, reformando a sentença absolutória, condenar as civis EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA à pena de 2 (dois) anos de detenção, como incursas no art. 90 da Lei nº 8.666/93 c/c o art. 9º, inciso III, alínea “a”, do CPM, com o benefício do sursis pelo prazo de 2 (dois) anos, observadas as condições constantes do art. 626, à exceção da alínea “a”, do CPPM, com o regime prisional inicialmente aberto para o seu eventual cumprimento, na forma do art. 33, § 2º, alínea “c”, do Código Penal comum, e com o direito de continuarem recorrendo em liberdade.
+      
+      
+      Brasília, 25 de setembro de 2023.
+      
+      
+                                  	RELATÓRIO
+      
+                          	
+      
+      Trata-se de recurso de apelação, interposto pelo MINISTÉRIO PÚBLICO MILITAR, contra a Sentença proferida pelo Juiz Federal da Justiça Militar da Auditoria da 5ª Circunscrição Judiciária Militar (CJM), em 3 de dezembro de 2022, nos autos da Ação Penal Militar (APM) nº 7000027-80.2021.7.05.0005, a qual julgou improcedente a denúncia e absolveu as civis EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA da imputação contida no art. 90 da Lei nº 8.666, de 21 de junho de 1993, com fundamento no art. 439, alínea “e”, do CPPM.
+      
+      A denúncia registra ter as ora apeladas fraudado o caráter competitivo do Pregão Eletrônico nº 04/2017, no intuito de obter, para si e para outrem, vantagem decorrente da adjudicação do objeto, conforme os fatos a seguir expostos:
+      
+      “Em maio de 2017, durante a elaboração de proposta e a fase de lances do Pregão Eletrônico (Registro de Preços) n.º 04/2017, do 28º Grupo de Artilharia de Campanha, localizado em Criciúma/SC, as denunciadas, por meio dos cadastros das empresas APOLL COMÉRCIO DE MÓVEIS E MATERIAIS PARA CONSTRUÇÃO LTDA (CNPJ n.º 16.889.292/0001-03) e R. V. COMÉRCIO DE PRODUTOS DE LIMPEZA LTDA - EPP (CNPJ n.º 10.872.057/0001-34) (evento 53.12), fraudaram o caráter competitivo do certame através do envio de propostas com igual descrição e valores e envio sucessivo de lances com parâmetros pré-definidos, de modo a favorecer suas chances de obter êxito na contratação.
+      
+      Para tanto, utilizando-se de iguais endereços de IP (52.67.73.149 e 182.210.168.29) (evento 1.3), o que somente seria possível mediante um mesmo roteador de internet (ou seja, em um mesmo espaço físico ou computador) (evento 93.2), já cientes das propostas e lances de ambas, remetiam, possivelmente com o auxílio de meio informatizado (programa de computador; ‘robô’), propostas com igual descrição e valores, ofertavam lances sucessivos, alguns com igual valor no intervalo de poucos milissegundos, de modo a dificultar a concorrência dos demais licitantes e assim permitir que, ora uma ora outra, se sagrassem vencedoras do certame.
+      
+      Ademais, constatou-se que os denunciados e os demais sócios das empresas possuem vínculos de afinidade e parentesco, sendo que as denunciadas são primas e, inquiridas, ambas indicaram funcionário em comum (Washington José dos Santos) como supostamente responsável pelas licitações das empresas (evento 1.3).
+      
+      Observa-se então a ausência de independência das propostas e lances, haja vista que seguiam os mesmos parâmetros e valores, bem como originados dos mesmos computadores, o que demonstra o prévio conhecimento de seus elementos entre as denunciadas.
+      
+      Assim, restam demonstrados os elementos indiciários de que EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA, conscientes da ilicitude e reprovabilidade de suas condutas, dolosamente, mediante ajuste, fraudaram o caráter competitivo do Pregão Eletrônico n.º 04/2017, no intuito de obter, para si e para outrem, vantagem decorrente da adjudicação do objeto.
+      
+      A materialidade e autoria restam comprovadas pela prova documental acostada aos eventos 1, 53 e 93.
+      
+      Tal conduta é tipificada como crime de natureza militar, nos termos do art. 9º, inc. I II, 'a', do Código Penal Militar.
+      
+      Diante do exposto, este Órgão do MINISTÉRIO PÚBLICO MILITAR oferece denúncia em desfavor de EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA, dando-as como incursas nas sanções do artigo 90 da Lei n.º 8.666/93, requerendo a V. Ex.ª que, uma vez recebida a presente denúncia, sejam as denunciadas citadas para se ver processar e julgar, e, se comprovado o delito, condenadas, inquirindo-se, para tanto, as testemunhas a seguir arroladas. (APM 7000027-80.2021.7.05.0005, Evento 1, DENUNCIA1).
+      
+      Recebida a denúncia em 18 de fevereiro de 2021, as acusadas foram regularmente citadas: RAQUEL APOLINÁRIO DA SILVA, em 4/5/2021 (APM 7000027-80.2021.7.05.0005, Evento 31); e EDUARLA CRISTINA ANATARI APOLINÁRIO, no dia seguinte (APM 7000027-80.2021.7.05.0005, Evento 36).
+      
+      Constam dos autos, entre outros, os seguintes documentos:
+      
+      Comprovante de Solicitação de Pesquisa nº 2933/2017, do Ministério Público Federal (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM3, fl. 22);
+      Relatório de Pesquisa nº 5893/2017 do Ministério Público Federal, referente à empresa R.V. Comércio de Produtos de Limpeza Ltda. (IPM 7000301-15.2019.7.05.00055, Evento 1, IPM3, fls. 23/25);
+      Relatório de Pesquisa nº 5893/2017 do Ministério Público Federal, referente à empresa APOLL – Comércio de Móveis e Materiais de Construção Ltda-ME. (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM3, fls. 26/28);
+      Informações sobre o Pregão Eletrônico nº 04/2017 (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO1, fls. 4/6);
+      Extrato da elaboração da proposta inserido no sistema do Pregão Eletrônico nº 04/2017 (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO1, fls. 8/28);
+      Extrato dos lances retirado da Ata de Registro de Preços do Pregão Eletrônico nº 04/2017 (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO1, fls. 29/35 e ANEXO2, fls. 1/27);
+      Quadro resumo dos documentos encontrados no processo (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO2, fls. 28/29);
+      Nota de empenho (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO2, fl. 30);
+      Ata de Registro de Preços (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO2, fls. 31/34);
+      Declaração de Elaboração Independente de Proposta – Eduarla Apolinário (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO2, fl. 35);
+      Declaração de Inexistência de Fato Superveniente – Eduarla Apolinário (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO2, fl. 36);
+      Declaração de Elaboração Independente de Proposta – Raquel Silva (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO2, fl. 37);
+      Declaração de Inexistência de Fato Superveniente – Raquel Silva (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO2, fl. 38);
+      Resultado por Fornecedor (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO8);
+      Termo de Referência do Pregão Eletrônico nº 04/2017 (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO9);
+      Parecer Técnico (IPM 7000301-15.2019.7.05.0005, Evento 107, OUT2 e PAREC_MP3);
+      Certidões criminais negativas (APM 7000027-80.2021.7.05.0005, Eventos 3 e 8);
+      Relatório de rastreamento de IP (APM 7000027-80.2021.7.05.0005, Evento 240); e
+      Cópia da Sentença absolutória (APM 7000027-50.2020.7.03.0303, Evento 247, ANEXO2).
+      
+      Arroladas pelo Ministério Público Militar, foram ouvidas, no dia 2 de agosto de 2021, as seguintes testemunhas:
+      
+      1º Ten. MARCELO LUÍS KONRATH (APM 7000027-80.2021.7.05.0005, Evento 71, VIDEO1);
+      3º Sgt. MAILON ABEL DA SILVA (APM 7000027-80.2021.7.05.0005, Evento 71, VIDEO2); e
+      Cap. WAGNER COMIN SONÁGLI (APM 7000027-80.2021.7.05.0005, Evento 71, VIDEO3/4).
+      
+      Pela Defesa, foram ouvidas, em 4 de outubro de 2021, as testemunhas:
+      
+      ARTHUR DE OLIVEIRA GONÇALVES (APM 7000027-80.2021.7.05.0005, Evento 89, VIDEO1); e
+      WASHINGTON JOSÉ DOS SANTOS (APM 7000027-80.2021.7.05.0005, Evento 89, VIDEO2).
+      
+      Em 16 de fevereiro de 2022, foi ouvida como testemunha referida ANTONIO DONIZETE DA SILVA (APM 7000027-80.2021.7.05.0005, Evento 149).
+      
+      No dia 11 de novembro de 2021, a Defesa informou a instauração do inquérito policial nº 5007997-52.2019.4.04.04.7204 na Justiça Federal. A denúncia foi oferecida pelo Ministério Público Federal, em 3 de agosto de 2021, em desfavor das acusadas, por fraude no caráter competitivo do Pregão Eletrônico 04/2017, do 28º Grupo de Artilharia de Campanha em Criciúma/SC. A exordial foi recebida pelo Juiz Federal da 1ª Vara Federal de Criciúma no dia 5 de agosto de 2021.
+      
+      Em Decisão datada de 10 de dezembro de 2021, o Juiz Federal da 1ª Vara Federal de Criciúma declinou da competência para o processamento e julgamento das acusadas em favor da Auditoria da 5ª CJM, com fundamento no art. 109 do Código de Processo Penal comum (APM 7000027-80.2021.7.05.0005, Evento 127, DEC2).
+      
+      No dia 6 de julho de 2022, as acusadas EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA foram regularmente qualificadas e interrogadas (APM 7000027-80.2021.7.05.0005, Evento 210).
+      
+      Na fase do art. 427 do CPPM, o Ministério Público Militar nada requereu (APM 7000027-80.2021.7.05.0005, Evento 214). Não houve manifestação da Defesa.
+      
+      Em alegações escritas, o Ministério Público Militar pugnou pela condenação das acusadas nas sanções penais previstas no art. 90 da Lei nº 8.666/1993, por considerar comprovada a fraude na competividade do Pregão Eletrônico nº 04/2017, “uma vez que, cientes da ausência de independência das propostas e lances, falsearam a competição entre as empresas R.V. e APOLL de modo a sagrarem-se vencedoras dos itens de seu interesse no certame.” (APM 7000027-80.2021.7.05.0005, Evento 224, fl. 15).
+      
+      Na mesma fase, embora intempestiva, a Defesa constituída das rés (APM 7000027-80.2021.7.05.0005, Evento 231) requereu a absolvição de ambas, com fundamento nas alíneas “c” e “e” do art. 439 do CPPM. Subsidiariamente, pugnou pela fixação da pena-base no mínimo legal, pelo afastamento de qualquer agravante ou majorante, pela fixação do regime inicial aberto, pela substituição da pena privativa de liberdade por restritiva de direito, com fundamento no art. 44 do CP, e, de forma residual, pela suspensão condicional da pena, nos termos do art. 77 do CP (APM 7000027-80.2021.7.05.0005, Evento 231).
+      
+      Em 3 de dezembro de 2022, o Juiz Federal da Justiça Militar julgou improcedente a denúncia e absolveu as acusadas, com fundamento no art. 439, alínea “e”, do CPPM, por não haver prova suficiente para a condenação (APM 7000027-80.2021.7.05.0005, Evento 251).
+      
+      Conforme certidão acostada no evento 278 do processo originário, a Sentença transitou em julgado para a Defesa em 17 de janeiro de 2023 (APM 7000027-80.2021.7.05.0005, Evento 278).
+      
+      O Ministério Público Militar foi intimado pelo sistema e-Proc em 10 de janeiro de 2023 e interpôs o presente apelo no dia 13 seguinte (APM nº 7000027-80.2021.7.05.0005, Eventos 254 e 274).
+      
+      Em suas razões recursais, o Ministério Público Militar discordou dos fundamentos da sentença absolutória, a qual acolheu a dúvida em favor das agora apeladas EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA, diante da inexistência de prova suficiente para a condenação. Alegou que os documentos apontam eventual conluio das empresas APOLL COMÉRCIO DE MÓVEIS E MATERIAIS PARA CONSTRUÇÃO LTDA (CNPJ n.º 16.889.292/0001-03) e R. V. COMÉRCIO DE PRODUTOS DE LIMPEZA LTDA - EPP (CNPJ n.º 10.872.057/0001-34) ao utilizarem os mesmos endereços de IP (52.67.73.149 e 186.210.168.29) para o oferecimento de lances e propostas no Pregão Eletrônico nº 04/2017. Destacou que ambas eram primas, possuíam o mesmo endereço de e-mail e telefone perante a Receita Federal, além do mesmo funcionário responsável pelas licitações. Aduziu que as propostas apresentadas tinham o mesmo valor e descrição do objeto e foram apresentadas no mesmo dia, apenas com diferença de minutos entre elas. Na fase de lances, destacou que as empresas apresentaram valores sucessivos, que dificultou a concorrência das demais empresas participantes. Pugnou pela reforma da sentença, para condenar as civis EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA nas sanções do art. 90 da Lei nº 8.666/1993 (Evento 1, RAZAPELCRIM2).
+      
+      Em contrarrazões, a Defesa sustentou que os elementos colhidos na fase inquisitorial não foram confirmados pela prova produzida na instrução processual. Destacou que ambas não realizaram as propostas e os lances no procedimento, bem como não orientaram a participação, pois tinham funcionários capacitados e responsáveis por essa atividade dentro da empresa. Ressaltou que o Ministério Público Militar atribuiu a autoria às Apeladas por dedução, por serem sócias proprietárias das empresas licitantes, sem comprovar que tenham concorrido para os supostos fatos narrados ao longo da instrução processual. Pugnou pelo desprovimento do recurso de apelação, de modo a manter a sentença absolutória na íntegra.
+      
+      Subsidiariamente, em caso da reforma da Sentença, requereu que a dosimetria seja aplicada com base nos princípios da proporcionalidade e da razoabilidade, reiterando todos os pedidos constantes nas alegações escritas: a fixação da pena-base no mínimo legal, o afastamento de qualquer agravante ou majorante, o regime aberto para o cumprimento da pena, a substituição da pena privativa de liberdade por restritiva de direitos e, de forma residual, a suspensão condicional da pena (Evento 1, CONTRAZAP3).
+      
+      Aportando os autos nesta Instância Superior, a Secretaria Judiciária certificou a existência, em relação às recorrentes, da Apelação nº 7000364-88.2022.7.00.0000, Relator: Ministro JOSÉ BARROSO FILHO, e da Apelação nº 7000068-32.2023.7.00.0000, ainda em curso, Relatora: Ministra MARIA ELIZABETH GUIMARÃES TEIXEIRA ROCHA (Evento 4).
+      
+      Instada se manifestar, a Procuradoria-Geral da Justiça Militar, em parecer da lavra do Subprocurador-Geral Dr. Samuel Pereira, opinou pelo provimento do apelo, para condenar ambas as Apeladas (Evento 6).
+      
+      O Ministro-Revisor teve vista eletrônica dos autos.
+      
+      É o Relatório.
+      
+      
+                                  	VOTO
+      
+                          	
+      
+      O recurso é tempestivo e foi interposto por parte legítima e interessada, razão pela qual merece ser conhecido.
+      
+      Insurge o Ministério Público Militar contra a Sentença, que absolveu as civis EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA do crime de fraude no caráter competitivo de procedimento licitatório, capitulado no art. 90 da Lei nº 8.666, de 21 de junho de 1993.
+      
+      Segundo o MPM, as ora Apeladas, no mês de maio de 2017, durante as fases de elaboração de propostas e de oferecimento de lances no Pregão Eletrônico nº 04/2017, para aquisição de materiais para manutenção de bens imóveis, do 28º Grupo de Artilharia de Campanha do Exército Brasileiro, sediado na cidade de Criciúma, Santa Catarina, utilizando os mesmos endereços de IP, fraudaram o caráter competitivo do certame por meio do envio de propostas com igual descrição e valores e de sucessivos lances com parâmetros pré-definidos, de modo a favorecer suas chances de obter êxito na contratação.
+      
+      Contudo, o Juiz Federal da Justiça Militar da Auditoria da 5ª CJM absolveu ambas, com fundamento no art. 439, alínea “e”, do Código de Processo Penal Militar, por não haver prova suficiente para a condenação, e ressaltou: “Os indícios de materialidade e autoria, embora presentes, afiguram-se insuficientes para um juízo seguro dos fatos, apto ao decreto condenatório.”
+      
+      Contra a decisão, o Parquet Milicien destaca:
+      
+      “[...]
+      
+      De toda a prova acostada aos autos, restou claramente comprovado que as Acusadas, plenamente conscientes e com vontade de praticar a conduta, fraudaram a competitividade do Pregão Eletrônico n.º 04/2017, uma vez que, cientes da ausência de independência das propostas e lances, falsearam a competição entre as empresas R.V. e APOLL de modo a sagrarem-se vencedoras dos itens de seu interesse no certame.
+      
+      [...]”. (Evento 1, RAZAPELCRIM2), fls. 9/10.)
+      
+      O crime em comento estava assim descrito no art. 90 da Lei nº 8.666/93, antes da alteração trazida pela Lei nº 14.133/2021, in verbis:
+      
+      Art. 90. Frustrar ou fraudar, mediante ajuste, combinação ou qualquer outro expediente, o caráter competitivo do procedimento licitatório, com o intuito de obter, para si ou para outrem, vantagem decorrente da adjudicação do objeto da licitação: 
+      
+      Pena – detenção, de 2 (dois) a 4 (quatro) anos, e multa.
+      
+      Segundo a doutrina:
+      
+      “A norma penal do art. 90 da Lei nº 8.666/93 resguarda a competitividade da licitação, a qual é fundamental para viabilizar os objetivos constitucionais que motivaram a sua exigência para as contratações pretendidas pelo Poder Público. A disputa é inerente à licitação e as condutas descritas no tipo penal procuram justamente frustrar ou fraudar esse seu caráter competitivo, mediante ajuste, combinação ou outro expediente, com o intuito de obtenção de vantagem decorrente da adjudicação do objeto do certamente.” (NEVES, Cícero Robson Coimbra. Manual de Crimes Extravagantes, Salvador: Editora JusPodivm, 2021. Crime Militar e Extravagante de Licitações e Contratos, Lei nº 8.666/93, Luciano Coca Gonçalves, pág. 805).
+      
+      Com a devida venia ao entendimento da autoridade sentenciante, a materialidade está sobejamente demonstrada nos autos.
+      
+      De acordo com a consulta na base de dados da Receita Federal, constatou-se que as empresas APOLL – COMÉRCIO DE MÓVEIS E MATERIAIS PARA CONSTRUÇÃO, CNPJ 16.889.202/0001/03; e R.V COMÉRICO DE PRODUTOS DE LIMPEZA LTDA – EPP, CNPJ 10.872.057/0001-34, embora sediadas em endereços distintos na cidade de Franca, em São Paulo, possuíam os mesmos telefone e e-mail (IPM 7000301-15.2019.7.05.00055, Evento 1, IPM3, fls. 23/28).
+      
+      Dos documentos juntados ao Inquérito Policial Militar, verifica-se que as empresas, em 26 de maio de 2019, por meio do IP 52.67.73.149, diferenciando-se apenas nos login “rvlimpeza” e “37224357”, apresentaram, com pouquíssima diferença de tempo, propostas com igualdade de marca, de fabricante, de modelo/versão, de descrição detalhada do objeto ofertado e de preço, nos seguintes itens:
+      
+      Item: 179: REVESTIMENTO PISO (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM2, fl. 20);
+      Item: 182: REVESTIMENTO PISO (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM2, fl. 27);
+      Item: 198: TELHA (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM2, fl. 29);
+      Item: 200: TELHA (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM2, fl. 33);
+      Item: 201: TELHA (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM3, fl. 1);
+      Item: 202: TELHA (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM3, fl. 3); e
+      Item: 203: TELHA (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM3, fls. 5/6).
+      
+      Na descrição do objeto constante do item 179, o mesmo erro de ortografia na palavra “azuleijo” foi verificado, o que reforça a duplicidade nas propostas enviadas em evidente conluio entre as empresas.
+      
+      Na fase de lance, realizada em 30 de maio de 2017 (IPM, Evento 53, Anexos 1 e 2), por meio do IP 186.210.168.29, novamente diferenciando-se apenas pelos logins “rvlimpeza” e “37224357”, as duas empresas apresentaram valores sucessivos, com diferença de segundos, média de 3 a 4 segundos, fazendo com que permanecessem como primeiras colocadas, o que, segundo o relatório do IPM, “em condições normais e não existindo ligação direta entre as empresas tal equívoco jamais poderia ocorrer” (IPM 7000301-15.2019.7.05.0005, Evento 1, IPM3, fl. 30).
+      
+      Ainda sobre o modus operandi das empresas na fase de lances, foi aventada a utilização de “robôs”, conforme Parecer Técnico acostado ao evento 107 do IPM, cito:
+      
+      “1. Conforme solicitação contida no Ofício da referência, este Oficial é de parecer, salvo melhor juízo, foi utilizado a prática ‘robô para lances’ para lançamento das informações no ComprasNet, conforme análise das informações das páginas 360 e 361 do IPM.
+      
+      2. Para isso, foi identificado que o endereço IP 186.210.168.29 pertence à Algar Telecom S/A, conforme ofício em anexo, cujas informações de cliente a operadora não possuía mais em seu banco de dados. Entretanto, dado o tempo aproximado entre os lances, de cerca de 3 (três) segundos para todos os lances e com o mesmo endereço de IP, chegou-se à conclusão da utilização de ‘robôs’ para os lances, ou seja, lançamento automatizado de lances para 2 (dois) ou mais fornecedores a partir do mesmo computador ou equipamento.” (IPM, evento 107, PAREC_MP3).
+      
+      A utilização de dispositivo de envio automático de lances no site de compras do governo pode ser percebida por meio de lançamentos sucessivos em tempo bastante exíguo, o que seria humanamente impossível. Esse fato ocorreu com as empresas APOLL – COMÉRCIO DE MÓVEIS E MATERIAIS PARA CONSTRUÇÃO e R.V COMÉRICO DE PRODUTOS DE LIMPEZA LTDA – EPP, conforme se verifica no Extrato de lances constante da Ata de Registro de Preços do Pregão nº 04/2017 (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO1, fls. 29/35 e ANEXO2, fls. 1/27).
+      
+      Sobre o tema, manifestou-se o Ministro do Tribunal de Contas da União Valmir Campelo, no Acórdão nº 2601/2011, julgado em 28 de setembro de 2011, cito:
+      
+      “3. O acima relatado mostrou que, em pregões eletrônicos conduzidos via portal Comprasnet:
+      
+      a) é possível aos usuários de dispositivos de envio automático de lances (robôs) a remessa de lances em frações de segundo após o lance anterior, o que ocorre durante todo o período de iminência do pregão;
+      
+      b) com a possibilidade de cobrir lances em frações de segundo, o usuário do robô pode ficar à frente do certame na maior parte do tempo, logrando assim probabilidade maior (e real) de ser o licitante com o lance vencedor no momento do encerramento do pregão, que é aleatório;
+      
+      c) ciente dessa probabilidade, que pode chegar a ser maior que 70%, o licitante usuário do robô pode simplesmente cobrir os lances dos concorrentes por alguns reais ou apenas centavos, não representando, portanto, vantagem de cunho econômico para a Administração.” (Acórdão 2601/2011. Plenário do TCU, Ministro Valmir Campelo, julgado em 28/9/2011).
+      
+      Conforme consignado na Sentença, embora não tenha encontrado provas suficientes para a condenação, o magistrado reconheceu a possibilidade de que a partir de um mesmo roteador, dois computadores aparecessem no sistema COMPRASNET com um único número de IP. Contudo, diante dos endereços em países distintos, Brasil e Coreia do Sul, obtidos por meio do rastreamento de IP, ele afastou a possibilidade de as empresas utilizarem o mesmo espaço físico durante o certame, destaco:
+      
+      "Extrai-se também que o Protocolo IPv4 permite que, a partir de um mesmo roteador, dois computadores, que possuem diferentes IPs internos, apareçam para o sistema COMPRASNET como um único número de IP.
+      
+      Por esse motivo, requisitou-se ao Sr. Encarregado do IPM esclarecer o local/endereço onde estava situado o roteador a partir do qual as empresas das rés participaram do certame. Afinal, se estivessem no mesmo ambiente físico ou na mesma edificação, isso seria mais um indício a apontar para o irrogado conluio.
+      
+      O relatório dessa diligência está no evento 240. Nele o Sr. Encarregado do IPM informou que, mediante pesquisas em sites especializados em rastreamento de IPs, o IP informado com o número 52.67.73.149 resulta em um endereço na cidade de São Paulo-SP, enquanto o IP informado com o número 182.210.168.29 resulta em um endereço na Coreia do Sul.
+      
+      Verifica-se, então, não ter sido possível confirmar se os computadores em questão estavam, de fato, simultaneamente, sendo utilizados em um mesmo espaço físico enquanto os lances eram enviados.” (APM 7000027-80.2021.7.05.0005, Evento 251).
+      
+      De fato, consta dos autos, evento 240 do processo originário, que os IP utilizados pelas empresas, supostamente, estariam sediados no Brasil e na Coreia do Sul. Contudo, deve se destacar que foi informado para pesquisa o IP incorreto, 182.210.168.29, provedor “LG POWERCOMM”, quando o correto seria 186.210.168.29 “ALGAR TELECOM S.A”. O erro material surgiu na Denúncia, mas não se coaduna com os documentos constantes do Inquérito Policial Militar, principalmente com o relatório “Consulta de Log Fornecedor – Itens de Pregão”, os quais têm, como número de IP 186.210.168.29 (IPM 7000301-15.2019.7.05.0005, evento 53, Anexo12, fls. 3/6). Dessa forma, o equívoco na indicação do número de IP 182.210.168.29 na Denúncia e na Sentença não autoriza por si só a dúvida em favor das acusadas, tendo em vista as provas levantadas no inquérito policial indicarem o uso tanto dos computadores de IP nº 186.210.168.29 quanto o de IP nº 52.67.73.149, ambos utilizados pelas duas empresas em momentos distintos do processo licitatório, apresentação de propostas e fase de lances, em operações com intervalos bastante curtos, em média de 2 (dois) a 3 (três) segundos. Dessa forma, mostram-se incontroversas a autoria e a materialidade delitivas.
+      
+      Ainda que essa informação estivesse isenta de erro, a localização do IP depende do provedor utilizado. Sobre a localização geográfica de um IP, destaco as informações abaixo:
+      
+      “[...]
+      
+      É verdade que a localização exata de um endereço IP é bem difícil de determinar. Como o endereço IP pertence ao provedor de acesso, é o provedor que gerencia como eles são atribuídos.
+      
+      Ou seja, se um provedor opera em muitas regiões, apontar a localização exata do IP torna-se uma ‘arte’ que depende de uma observação de como aquele provedor gerencia sua rede – quais IPs a quais regiões.
+      
+      O detalhe é que o próprio provedor pode ter exceções ou mudar a configuração dependendo da necessidade, o que diminui as chances de a localização estar correta. Se um provedor funciona em apenas uma cidade, a localização do endereço IP é mais óbvia.
+      
+      O conjunto de técnicas fundamentadas na observação da atribuição dos endereços e nos registros públicos de atribuição é chamado de ‘GeoIP’ ou ‘geolocalização por IP’. Cada serviço de localização pode se basear em dados diferentes e, portanto, podem divergir em alguns resultados.
+      
+      [...]” (Rohr, Altieres. Como funciona a localização geográfica de um IP? Disponível em <>. Acesso em 16/5/23 às 16h23).
+      
+      Não é demais relembrar que, no dia 26 de maio de 2017, ambas apresentaram as propostas por meio do IP 52.67.73.149, com diferença apenas de login. No dia 30 de maio de 2017, a mesma ocorrência foi constatada, com os lances ofertados pelo IP 186.210.168.29, o que só seria possível com a utilização do mesmo roteador.
+      
+      Sobre o assunto, destaco a oitiva da testemunha Capitão WAGNER COMIN SONÁGLIO retirado da Sentença, in verbis:
+      
+      “[...] que atualmente existem dois tipos de IP, o IPv4 e o IPv6 o IP é o endereço de informática de tudo o que está conectado na rede. Atualmente é usado o IPv4, e em todo lugar que recebe internet tem um IP e existem os endereços da rede interna, como por exemplo se tivesse que entregar uma encomenda na rua Bocaiuva em tal número a encomenda chegaria no quartel, e o Soldado que recebe a encomenda seria o roteador IPv4 e ele saberia a quem entregar a encomenda dentro do quartel, esse seria o funcionamento do IPv4 o endereço dos equipamentos que estão conectados na internet; que o IPv6 é o mais moderno, mas quase ninguém usa, geralmente é usado o IPv4 o qual tem certas limitações; que o IPv6 funciona diferente, cada equipamento tem um endereço válido para a internet, e a diferença do IPv4 é que ele pode ter endereço local, mas ao passar pelo roteador ele é apenas um endereço já no IPv6 cada equipamento tem um endereço válido pela internet; que em 2017 e até hoje em dia é mais usando o IPv4, mas já existia o IPv6, o qual é fácil de identificar já que ele tem 4 campos e o IPv6 vai de 0 a 9 e de A a F existem letras misturadas e seis campos; que os IPs da denúncia são IPv4; que duas pessoas usando dois computadores e o mesmo roteador na mesma casa não vão ter o mesmo IP na rede interna, para que não haja conflito, mas para o site acessado vai parecer o mesmo endereço de IP; que para ter o mesmo IP a pessoa deve usar a mesma máquina ou mesmo ponto de acesso a internet; que dois computares na mesma casa e na mesma rede ao realizarem o pregão, terão o mesmo número de IP; que para o compras Net vai aparecer o mesmo IP; [...].” (APM 700002780.2021.7.05.0005, evento 251).
+      
+      Devidamente comprovada a materialidade, passo à análise da autoria delitiva.
+      
+      No interesse das Apeladas, a Defesa constituída assevera se tratar de coincidências, sem a comprovação da conduta ilegal por parte das Apeladas e do dolo específico necessário, in verbis:
+      
+      “Nesse sentido, verifica-se que não há nos autos prova de que as Apeladas tenham cometido o fato típico a elas imputado, conluiado entre si e de que tinham o intuito de obter vantagem indevida decorrente da adjudicação do objeto da licitação, uma vez que dessa forma não se deram os fatos. O Apelante recorre a meras coincidências e fatos que nada provam quanto à suposta conduta ilegal atribuída às Acusadas, sendo que não há evidência de que as Apeladas tenham acessado o ComprasNet e ofertado as propostas e lances no certame e com o dolo específico necessário.”
+      
+      Atribuir às apeladas a autoria pelo crime em comento, simplesmente por serem sócias administradoras das empresas, não se coaduna com o ordenamento jurídico pátrio, o qual afasta a responsabilidade penal objetiva.
+      
+      Contudo, embora neguem que tenham ofertado as propostas e realizado os lances no mencionado certame, ambas tinham ciência dos fatos e atraíram a responsabilidade para si, ao assinarem Declaração de Elaboração Independente de Proposta, estando “plenamente ciente do teor e da extensão desta declaração e que detém plenos poderes e informações para firmá-las” (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO2, fl. 35 e 37).
+      
+      Não é demais destacar que as apeladas, como gestoras, eram as interessadas no êxito das empresas no certame licitatório, com a adjudicação de itens licitados e a obtenção de vantagens financeiras provenientes do contrato com a Administração Militar. Qualquer outra pessoa que estivesse nutrindo o Sistema COMPRASNET estaria, no mínimo, atuando por ordem e em benefício das empresas das Apeladas.
+      
+      O relatório “Resultado por Fornecedor” demonstra que a empresa R.V COMÉRICO DE PRODUTOS DE LIMPEZA LTDA – EPP foi vencedora nos seguintes itens: 116, 202, 203, 509, 513, 523 e 525, com contratação dos itens 203 e 523 (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO 11, fls. 2/3).
+      
+      Por sua vez, a APOLL – COMÉRCIO DE MÓVEIS E MATERIAIS PARA CONSTRUÇÃO venceu os itens 179, 182, 198, 200, 442, 511 e 522, com contratação dos itens 198 e 522 (IPM 7000301-15.2019.7.05.0005, Evento 53, ANEXO 11, fl. 4).
+      
+      A considerar esse entendimento, cai por terra o argumento defensivo da falta de indicação pelo Parquet de qual vantagem obteriam com a adjudicação do objeto pelas empresas.
+      
+      Ressalta-se que o crime do art. 90 da Lei nº 8.666/1993 é formal e prescinde de qualquer prejuízo ao Erário, bastando a fraude ou a frustração no caráter competitivo do procedimento licitatório, por meio de ajuste, combinação ou outro expediente, conforme entendimento do Superior Tribunal de Justiça no Enunciado nº 645 da Súmula de Jurisprudência do STJ, in verbis:
+      
+      “O crime de fraude à licitação é formal, e sua consumação prescinde da comprovação do prejuízo ou da obtenção de vantagem.”
+      
+      Por fim, vale destacar as observações pontuadas pela Procuradoria-Geral da Justiça Militar, em parecer do Subprocurador-Geral Dr. Samuel Pereira, in verbis:
+      
+      “[...]
+      
+      8. Possuíam a mesma empresa de contabilidade, mesmo telefone e e-mail perante a Receita Federal, bem como indicaram o mesmo funcionário como responsável pelas licitações, corroborando com os indícios de confusão patrimonial e participação conjunta no certame.
+      
+      9. Alegação de que havia funcionários responsáveis pelas licitações, com acesso ao login e senha não justifica o afastamento da responsabilidade das acusadas justamente pelo fato das propostas estarem assinadas pelas Acusadas. 
+      
+      É inconcebível cogitar que as acusadas desconheciam a fraude cometida no certame licitatório, pelo simples fato de terem delegado poderes de administração a funcionários das empresas para atuarem em tal área.
+      
+      [...]”. (Evento 6, fls. 5/6).
+      
+      O fato de as sócias-administradoras das empresas serem primas não é, por si só, suficiente para atribuir a ambas a autoria do crime. Contudo, ao se analisar o grau de parentesco juntamente com as demais provas dos autos, conclui-se que facilitou, sobremaneira, a combinação de procedimentos idênticos que foram adotados nas fases de oferecimento de propostas e de lances.
+      
+      Assim, as Apeladas agiram em comunhão de desígnios objetivando sagrarem-se vencedoras no Pregão Eletrônico nº 04/2017, realizado no âmbito do 28º Grupo de Artilharia de Campanha, por meio de fraude no caráter competitivo da licitação, estabelecendo uma relação de causalidade com a conduta e o fato típico.
+      
+      Todas as elementares do tipo estão presentes, bem como autoria e materialidade devidamente delineadas. As apeladas agiram de forma livre e consciente, buscando o resultado pretendido, vilipendiando o princípio da competividade entre os participantes em benefícios próprios.
+      
+      Assim, comprovadas a autoria e a materialidade delitivas, e não havendo nos autos nenhum elemento que exclua ou atenue a culpabilidade das apeladas, passo à dosimetria da pena.
+      
+      Em observância às circunstâncias do art. 69 do CPM, verifica-se a primariedade, embora já exista condenação, e os bons antecedentes da Apelada EDUARLA CRISTINA ANASTARI APOLINÁRIO. Ausentes eventuais circunstâncias de caráter negativo, fixo a pena-base em 2 (dois) anos de detenção, por incursão no art. 90 da Lei nº 8.666/93, a qual fica definida nesse quantum em face da ausência de circunstâncias genéricas, atenuantes e agravantes, e de causas de aumento ou de diminuição de pena.
+      
+      Do mesmo modo, a Apelada RAQUEL APOLINÁRIO DA SILVA também é primária e de bons antecedentes, sem circunstâncias negativas, nos termos do art. 69 do CPM, motivo pelo qual fixo a pena-base no mínimo legal de 2 (dois) anos de detenção, como incursa no art. 90 da Lei nº 8.666/93. Frente à ausência de circunstâncias genéricas, de atenuantes ou agravantes, e de causas minorantes ou majorantes, torna-se definitiva nesse patamar.
+      
+      Preenchidos os requisitos legais dispostos no art. 84, incisos I e II, do CPM, concedo a ambas o benefício do sursis, estabelecendo o período de prova em 2 (dois) anos, observadas as condições constantes do art. 626 do CPPM, à exceção da alínea “a”, e delego ao Juízo sentenciante a presidência da audiência admonitória, na forma do art. 611 do mencionado Diploma Processual Penal Castrense.
+      
+      Em caso de renúncia ou revogação do benefício ora concedido, fixo, para as duas, o regime prisional inicialmente aberto para o cumprimento da pena, conforme estabelece o art. 33, § 2º, alínea “c”, do Código Penal comum, assegurando às apeladas o direito de continuarem recorrendo em liberdade.
+      
+      Diante do exposto, voto no sentido de conhecer do Apelo ministerial e de dar-lhe provimento para, reformando a sentença absolutória, condenar as civis EDUARLA CRISTINA ANASTARI APOLINÁRIO e RAQUEL APOLINÁRIO DA SILVA à pena de 2 (dois) anos de detenção, como incursas no art. 90 da Lei nº 8.666/93 c/c o art. 9º, inciso III, alínea “a”, do CPM, com o benefício do sursis pelo prazo de 2 (dois) anos, observadas as condições constantes do art. 626, à exceção da alínea “a”, do CPPM, com o regime prisional inicialmente aberto para o seu eventual cumprimento, na forma do art. 33, § 2º, alínea “c”, do Código Penal comum, e com o direito de continuarem recorrendo em liberdade.
+      
+      
+                          	
+      Documento eletrônico assinado por CARLOS AUGUSTO AMARAL OLIVEIRA, Ministro Relator, na forma do artigo 1º, inciso III, da Lei 11.419. A conferência da autenticidade do documento está disponível no endereço eletrônico https://eproc2g.stm.jus.br/eproc_2g_prod/externo_controlador.php?acao=consulta_autenticidade_documentos, mediante o preenchimento do código verificador 40001355890v13 e do código CRC 49df7794.
+      
+      Informações adicionais da assinatura:
+      Signatário (a): CARLOS AUGUSTO AMARAL OLIVEIRA
+      Data e Hora: 25/10/2023, às 14:35:52
+      
+      
+      
+       
+      
+      
+       
+      
+                                  	
+                                  	    	
+                                          	7000083-98.2023.7.00.0000
+                                  	
+          	
+                                  	    	
+                                          	40001355890
+                                          	.V13
