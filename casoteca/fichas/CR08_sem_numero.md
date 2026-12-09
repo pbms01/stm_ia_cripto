@@ -18,6 +18,8 @@ Processo não localizado (Justiça Militar de Goiás, ação penal militar), dec
 
 **Tópicos do curso.** 9, 10
 
+**Processos relacionados.** 5676682-71.2023.8.09.0051 (ação pública conexa, Auditoria Militar de Goiânia)
+
 **Fonte.** notícia (g1, 29/07/2022)
 
 **Link da fonte.** https://g1.globo.com/go/goias/noticia/2022/07/29/pm-e-preso-e-denunciado-pelo-ministerio-publico-por-golpes-de-mais-de-r-1-milhao-contra-colegas-da-rotam.ghtml
@@ -26,4 +28,4 @@ Processo não localizado (Justiça Militar de Goiás, ação penal militar), dec
 
 **Verificação.** NÃO VERIFICADO por esta casoteca: dados de consulta processual feita pela pesquisa do levantamento cripto em 9/12/2026, sem leitura das peças aqui
 
-**Pendências.** número dos processos, resultado do julgamento de 19/5/2026 (segredo de justiça)
+**Pendências.** resultado do julgamento de 19/5/2026 na ação principal, em segredo de justiça e por isso sem número nem peças aqui; peças da ação pública conexa não coletadas
