@@ -1,0 +1,11 @@
+Item,Descrição
+Objetivo,"Reunir os processos da Justiça Militar em que a inteligência artificial, um sistema automatizado, criptoativos ou blockchain se tornaram questão jurídica, para servir de casoteca ao curso de 12 horas sobre IA e blockchain destinado a ministros do STM, juízes da Justiça Militar e servidores."
+Tribunais,"STM (JMU), TJMSP, TJMMG e TJMRS, os quatro acessíveis pelo conector Codex (PDPJ/CNJ)."
+Fonte principal,"API pública do DJEN (Comunica PJe), com 24 expressões para IA (""inteligência artificial"", ""deepfake"", ""ChatGPT"", ""Gemini"", ""prompt"", ""alucinação"", ""algoritmo"" e outras) e 22 para cripto (""criptomoeda"", ""criptoativos"", ""ativos virtuais"", ""bitcoin"", ""blockchain"", ""Binance"", ""pirâmide financeira"", ""token"" e outras), atos de 2020 a 2026."
+Fontes complementares,"Base de jurisprudência do STM e base do TJMMG, busca no inteiro teor, para suprir o histórico anterior a 2025."
+Leitura,"Peças lidas nos autos pelo Codex (PDPJ/CNJ) em 7/12/2026 (IA) e 8/12/2026 (cripto)."
+Aprofundamento dirigido,"Em 8/12/2026, pesquisa em fontes abertas sobre os pontos cegos do método (período anterior a 2025, base do TJMRS e Justiças Militares de estados sem TJM), que trouxe CR07 a CR09, R03 e R04 e as referências de competência e custódia."
+Critério de exclusão,"Descartadas as menções em que a tecnologia não é questão jurídica: algoritmo de hash em laudos, reconhecimento facial no sentido de reconhecimento de pessoas, alucinação em sentido médico, token como dispositivo de autenticação, moedas virtuais de jogo, day trade sem cripto e pirâmides antigas citadas de passagem."
+Cobertura,"Desigual: o TJMSP publica no DJEN desde 2021; o STM tem volume só a partir de 2025; o TJMMG e o TJMRS, só a partir de 2025. A base do TJMRS exige reCAPTCHA e não foi consultada. As consultas por ""USDT"" e ""NFT"" deram erro na API do DJEN."
+Natureza do resultado,"Mapa dos problemas, não censo. O pequeno número de casos de cripto é em si um achado."
+Dado pessoal,"Os números de processo são públicos; nomes de partes, advogados e vítimas foram omitidos nas fichas."

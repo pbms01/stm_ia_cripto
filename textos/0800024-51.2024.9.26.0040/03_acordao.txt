@@ -1,0 +1,323 @@
+APELAÇÃO CRIMINAL Nº 0800024-51.2024.9.26.0040
+      Processo de Origem: 0800024-51.2024.9.26.0040·
+      Relator: GAB. II - DES. MIL. ADRIANO BAPTISTA ASSIS
+       APELANTE: OSVALDO GONÇALVES LOPES JUNIOR APELANTE: OSVALDO GONÇALVES LOPES JUNIOR
+       APELADO: MINISTERIO PUBLICO DO ESTADO DE SAO PAULO
+      
+       
+         
+       
+         
+       
+        
+         ACÓRDÃO
+        
+       
+        
+         
+      
+        
+       
+        
+          
+        
+       
+        
+         Vistos, relatados e discutidos os autos em epígrafe, ACORDAM os Desembargadores Militares da Primeira Câmara do E. Tribunal de Justiça Militar do Estado, à unanimidade, em rejeitar a matéria preliminar arguida e, no mérito, em negar provimento ao apelo, de conformidade com o relatório e voto do E. Relator, que ficam fazendo parte do acórdão. O julgamento teve a participação dos Exmos. Srs. Desembargadores Militares ORLANDO EDUARDO GERALDI (Presidente da Sessão), PAULO ADIB CASSEB e ADRIANO BAPTISTA ASSIS. Data do julgamento: 05 de maio de 2026.
+        
+       
+        
+          
+        
+       
+        
+           
+       ADRIANO BAPTISTA ASSIS
+       Relator
+       
+        
+       
+        
+      
+       
+         
+       
+         
+       
+        Ementa: Direito Penal Militar. Apelação Criminal. infração ao artigo 305, Caput, do CPM. Sentença Mantida. Nulidades Não Configuradas. Dosimetria Insuscetível de Reparos. 
+       
+        I. Caso em exame
+       
+        1. Apelação Criminal interposta em face de sentença que condenou o réu por crime de concussão. 
+       
+        II. Questão em discussão
+       
+        2. Nulidade por cerceamento de defesa diante do indeferimento de reinquirição de testemunhas após o aditamento da denúncia para inclusão de corréu. 
+       
+        3. Nulidade por recusa ministerial de proposta de Acordo de Não Persecução Penal (ANPP), sob alegação de fundamentação genérica e falta de controle judicial. 
+       
+        4. Nulidade da sentença pelo uso de inteligência artificial na transcrição e reconstrução das falas proferidas em plenário. 
+       
+        5. Pleito de redução da pena-base fundamentado na inexistência de irregularidade ambiental, na gravíssima situação emocional do agente e na ausência de habitualidade criminosa. 
+       
+        6. Reconhecimento das atenuantes de confissão espontânea, reparação do dano e comportamento meritório anterior. 
+       
+        III. Razões de decidir
+       
+        7. O aditamento que apenas incluiu corréu, sem alterar a essência dos fatos, não autoriza a repetição inócua de atos processuais já realizados sob o crivo do contraditório. Ausência de prejuízo. 
+       
+        8. A aplicação do ANPP na Justiça Militar não constitui direito subjetivo do réu. A recusa revela-se idônea e alinhada à discricionariedade motivada do Ministério Público. 
+       
+        9. O uso de ferramentas tecnológicas de automação e IA para auxílio na transcrição de audiências visa à eficiência administrativa e celeridade processual, não substituindo o juízo de valor humano nem maculando a autenticidade do material cognitivo. 
+       
+        10. Concussão. Crime formal e de consumação instantânea que se perfaz com a exigência da vantagem indevida em razão da função. O efetivo recebimento constitui exaurimento do tipo. 
+       
+        11. A dosimetria da pena-base acima do mínimo legal justifica-se pela maior intensidade do dolo, evidenciada pela reiteração de exigências e pelo monitoramento da "dívida" espúria via aplicativo de mensagens. 
+       
+        12. Inexistência de bis in idem. A gravidade da conduta de militar ambiental que utiliza o pretexto de fiscalização para auferir lucro pessoal desborda da normalidade do tipo, autorizando a exasperação da pena. 
+       
+        13. Compensação mantida entre a atenuante do ressarcimento e a agravante de violação de dever de ofício. A primariedade e o bom comportamento não autorizam a fixação da pena no mínimo quando presentes circunstâncias judiciais desfavoráveis.
+       
+        IV. Dispositivo 
+       
+        14. Não provimento da irresignação. 
+       
+         
+       
+         
+       
+         
+       
+        
+      
+       
+         
+       
+         
+       
+        RELATÓRIO
+      
+       
+         
+       
+         
+       
+         
+       
+        O ora apelante ex-Sd PM Osvaldo Gonçalves Lopes Júnior (por duas vezes) e o 2º Sgt PM Edson Pereira da Silva (por uma vez) foram denunciados perante o MM. Juízo da Quarta Auditoria desta Especializada, como incursos nas sanções do artigo 305, caput, na forma do artigo 79, ambos do Código Penal Militar.
+       
+        Narra o aditamento a denúncia que:
+       
+        "Considerando a prova colhida durante a audiência de início de sumário realizada em 19.11.2024, na qual surgiram fatos novos trazidos pela então testemunha Roberto Nogueira, que não foram objeto da imputação inicial, ADITO a denúncia para imputar mais um crime de concussão ao réu Sd PM 143243-5 Osvaldo Gonçalves Lopes Junior e, em relação a esta concussão, imputar a participação do 2ª Sgt PM 126885-6 Edson Pereira da Silva. A denúncia passa a ter a seguinte redação:
+       
+        "Consta dos inclusos autos de Inquérito Policial Militar que no dia 16 de outubro de 2023, um pouco antes das 17 horas, na área rural de Tambaú/SP, o SD PM 143243-5 OSVALDO GONÇALVES LOPES JUNIOR, qualificado no ID 817774, e o 2ª SGT PM 126885-6 EDSON PEREIRA DA SILVA, qualificado no ID 817766, agindo em concurso e com unidade de desígnios, exigiram para eles, em razão da função, vantagem indevida do civil Roberto Nogueira.
+       
+        Consta também dos inclusos autos de Inquérito Policial Militar que no dia 16 de outubro de 2023, por volta das 17 horas, na área rural de Tambaú/SP, o SD PM 143243-5 OSVALDO GONÇALVES LOPES JUNIOR, qualificado no ID 817774, exigiu para ele, em razão da função, vantagem indevida consistente na importância de R$ 8.000,00 (oito mil reais) do civil Marcos Stocco.
+       
+        Segundo foi apurado, o denunciado SD PM OSVALDO fazia parte do 5º BPAmb, cidade de Campinas/SP e estava escalado como motorista da unidade de serviço A-05205, junto com o Encarregado e também denunciado 2º SGT PM EDSON (RSO de ID 586503 - fls. 25/26). No dia dos fatos, a equipe realizou a fiscalização da propriedade denominada Sítio Santa Luiza, localizada no município de Tambaú/SP, especificamente na estrada vicinal entre Tambaú à Santa Rita do Passa Quatro, de propriedade do civil Carlos Alberto Mourte.
+       
+        Em razão da fiscalização, houve lavratura do Termo de Vistoria Ambiental nº 03102023009066 (ID 586503), no qual não foram verificadas quaisquer irregularidades.
+       
+        Durante a fiscalização, os denunciados tiveram contato Roberto Nogueira, arrendatário da propriedade vizinha (Sítio Eldorado, pertencente a Marcos Stocco) e, alegando terem visto animais em área de Preservação Permanente (APP), exigiram quantia em dinheiro de Roberto para não aplicar nenhuma multa. Roberto alegou que já tinha consertado a cerca e não havia mais irregularidade, razão qual negou o pagamento, o que impediu o exaurimento do crime. Os denunciados realizaram a exigência quando estavam dentro da viatura, um ao lado do outro.
+       
+        Na mesma ocasião, o denunciado SD PM OSVALDO pediu o telefone do civil Carlos Alberto Mourte, proprietário do local, e o questionou sobre a invasão de gados em Área de Preservação Permanente (APP), encaminhando uma imagem do local pelo aplicativo WhatsApp. O civil respondeu que a propriedade que aparecia na imagem era de seu vizinho Marcos Stocco e forneceu o número de telefone desta vítima.
+       
+        De posse do número de telefone, o denunciado SD PM OSVALDO entrou em contato com a vítima, via WhatsApp, através do número [TELEFONE SUPRIMIDO] e se identificou como o policial militar ambiental Osvaldo. Durante a conversa, este denunciado alegou que na propriedade da vítima teria ocorrido uma invasão de gado em Área de Proteção Permanente (APP), o que tipificaria infração administrativa capitulada no artigo 48 da Resolução SIMA nº 05/2021. Além disso, apontou também a existência de uma lavra de argila inserida na propriedade, fato que poderia ensejar a aplicação de multas e autuações mais custosas.
+       
+        Em seguida, intimidando a vítima, este denunciado ponderou que o assunto teria que ser resolvido rapidamente, pois precisaria terminar um relatório, com o objetivo de "dar um parecer para a Promotoria", asseverando que a multa aplicada seria em torno de R$ 35.000,00 (trinta e cinco mil reais).
+       
+        Ainda na tentativa de persuadir a vítima, este denunciado afirmou que apenas tinha a "intenção de ajudar" e que, para tanto, poderia isentá-lo tanto da autuação, bem como da apreensão do gado. Em seguida, o denunciado exigiu o pagamento do valor de R$ 8.000,00 (oito mil reais), alegando que esse seria o valor mínimo a ser negociado, devido à gravidade da degradação.
+       
+        Dando continuidade à exigência, o SD PM OSVALDO mencionou que necessitaria da aprovação de outra pessoa, dando a entender que teria que fracionar o numerário requisitado.
+       
+        A vítima tentou reduzir o valor exigido pelo denunciado e lhe ofereceu R$ 2.000,00 (dois mil reais), R$ 4.000,00 (quatro mil reais) e R$ 5.000,00 (cinco mil reais), todavia, o militar foi irredutível no valor inicial, mas disse a Marcos que ele poderia parcelar o valor em 03 (três) parcelas, sendo uma de R$ 4.000,00 (quatro mil reais) e outra duas de R$ 2.000,00 (dois mil reais).
+       
+        Sem alternativa e se sentido pressionado, o civil aceitou pagar a exigência indevida e juntou R$ 2.000,00 que já possuía em espécie e realizou mais dois saques bancários, um de R$ 1.500,00 (mil e quinhentos) e outro de R$ 500,00 (quinhentos reais) para então totalizar os R$ 4.000,00 exigidos (cf. comprovante bancário no ID 586499).
+       
+        No dia seguinte, se encontrou com o SD PM OSVALDO na Sede da Cerâmica Aurea Luzia, situada a Rodovia Padre Donizete, e entregou ao militar R$ 4.000,00 (quatro mil reais) em espécie, ficando acertado que as próximas parcelas seriam pagas em 20 de novembro e 20 de dezembro de 2023, respectivamente.
+       
+        Relatório de endereços das Estações de Rádio Base da Operadora VIVO do celular do militar mostrou que nesse dia 17 de outubro de 2023, o SD PM OSVALDO passou pelas coordenadas Latitude -21º 42" 3353", Longitude -47º 16" 19,99" onde consta a rua Campos Salles, nº 240, município de Tambaú/SP, aproximadamente a 3 km do local da do local da Cerâmica Aurea Luzia (ID 817763).
+       
+        Posteriormente, no dia 06 de novembro de 2023, o SD PM OSVALDO entrou em contato novamente com o ofendido e, alegando ter apagado as mensagens anteriores, o intimidou novamente e o indagou a partir de que data poderia voltar para buscar o restante do dinheiro.
+       
+        Transcrição das mensagens de áudio trocadas entre vítima e o SD PM OSVALDO está no ID 586502.
+       
+        Nesse mesmo dia, a vítima compareceu à Sede do 5º BPAmb e denunciou os fatos.
+       
+        No dia 18 de novembro de 2023, o SD PM OSVALDO contatou novamente a vítima e explicou que não seria possível buscar o valor de R$ 2.000,00 (dois mil reais), referente à segunda parcela. Na sequência, este denunciado solicitou que fosse realizada uma transferência através de um PIX. A vítima respondeu que não seria possível fazer a transferência, uma vez que não tinha a quantia. Insistindo no recebimento do dinheiro, o SD PM OSVALDO questionou o civil sobre a possibilidade em conseguir a quantia de R$ 2.000,00 (dois mil reais) até sexta-feira, dia 24 de novembro de 2023 (prints das mensagens de WhatsApp no ID 586521).
+       
+        Em 04 de dezembro de 2023, a vítima compareceu novamente ao Batalhão e reconheceu, por fotografia, o SD PM OSVALDO como o autor da exigência (ID 586509 - fls. 53).
+       
+        A denúncia foi recebida em 05/09/2024 (ID 829734) e o seu aditamento em 28/11/2024 (ID 898808).
+       
+        Os réus foram regularmente citados, sendo ouvidas as testemunhas arroladas pela acusação e as de defesa. Foram interrogados os réus.
+       
+        Por sentença exarada pelo Conselho Permanente de Justiça em 21/10/2025 (ID 899059), presidido pelo MM. Juiz de Direito Dr. José Álvaro Machado Marques, julgou-se parcialmente procedente a denúncia nos seguintes termos:
+       
+        "1.ABSOLVEU os réus EDSON PEREIRA DA SILVA, 2º Sargento PM, qualificado no ID 817766, e OSVALDO GONÇALVES LOPES JÚNIOR, ex-Soldado PM, qualificado no ID 817774, da imputação que lhes foi feita de afronta ao artigo 305, "caput", do Código Penal Militar, pelo fato envolvendo o civil Roberto Nogueira, com fundamento no artigo 439, alínea "e", do CPPM;
+       
+        2. CONDENOU o réu OSVALDO GONÇALVES LOPES JÚNIOR, ex-Soldado PM, qualificado no ID 817774, por infração ao artigo 305, "caput", do Código Penal Militar, pelo fato envolvendo o civil Marcos Stocco, à pena de 04 (quatro) anos, 02 (dois) meses e 12 (doze) dias de reclusão, a ser cumprida no regime semiaberto.
+       
+        Foi concedido ao sentenciado o direito de apelar em liberdade. Leitura e publicação da sentença realizada em 23/10/2025.
+       
+        Em 04/11/2025 a decisão passou em julgado para o Ministério Público e a Defesa do 2º Sgt PM Edson Pereira da Silva (ID 899069).
+       
+        Inconformado com a sentença, recorre o ex-policial militar condenado Sd Osvaldo Gonçalves Lopes Júnior. 
+       
+        A Defesa suscita, preliminarmente, a nulidade da instrução processual em razão do cerceamento de defesa decorrente do indeferimento do pedido de reinquirição de testemunhas. Sustenta que o aditamento da denúncia, ao incluir o corréu Edson no polo passivo, alterou substancialmente a estrutura subjetiva da lide. Ao permitir a produção de prova oral apenas ao novo réu, negando idêntico direito ao Apelante sob o argumento de preclusão, o Juízo de origem estabeleceu uma assimetria processual injustificável. Tal decisão violou os princípios constitucionais da paridade de armas, do contraditório substancial e da ampla defesa, sobretudo o artigo 5º, LIV e LV, da Lei Maior, uma vez que a nova configuração do processo exigia a reabertura da instrução para ambos os acusados, a fim de garantir o equilíbrio necessário ao devido processo legal.
+       
+        Subsequentemente, argui-se a nulidade do feito pela recusa indevida do Acordo de Não Persecução Penal (ANPP). Argumenta a Defesa que a negativa do Ministério Público se pautou em fundamentos meramente abstratos e genéricos, como a gravidade teórica do delito e a preservação da hierarquia militar, sem enfrentar as condições favoráveis e concretas do acusado, como a sua primariedade e o contexto emocional gravíssimo que vivenciava. Ao chancelar essa motivação sem exercer o devido controle de legalidade, a sentença permitiu que a persecução penal prosseguisse sem a necessária utilidade e necessidade, configurando ausência de interesse de agir. Requer-se, assim, a anulação dos atos para que o Parquet realize nova análise fundamentada ou, alternativamente, a rejeição da denúncia.
+       
+        Por fim, a Defesa aponta a nulidade absoluta da sentença devido ao uso de inteligência artificial na transcrição e reconstrução dos debates em plenário. A própria decisão judicial admite que as falas das partes sofreram "ajustes" e "lapidações" por ferramentas tecnológicas, o que compromete a autenticidade e a fidelidade da prova oral produzida. Alega-se que tal prática viola o dever de motivação das decisões judiciais exigida pelo artigo 93, IX, da Constituição da República Federativa do Brasil, pois o magistrado fundamentou o seu convencimento em um conteúdo híbrido e potencialmente adulterado, impossibilitando o pleno controle recursal por este Tribunal. Diante da quebra da fidedignidade dos atos processuais, impõe-se a anulação do decisum para que nova sentença seja proferida com base estrita nos registos fonográficos originais.
+       
+        No plano do mérito, delimita o objeto recursal à reforma da dosimetria penal, partindo do pressuposto de que o Apelante é réu confesso quanto aos fatos envolvendo o civil Marcos Stocco. Não se questiona a existência do crime, mas sim a ocorrência de distorções e ilegalidades no cálculo da sanção, que resultaram numa pena incompatível com os princípios da razoabilidade e da individualização.
+       
+        A Defesa sustenta o afastamento de qualquer fundamentação que trate a conduta como "quase duas concussões". Uma vez que a condenação se firmou por um crime único, a tentativa da sentença de majorar a pena-base sob o argumento de exigências reiteradas configura bis in idem e viola os limites objetivos da própria condenação. Argumenta-se que os desdobramentos do ato, exigência, acerto e recebimento integram o iter criminis de um único delito, não podendo ser fracionados para elevar a reprimenda base.
+       
+        Aduz que, na propriedade da vítima, não existia qualquer irregularidade real, sendo a exigência baseada numa infração ambiental inexistente. Assim, é ilegítimo agravar a pena com base na proteção ecológica quando o bem jurídico sequer foi posto em risco. Paralelamente, invoca a situação existencial do Apelante à época: um quadro de profunda instabilidade psicológica, motivado por dívidas severas e pela gestação de risco da esposa. Sustenta que tais circunstâncias devem, necessariamente, atenuar a culpabilidade, pois o dolo não pode ser aferido de forma abstrata e descolada da fragilidade humana do agente no momento do crime.
+       
+        Contesta a compensação ineficaz entre a atenuante do ressarcimento e a agravante de violação de dever de ofício, arguindo que o esforço patrimonial do réu em reparar o dano deve produzir efeitos reais de redução na pena, e não ser neutralizado por uma agravante que sequer foi utilizada para aumentar a pena na primeira fase.
+       
+        Pugna pelo reconhecimento do meritório comportamento anterior, atestado pelas testemunhas em juízo. Rejeita a chamada invenção jurídica não exigida por lei e criada pela sentença, defendendo que o mérito funcional é suficiente para a aplicação da benesse legal.
+       
+        Em conclusão, a Defesa requer o redimensionamento da sanção para patamar mínimo legal, bem como o prequestionamento dos dispositivos legais e constitucionais invocados, visando alçada às esferas extraordinária.
+       
+        Contrarrazões recursais conforme ID 899087 e parecer do Exmo. Procurador de Justiça, Dr. Luiz Antônio Castro de Miranda (ID 905084), pugnam pela integral manutenção da sentença, por seus próprios e jurídicos fundamentos.
+       
+        É o relatório, em essência.
+       
+         
+       
+        
+      
+       
+        DO VOTO
+       
+        
+      
+       
+        DA PRELIMINAR
+       
+         
+       
+        O aditamento processual revela-se como instrumento de integração da peça acusatória, servindo para retificar, expandir ou aclarar a pretensão punitiva estatal. No caso vertente, a inclusão do corréu Edson não alterou o substrato fático da demanda, mantendo-se íntegro o núcleo da imputação original. O robusto acervo probatório demonstra que a recepção da peça aditada não acarretou qualquer embaraço ao contraditório, não subsistindo, portanto, a tese de cerceamento de defesa.
+       
+        A ausência de renovação de atos instrutórios não gerou prejuízo processual. Sob o prisma do princípio constitucional da eficiência e da celeridade, é imperioso evitar a repetição inócua de diligências que não possuam aptidão para alterar a convicção do juízo ou elucidar a verdade real. Adiantando, portanto, a impossibilidade jurídica de se considerar absolvição por inexistência do fato (artigo 439, "a" in fine, do CPPM) como requerido ao final da peça recursal.
+       
+        Assim, o indeferimento da diligência pelo magistrado de primeiro grau não configura mácula à plenitude de defesa, uma vez que o Código de Processo Penal prevê, no § 1º do art. 400, a possibilidade de o juiz indeferir as provas consideradas irrelevantes, impertinentes ou protelatórias, sem que disso resulte nulidade da ação penal.
+       
+        Por sua vez, a viabilidade do Acordo de Não Persecução Penal (ANPP) na esfera castrense decorre de uma interpretação sistemática entre o artigo 28-A do CPP e o artigo 3ª do CPPM. Inexistindo vedação expressa na norma adjetiva militar e diante da omissão legislativa específica, a incidência da legislação processual comum é medida que se impõe para garantir a máxima efetividade dos direitos fundamentais.
+       
+        Tal entendimento alinha-se à orientação do Supremo Tribunal Federal quanto à transposição de institutos benéficos do processo comum ao militar, desde que compatíveis com a estrutura constitucional. Destarte, o respeito ao princípio da legalidade impede a exclusão abstrata desse benefício em toda a Justiça Militar, salvo se as particularidades do caso concreto, sob o crivo da Justiça Pública, demonstrarem a incompatibilidade do ajuste.
+       
+        Contudo, é certo que peculiaridades do caso concreto podem ensejar o não oferecimento do acordo ou mesmo sua não homologação pelo Poder Judiciário.
+       
+        É imperativo destacar que o ANPP não constitui direito subjetivo do acusado, mas sim um negócio jurídico processual submetido ao juízo de conveniência e oportunidade do Ministério Público. No presente feito, o Parquet avaliou o descabimento da proposta por ausência dos requisitos legais.
+       
+        Não cabe ao Poder Judiciário substituir a vontade do titular da ação penal para impor a celebração do acordo, sendo a opção pelo oferecimento da denúncia um exercício regular das atribuições ministeriais, que não configura ilegalidade.
+       
+        Essa interpretação pacífica é consagrada pelo Tribunal Constitucional. Verbis:
+       
+        "As condições descritas em lei são requisitos necessários para o oferecimento do Acordo de Não Persecução Penal (ANPP), importante instrumento de política criminal dentro da nova realidade do sistema acusatório brasileiro. Entretanto, não obriga o Ministério Público, nem tampouco garante ao acusado verdadeiro direito subjetivo em realizá-lo." (Primeira Turma. HC 262940 AgR. Rel. Min. Alexandre de Moraes, j. 26/11/2025).
+       
+        De outro mirante, o Conselho Nacional de Justiça é o grande garantidor do uso da Inteligência artificial como ferramenta de auxílio ao devido processo legal, através da Resolução nº 615/2025 - CNJ, que dispõe sobre a ética, a transparência e a governança na produção e no uso de IA, pela qual o órgão regulador do Judiciário estabeleceu as balizas para que a tecnologia auxilie, mas não substitua, o juízo de valor humano.
+       
+        Nesse sentido a Suprema Corte possui sedimentado entendimento:
+       
+        "Porquanto, é fato público e notório que o STF vem desenvolvendo a prestação jurisdicional com uso de ferramentas tecnológicas de automação e de inteligência artificial - a esse respeito, vide as matérias oficiais divulgadas no sítio do STF na internet" (Primeira Turma. Ag. Reg. Na Petição 14.265. Rel. Min. Alexandre de Moraes, j. 15/09/2025).
+       
+        Revelando-se, outrossim, fato público e notório que os tribunais vêm desenvolvendo a prestação jurisdicional com uso de ferramentas tecnológicas de automação e de inteligência artificial, que se coadunam com os princípios da eficiência administrativa (artigo 37 da Magna Carta) e da razoável duração do processo (artigo 5º, LXXVIII da Constituição da República).
+       
+        As preliminares devem ser, enfim, integralmente rejeitadas, por não vislumbrarmos a possibilidade jurídica de alteração do desfecho decisório, conforme dispõe o artigo 502, do Código de Processo Penal Militar, o qual prescreve a aplicação do princípio pas de nullité sans grief porque "não será declarada a nulidade de ato processual que não houver influído na apuração da verdade substancial ou na decisão da causa."
+       
+          
+       
+        DO MÉRITO
+       
+         
+       
+        A autoria e materialidade delitivas estão sobejamente demonstradas pelos registros de comunicações eletrônicas entre o apelante e a vítima. Os prints das conversas demonstram que Osvaldo utilizou-se do cargo para intimidar o particular, apresentando a vantagem de deixar de aplicar multa de elevada monta pela suposta prática de infração ambiental em consequência de "invasão de gado em Área de Proteção Permanente (APP)", em troca de pagamento em espécie.
+       
+        O preceito primário do crime de concussão estampado no artigo 305 do CPM classifica-se como delito formal, cuja consumação ocorre de forma instantânea no exato instante em que o agente manifesta a exigência da vantagem indevida. No momento em que o militar, valendo-se de sua autoridade funcional, ordena ou solicita o pagamento de valores espúrios, aperfeiçoa-se o dolo específico de obter benefício ilícito.
+       
+        Dessa forma, a infração penal atinge sua completude no ato da abordagem, bastando que a exigência seja levada ao conhecimento da vítima. É imperioso destacar que o recebimento efetivo da vantagem ou o pagamento posterior do montante solicitado não são requisitos para a consumação do crime, constituindo o exaurimento da conduta típica - que também se aperfeiçoou no caso em exame, e deve ser sopesado na dosimetria, vez que não interfere na adequação típica já consumada, mas a agrava.
+       
+        Neste elastério, temos que as mensagens de WhatsApp materializam a prática delituosa, constatando-se que o Sd PM Osvaldo Lopes formaliza a solicitação da vantagem indevida, sugerindo a transferência eletrônica para evitar o deslocamento físico "Gostaria de saber se existe a chance do senhor me fazer um pix".
+       
+        O militar revela possuir uma estrutura dedicada ao recebimento de valores espúrios, o que demonstra, inclusive, o modus operandi e a premeditação da conduta "Eu tenho uma conta específica para essas transações !!!".
+       
+        O Sd Lopes utiliza sua situação familiar, gestação de risco da esposa, a fim de sensibilizar a vítima e justificar a urgência ou a alteração na forma de recebimento: "a minha esposa teve um problema na gestação ela está de 37 semanas e tivemos que trazer ela até o hospital em São Paulo ... Claro se o senhor topar e isso irá me ajudar muito, nesse meu momento que eu não consigo ir até o senhor !!!". 
+       
+        Após Marcos Stocco informar que não possui a quantia imediata, o militar passa a cobrar a definição de prazo para o recebimento do montante "Quantos dias ?? ... o senhor acha que até a próxima sexta feira?".
+       
+        Em juízo, em seu interrogatório judicial, o ex-militar reforçou expressamente o recebimento de R$ 4.000,00 (quatro mil reais) de Marcos Stocco. O réu confirmou, ainda, ter exigido uma parcela adicional de R$ 2.000,00 via pix. Ao declarar que praticou um "ato muito errado" ao solicitar valores ao civil, o acusado ratificou a ilicitude de sua conduta. Admitiu, por fim, que vislumbrou na suposta "assessoria ambiental" uma oportunidade de sanar dívidas pessoais, utilizando-se de sua função pública para tal fim. Proferindo as seguintes palavras: 
+       
+        "reconhece ter praticado um ato muito errado ao solicitar o pagamento ao civil"; "recebeu R$ 4.000,00 (quatro mil reais) do civil e, posteriormente, pediu mais R$ 2.000,00 via PIX"; "viu naquela assessoria ambiental uma oportunidade de sanar os seus problemas financeiros"; "está arrependido pelos atos que praticou, estando disposto a devolver o valor ao civil".
+       
+        O recebimento espúrio, exaurimento do delito, é comprovado pelo interrogatório judicial, por extrato bancário e o testemunho da vítima Marcos Stocco, que ratifica a prática do crime de concussão que recaiu sobre os ombros do agente, nos seguintes termos: 
+       
+        "no primeiro contato, o acusado se encontrava na sua propriedade e disse existir uma infração no local"; "Osvaldo, quando o contatou por telefone, informou estar fiscalizando o local a pedido da Promotoria de Tambaú e do órgão GAEMA"; "entende que Osvaldo lhe havia cobrado o valor de oito mil reais para não aplicar uma multa indevida"; "entregou ao Sd Osvaldo, inicialmente, R$ 4.000,00 (quatro mil reais), em dinheiro, quando o acusado compareceu no seu escritório"; "Osvaldo conversou com o declarante com muita educação e dando a entender que, se colaborasse, teria menos problemas"; "temeu até mesmo novo processo, além de despesas com a contratação de advogado e perda de tempo"; "nada conversou com o réu sobre contratação de serviço relacionado a consultoria ambiental".
+       
+        As provas carreadas acerca da subsunção são contundentes, que impediram a aguerrida Defesa a se debater sobre a existência de nulidades processuais, que possam, por via oblíqua, culminar em absolvição, ou, pela retração da pena ao mínimo legal.
+       
+        A anulabilidade do aresto condenatório foi devidamente rejeitada na matéria preliminar.
+       
+        No mérito, contudo, a dosimetria da pena não comporta reparos.
+       
+        A confissão espontânea tem cabimento nos casos em que a autoria de determinado delito em apuração seja desconhecida e a confissão espontânea surja como facilitador da investigação criminal cuja autoria, até então, seja desconhecida ou imputada a outrem. Assim estabelece o artigo 72, do CPM: 
+       
+        "Art. 72. São circunstâncias que sempre atenuam a pena:
+       
+        III - ter o agente: (...) d) confessado espontaneamente, perante a autoridade, a autoria do crime, ignorada ou imputada a outrem;". 
+       
+        No caso em tela, tal fato não ocorreu, visto que sempre se soube o autor desde a fase inquisitorial.
+       
+        Assim, não há como acolher a tese defensiva de atenuante por conta da confissão espontânea.
+       
+        No Direito Penal Militar, a individualização da pena inserta no seu artigo 69 (CPM) não se restringe à existência de um resultado material externo - o suposto dano ecológico, mas sim à análise das circunstâncias do crime e da intensidade do dolo.
+       
+        A utilização de uma irregularidade ambiental inexistente como artifício para ludibriar a vítima demonstra um dolo mais intenso e uma maior audácia do agente. 
+       
+        O militar que inventa um cenário catastrófico para extorquir ou obter vantagem indevida age com maior culpabilidade e dolo, pois utiliza o temor de uma sanção grave de natureza ambiental para compelir a vítima. O ardil empregado serve de modus operandi por criar um cenário de medo ilusório (da existência de infração grave), que justifica a majoração. Não havendo se falar em bis in idem, valoração abstrata. Inexiste violação à presunção de inocência, que em verdade diz respeito à impossibilidade de subsunção da conduta, o que em sede de apelo sequer foi questionado pela Defesa, que se debateu pela anulação da sentença condenatória ou a fixação da pena no mínimo legal.
+       
+        Se o militar alega a existência de um risco ambiental grave para justificar uma exigência indevida, ele está ampliando o poder de coação sobre o civil, com maior reprovabilidade da conduta. Inventar um dano inexistente é um meio empregado ardiloso que justifica o afastamento do mínimo legal.
+       
+        Nesse diapasão, o dolo consistente na vontade livre e consciente de praticar o crime permanece íntegro. Ter preocupações com a família não torna a vontade de cometer um crime menos intensa; ao contrário, se o agente utiliza sua função pública para resolver problemas privados auferindo vantagens indevidas, o dolo se acentua.
+       
+        Com tal elastério, a situação existencial concreta, como ter dívidas, problemas familiares e estresse, não anula o juízo de reprovabilidade. O militar, ao ingressar na carreira, submete-se a um regime de especial dever de retidão e resistência a pressões externas. Dificuldades financeiras ou emocionais são contingências da vida comum e não autorizam a violação do dever militar. A reprovabilidade é aferida pela capacidade de autodeterminação do agente no momento do fato, e não pelo seu histórico de dificuldades pessoais.
+       
+        As dificuldades citadas pela defesa - gestação de risco de sua esposa, dívidas, falta de suporte institucional e ideação suicida - são fatores externos e estranhos à conduta da vítima. Para que a atenuante fosse aplicada, a vítima teria que ter praticado uma agressão ou provocação injusta que desencadeasse o descontrole emocional no momento do crime. Problemas financeiros ou familiares do réu não tornam a conduta da vítima injusta.
+       
+        Improcede a pretensão defensiva de aplicação da atenuante prevista no artigo 72, III, "c", do CPM. Isto porque a referida norma exige, de forma cumulativa, que a violenta emoção tenha sido provocada por ato injusto da vítima, o que não se verifica nos autos.
+       
+        Quando o magistrado afirma que compensou a atenuante insculpida no artigo 72, III, "b" com a agravante inserta no artigo 70, II, "g", ambas do CPM, ele está realizando um cálculo aritmético e jurídico simultâneo. 
+       
+        Diversamente do que constou no apelo defensivo, a agravante foi efetivamente aplicada; seu efeito de elevação, contudo, foi absorvido pela redução que a atenuante provocaria. 
+       
+        Em outras palavras, se a agravante não existisse, a pena seria reduzida; se a atenuante não existisse, a pena seria aumentada. A ausência de um aumento numérico final não significa que a agravante foi ignorada ou que houve erro de cálculo, mas sim que ela cumpriu sua função de neutralizar a atenuante. 
+       
+        Acerca da possibilidade de atenuar a reprimenda face ao meritório comportamento anterior com lastro em testemunhos abonatórios da vida pregressa, não se trata de criação judicial excepcional de requisito não exigido por lei, mas da correta hermenêutica e aplicação do instituto em conformidade com o entendimento deste Sodalício de que faz jus ao benefício o agente que comprove comportamento meritório acima do policial médio, como se depreende da consolidada jurisprudência desta Corte, que se retrata no excerto a seguir colacionado: 
+       
+        "Não há que se falar, do mesmo modo, em atenuante em razão de comportamento meritório, pois este pressupõe condutas excepcionais, não obrigatórias no dia a dia do policial militar, não se limitando ao exato e correto cumprimento das obrigações normais no desempenho da função, como no caso concreto" (Apelação Criminal nº 0800601-56.2023.9.26.0010. Rel. Ricardo Juhás Sanches. J. 18/09/2025).
+       
+        Aliás, nesse quadrante fático bastante comprometedor, o juízo sentenciante considerou apenas duas circunstâncias judiciais desfavoráveis, de forma bastante fundamentada, aderindo ao cálculo aritmético acrescendo, corretamente, nove meses de pena corporal, para cada uma.
+       
+        Recordando tratar-se de delito formal que se consuma instantaneamente com a somente exigência, na melhor das hipóteses, considerar-se-ia a exasperação da pena em decorrência da continuidade delitiva (recebimento de R$ 4.000,00 e, posterior solicitação de mais R$ 2.000,00 via pix); ao menos na porção de 1/6 (um sexto) por idêntica adequação típica, por duas vezes.
+       
+        Não obstante, ao refazermos os cálculos da pena, observamos que a r. sentença já considerou de acordo com os reclamos defensivos, "apenas uma concussão", tendo a majoração do mínimo legal de um único delito como explicitado acima - com a incidência de duas circunstâncias judiciais desfavoráveis. Tornando- a definitiva após aplicar a agravante prescrita pelo artigo 70, II, "l" do CPM, por "estar de serviço". Em momento algum, o título executivo judicial que se pretendeu reformar, via apelo, considerou dois ou "quase dois delitos".
+       
+        Como a pena aplicada foi de 04 anos, 02 meses e 12 dias de reclusão, decorrente da concreta e bem detalhada valoração das circunstâncias judiciais desfavoráveis, que ora se confirma, ela ultrapassa o teto legal de 04 anos previsto para o regime aberto positivado pelo artigo 33, § 2º, do Código Penal. Portanto, por uma questão de legalidade estrita, o regime semiaberto é o mais brando juridicamente possível para o quantum da pena fixada. 
+       
+        Por fim, quanto ao prequestionamento suscitado pela Defesa, considera-se explicitamente enfrentada toda a matéria fática e jurídica exposta, em especial as supostas violações aos artigos 5º, LIV e LV, 93, IX, e 129, I, da Constituição Federal, bem como aos artigos 28-A do CPP, 3º do CPPM e 69, 70, 72 e 305 do CPM. Ressalte-se que a fundamentação adotada por este julgado é suficiente para amparar a conclusão alcançada, de modo que se reputam prequestionados tais dispositivos para fins de acesso às instâncias extraordinárias, sendo desnecessária a menção individualizada de cada preceito legal quando a matéria neles contida foi objeto de exame.
+       
+        Ante o exposto, REJEITO a matéria preliminar arguida e, no mérito, NEGO PROVIMENTO AO APELO DEFENSIVO.
+       
+         
+       
+         
+       
+        ADRIANO BAPTISTA ASSIS
+       
+         
+       
+        Relator

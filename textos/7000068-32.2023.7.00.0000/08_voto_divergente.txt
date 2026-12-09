@@ -1,0 +1,205 @@
+Documento:40001357231
+      		
+      	
+      	
+      		
+      
+      
+      
+      				
+       
+      				Poder Judiciário
+       
+      				SUPERIOR TRIBUNAL MILITAR
+       
+      			
+      
+      
+      			
+      				
+      Apelação Criminal  Nº 7000068-32.2023.7.00.0000/RS
+      
+      			
+      
+      			
+      
+                                                                     APELANTE: MINISTÉRIO PÚBLICO MILITAR
+      
+      
+      APELADO: RAQUEL APOLINÁRIO DA SILVA
+      ADVOGADO(A): DENILSON PEREIRA AFONSO DE CARVALHO (OAB SP205939)
+      
+      APELADO: EDUARLA CRISTINA ANASTARI APOLINÁRIO
+      ADVOGADO(A): DENILSON PEREIRA AFONSO DE CARVALHO (OAB SP205939)
+      
+      APELADO: ANTÔNIO DONIZETE DA SILVA
+      ADVOGADO(A): ALESSANDRO TERTULIANO DA COSTA PINTO (DPU)
+      ADVOGADO(A): DEFENSOR CHEFE JUNTO AO SUPERIOR TRIBUNAL MILITAR (DPU)
+      
+      
+      
+      			
+      
+      				DECLARAÇÃO DE VOTO
+      
+      			
+      
+      As investigações foram iniciadas por meio de uma notícia de fato no Ministério Público Federal, o qual requisitou a instauração do devido Inquérito na Polícia Federal, em setembro de 2017.
+      
+      Observou-se que, no Pregão Eletrônico 03/2017, do 3º Batalhão de Engenharia e Combate, as empresas RV Comércio de Produtos de Limpeza e Apoll Comércio de Móveis e Materiais de Construção utilizaram o mesmo Internet Protocol (IP), quais sejam os de números: 52.57.73.149; 177.105.90.158; e 179.126.94.96. Somado a isso, teve um fato não denunciado pelo Ministério Público Militar, o Pregão Eletrônico 04/2017, do 28º Grupo de Artilharia de Campanha, em que a situação se repete quanto aos IPs 92.67.73.149 e 186.201.168.29. Destaca-se que o compartilhamento de tais números somente seria possível caso fosse empregado o mesmo roteador.
+      
+      Além disso, as empresas apresentaram a mesma documentação no certame 03/2017, referente aos itens 80, 81 e 82, com todas as planilhas preenchidas com dados da Apoll Comércio de Móveis e Materiais de Construção, vencedora da licitação. Ademais, questionou-se o fato de uma companhia especializada em produtos de limpeza ter participado de uma licitação voltada para a aquisição de bens de construção diversos. Seguem dados enviados pelo Portal de Compras do Governo Federal:
+      
+      
+      
+      Nota-se que os itens 80 a 82 possuem a mesma denominação “3º Batalhão de Engenharia de Combate 3 2017.pdf”. Após o respectivo download, observou-se que possuíam idêntico conteúdo, ao passo que, em condições normais, cada licitante deveria apresentar sua própria proposta.
+      
+      O documento entregue pelas duas empresas foi exatamente o mesmo, assinado pela Sra. Eduarla Cristina Anastari Apolinário, em que se apresentou proposta de preços aos itens 77, 78, 80, 81 e 82, no referido certame do 3º Batalhão de Engenharia e Combate, conforme abaixo discriminado:
+      
+      
+      
+      Vale acrescentar que, antes de cada licitação, as sociedades participantes assinam um documento intitulado “Declaração Independente de Proposta”, o qual veda o acesso de cada empresa à proposta de sua(s) concorrente(s). Ressalta-se que todos os Réus assinaram a mencionada Declaração. 
+      
+      Em análise aos dados de ambas as empresas, verificou-se que essas possuem, no cadastro governamental, o mesmo número de telefone e e-mail, além de estarem situadas na  cidade de Franca-SP. Ademais, identificou-se que as Apeladas são primas, porquanto seus genitores são irmãos. O acusado Antonio Donizete da Silva foi casado com a irmã da Sra. Raquel Apolinário da Silva.
+      
+      Nos autos, consta que as Rés ainda têm como residência a mesma rua, bairro e cidade: [LOGRADOURO SUPRIMIDO], Vila Industrial, Franca-SP. Entretanto, a Sra. Raquel Apolinário da Silva, em seu interrogatório, informou que morava em outro endereço, mas nenhuma prova no feito foi juntada nesse sentido.
+      
+      No Pregão Eletrônico 5/2017, do 13º Grupo de Artilharia de Combate, novamente, constatou-se o conluio das referidas empresas, aliado à companhia A. Donizete da Silva – ME. Iguais IPs foram empregados, neste caso, os de número 52.67.73.149 e 186.210.136.54, como se observa abaixo a partir de dados enviados pelo Portal de Compras do Governo Federal:
+      
+      
+      
+      Os IPs iguais correspondem a duas prestadoras de serviço de telecomunicações: Amazon Technologies Inc. e Algar Telecom S/A. Assim, de forma similar, as três concorrentes utilizavam as citadas empresas de comunicações, sendo a primeira para enviar propostas e a segunda para realizar os lances.
+      
+      Ainda, no Pregão 05/2017, na fase de lances do dia 16.11.2017, com relação aos itens 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69 e 70, observou-se a diferença de milésimos de segundo entre as três concorrentes, mediante preços idênticos.
+      
+      O Relatório Técnico 01/2019, de 9.8.2019, da Seção de Segurança de Informação do 1º Centro Telemática de Área do Exército (Seç Seg Infor/1ªCTA), concluiu pela possibilidade de utilização de um mesmo roteador, porquanto os IPs envolvidos apresentavam igual endereço:
+      
+      
+      
+      Em depoimento, os peritos militares esclareceram que os mesmos números de IP decorrem do uso de igual infraestrutura de rede de computadores, conectados a um roteador ou switch. Nesse sentido, transcrevo resposta do especialista Major (Maj) Jeferson Espínola a qual ressalta a impossibilidade de utilização de idêntico número de IP para longas distâncias, em posição contrária ao alegado pelos Réus:
+      
+      “Juiz Federal: ‘[...] absolutamente é possível, por exemplo, uma dessas estações estar numa cidade e a outra estação estar a 50 quilómetros, 30 quilómetros de distância, bem distantes?  Maj Espínola: ‘Não, aí já seria outra tipologia de rede, não uma rede local de computadores ao qual o protocolo foi elaborado’ Juiz Federal: ‘na perícia ficou claro que se tratava da mesma rede local?’. Maj Espíniola: ‘não ficou claro, mas vou repetir ao senhor não dá para saber espaço físico, mas somente a mesma infraestrutura lógica’."
+      
+      Logicamente, os dados que chegaram ao 1ª CTA não informaram acerca da existência de uma rede local única. Entretanto, por meio desses, é possível concluir que os IPs partiram da mesma infraestrutura lógica, cuja amplitude do tamanho de uma cidade é inviável.
+      
+      Palavras do Maj Josué Cristiano da Silva, perito militar, também no sentido de que todos os equipamentos, ao acessarem a rede mundial de computadores por um site ou um sistema como o Comprasnet, irão se registrar pelo mesmo endereço IP que está configurado no roteador:
+      
+      “[...] esses computadores eles acessam a internet através do equipamento que chamamos de roteador, equipamento de rede, que está acima do computador, do celular, de impressora, enfim de qualquer equipamento que acessa a internet. Dentro da casa ou de uma empresa que tenha a mesma infraestrutura de rede, ou seja, todos ligados de alguma forma a um wireless ou cabo àquele roteador, todos esses equipamentos quando forem para a internet, acessar um site ou acessar um sistema como o Comprasnet, eles vão se registrar nesse sistema pelo mesmo endereço IP que está configurado naquele roteador.”
+      
+      Ainda, no citado portal de aquisições do Governo Federal, consta a informação de que os logins e senhas privativos dos Apelados foram utilizados nos certames.
+      
+      A Sra. Eduarla Cristina Anastari Apolinário é sócia-proprietária e diretora administrativa da empresa Apoll Comércio de Móveis e Materiais de Construção, responsável pelos pregões no Comprasnet.
+      
+      Já a Sra. Raquel Apolinário da Silva é sócia-proprietária e diretora executiva da empresa RV Comércio de Produtos de Limpeza, a qual ainda é representante nas licitações, segundo consta no Comprasnet.
+      
+      Enquanto o Sr. Antônio Donizete da Silva é proprietário da microempresa A. Donizete da Silva, em que atua como único responsável pela concorrência nos certames públicos também realizados no portal governamental de compras.
+      
+      Nesse contexto, cabe assinalar que, em seus respectivos Estatutos Sociais, os Apelados são designados como administradores.
+      
+      Apesar disso, em seus depoimentos, os Acusados indicaram seus funcionários/estagiários como responsáveis pelas eventuais ilicitudes nas licitações de suas companhias. Na fase de investigação confirmada em Juízo, inclusive, um desses colaboradores era comum entre as empresas Apoll e RV Comércio, o Sr. Washington José dos Santos.
+      
+      Não há como atribuir, contudo, a mero prestador a responsabilidade pelo delito de fraude concorrencial. Tal como ocorre nos crimes tributários (art. 2º, inciso II, da Lei 8.137/1990), os administradores de microempresas ou sociedades limitadas são os sujeitos passivos para a criminalização nas infrações em licitação. Claramente, estamos diante de fatos concretos capazes para a imputação.
+      
+      Administrar significa dirigir ou organizar; em outras palavras, significa efetuar a gestão da empresa.
+      
+      O sócio-administrador é quem participa rotineiramente da gestão do negócio. Essa figura societária estará à frente da empresa nos momentos de tomada de decisões e de assinatura de documentos oficiais relativos ao empreendimento, cuja responsabilidade se opera pela sociedade como um todo.
+      
+      Todo administrador de pequena sociedade empresarial, na forma da lei civil, deve agir com honestidade, bem como ter o cuidado e a diligência necessários para a probidade da gestão, vedado fazer-se substituir no exercício de suas funções (art. 1.011 e art. 1.018 do Código Civil).
+      
+      Por atuar diariamente na empresa e participar de sua constituição, o sócio-administrador de limitada ou microempresa recebe mensalmente o pró-labore, isto é, uma função remunerada em virtude do trabalho e fiscalização contínua que desempenha na companhia. Pela teoria ultra vires, caso constatada a gestão de má-fé, o administrador será responsabilizado pelos danos.
+      
+      No âmbito da responsabilidade penal, os pontos factuais aliados ao compromisso normativo de gestão ética e proba induzem à imputação criminal, nos delitos de licitação, na figura do administrador. 
+      
+      No caso, os fatos concretos são: i) utilização de idêntica planilha de preços no Pregão Eletrônico 03/2017, do 3º Batalhão de Engenharia e Combate; ii) emprego dos mesmos IPs nos Pregões 3/2017, 4/2017 e 5/2017; iii) login e senha dos Apelados, no Comprasnet, como usuários que enviaram as mensagens e participaram das licitações investigadas; iv) assinaturas de documentos nas licitações efetivadas pelos próprios Réus; v) participação de empresa de produtos de limpeza e mobiliário no certame de materiais de construção; vi) registros iguais de e-mail e de número de telefone em cadastro governamental; vii) um funcionário em comum atuante em compras de duas companhias distintas; viii) utilização idêntica de duas prestadoras de telecomunicações, sendo uma para enviar propostas e outra para enviar lances; ix) diferença de milésimos de segundos entre os lances das três empresas com apresentação de iguais valores nas propostas; e x) mesmo grau de parentesco de todos os Réus.
+      
+      No espectro normativo, além da organização proba e honesta do negócio, é vedado ao administrador de sociedade empresária de pequeno porte fazer-se substituir no exercício de suas funções, na forma do art. 1.018 do Código Civil. Ainda, nas regras infralegais de compras governamentais, no decorrer de todo o certame, cada empresa assina diversos documentos, um em especial intitulado de “Declaração Independente de Proposta”, no qual consta a obrigatoriedade de não fraudar a concorrência. Ressalta-se que, no caso, todos os Apelados assinaram tal Declaração com seus respectivos nomes.
+      
+      Para a imputação do art. 90 da Lei 8.666/1993, basta o mero ajuste, uma vez que é crime de natureza formal, ou seja, sua consumação se opera mediante a fraude concorrencial, sem a necessidade de se comprovar o prejuízo ao erário. Julgado do Superior Tribunal de Justiça (STJ) sobre o tema:
+      
+      “O crime do art. 90 da Lei nº 8.666/93 é formal, ou de consumação antecipada, bastando a frustração do caráter competitivo do procedimento licitatório com o mero ajuste, combinação ou outro expediente. Assim, para a consumação deste delito não se exige a comprovação de prejuízo ao erário, sendo este mero exaurimento do crime, elemento a ser valorado por ocasião da fixação da pena-base.” (STJ, 5ª Turma, HC 384.302/TO, Rel. Min. Ribeiro Dantas, julgado em 1.6.2017, DJe de 9.6.2017; grifo nosso).
+      
+      Inexiste lógica jurídica para se empregar a teoria do domínio do fato, explicada pelo jurista alemão Claus Roxin, porquanto a responsabilidade do gestor empresarial de limitada ou microempresa é definida à exaustão, normativamente, de maneira que esse é o próprio executor dos atos administrativos, isto é, o seu autor direto. No caso, tanto os logins utilizados nas licitações quanto as assinaturas constantes nos documentos licitatórios eram dos Réus. Assim, não se pode ignorar todo o cabedal legal e probatório em face de afirmações infundadas que visavam responsabilizar terceiros indeterminados ou de suposta rede comum de prestadora de serviço de telecomunicações em toda a cidade de Franca-SP.
+      
+      Como bem explicou o Parquet de piso, a teoria do domínio do fato é crível somente para estruturas empresariais complexas, uma vez que o poder de decisão será revisitado por diversos setores administrativos, camuflando a ilegalidade perpetrada. Empresas limitadas ou microempresas não possuem diversos graus hierárquicos. Logo, os Réus tinham o poder de controle direto, com ordens próximas e imediatas a estagiários/funcionários, cujo acesso ao sistema ainda é personalíssimo, mediante login e senha:
+      
+      “A teoria do domínio do fato, da forma como foi apresentada na r. Sentença, aplica-se a empresas de estrutura complexa, pois o poder de decisão dificilmente tem a força necessária para, por si, possibilitar a execução de ordem, vez que uma decisão deverá ser ‘vista e revista’ por diversos setores administrativos. No caso das rés, que alegam o auxílio de estagiários, fica patente que as ordens emanavam delas, até porque, normalmente estagiários, pela natureza dos trabalhos que executam, não possuem poder de decisão; ainda mais, em processos licitatórios que envolvem valores consideráveis. Ademais, o acesso ao sistema comprasnet, para oferecimento de propostas e lances, exige do usuário login e senha, o que torna personalíssimo seu acesso.”
+      
+      Assim, o fato é típico, ilícito e culpável. Inexiste qualquer excludente. Dessa forma, a condenação se impõe na forma do art. 90 da Lei 8.666/1993, c/c o art. 9º, inciso II, alínea “c”, do CPM, na medida em que foi comprovado o conluio para fraudar a concorrência em certame público.
+      
+      Ademais, no processo 7000364-88.2022.7.00.0000, observou-se o mesmo modus operandi dos Réus de fraude concorrencial, cuja Decisão desta Corte foi para manter a condenação, in verbis:
+      
+      “EMENTA: APELAÇÕES. DEFESAS. ART. 90 DA LEI Nº 8.666/1993. FRAUDE EM PROCEDIMENTO LICITATÓRIO. PRELIMINARES SUSCITADAS PELAS DEFESAS. REJEIÇÃO. AUTORIA E MATERIALIDADE INCONTESTES. TIPICIDADE FORMAL E MATERIAL. ILICITUDE E CULPABILIDADE. AUSÊNCIA DE QUAISQUER CAUSAS LEGAIS OU SUPRALEGAIS DE EXCLUSÃO DO CRIME. SENTENÇA CONDENATÓRIA. MANUTENÇÃO. APELOS DESPROVIDOS. DECISÃO UNÂNIME. I. Preliminar de incompetência da Justiça Militar para processar e julgar o feito. O fato de o procedimento administrativo ter sido realizado por meio do Portal de Compras do Governo Federal, site www.comprasgovermentais.gov.br, não afasta a lesão sofrida pelo ente da Administração Militar, na realização do Pregão Eletrônico para registro de preços nº 13/2018, cujo objeto foi a aquisição de material de construção, pelo 3º Batalhão de Engenharia de Combate - 3º BECmb. Trata-se de crime de competência desta Justiça Especializada, por força das alterações trazidas pela Lei nº 13.491/2017, que alterou o art. 9º do Código Penal Militar, ampliando a competência para os delitos tipificados na legislação penal, o que a doutrina passou a denominar "crimes militares por extensão". Preliminar rejeitada. Decisão unânime II. Preliminar de incompetência do Juízo. O Juízo da 3ª Auditoria da 3ª CJM recebeu a Denúncia e atuou desde o início da instrução criminal, além da Inquisa ter seu curso no âmbito daquela circunscrição; o que atrai a competência para o processamento e o julgamento da respectiva ação penal, diante da regra da prevenção, ex vi do disposto no art. 94 do Código de Processo Penal Militar. Embora os atos tenham sido praticados pelos Réus no Município de Franca/SP, por meio da internet, as condutas causaram prejuízo para as atividades do 3º Batalhão de Engenharia de Combate, sediado na cidade de Cachoeira do Sul /RS, esta, sob a jurisdição da 3ª Auditoria da 3ª CJM, ex vi do disposto no art. 1º, inciso III, do Decreto nº 69.102/1971, motivo pelo qual, não há reparos a se fazer no que tange à competência do Juízo. Preliminar rejeitada. Decisão unânime III. Preliminar de nulidade da Sentença. Não se observam quaisquer violações ao sistema acusatório e às garantias constitucionais da isonomia processual, da presunção de inocência, da ampla defesa, do contraditório e do devido processo legal; bem como ao disposto no art. 296 do CPPM, no ponto específico em que o Juízo a quo menciona que fez estudo detalhado para solucionar a questão, no que tange ao fato das empresas dos Réus terem utilizado o mesmo número de endereço IP para o encaminhamento das propostas e para ofertar os lances. Ressalte-se que não se tratou de diligência realizada pela Magistrada sentenciante no teor da instrução processual, mas de estudo para subsidiar o seu livre convencimento motivado, diante das peculiaridades do caso concreto. Preliminar rejeitada. Decisão unânime IV. No mérito, há provas suficientes hábeis a comprovar a autoria e a materialidade do crime tipificado no art. 90 da Lei nº 8.666/1993. V. Além da tipicidade formal, os fatos em exame se revestem da tipicidade material, tendo em vista que as condutas atribuídas aos Réus causaram expressiva lesão ao bem jurídico tutelado pela norma supracitada. VI. Trata-se de crime formal, ou seja, sua consumação prescinde da obtenção da vantagem ou do efetivo prejuízo ao erário, consoante o enunciado nº 645 da Súmula do Superior Tribunal de Justiça, in verbis: O crime de fraude à licitação é formal e sua consumação prescinde da comprovação do prejuízo ou da obtenção de vantagem. VII. Quanto ao elemento subjetivo do tipo, vê-se que os réus agiram de forma livre e consciente, inexistindo qualquer informação capaz de afastar o dolo das suas condutas. Dessa forma, restou comprovado nos autos que a combinação entre as empresas tinha o escopo de beneficiar a segunda colocada no certame, com o intuito de adjudicação do objeto do procedimento licitatório. VIII. Quanto ao pleito de alteração das condições do sursis, vê-se que o Juízo estabeleceu as condições utilizando-se como parâmetros as estabelecidas no art. 626 do Código de Processo Penal Militar, com a exceção da alínea a, em perfeita harmonia com a jurisprudência desta egrégia Corte Castrense. IX. Trata-se, pois, de fato típico, ilícito e culpável, sem a presença de quaisquer causas legais ou supralegais de exclusão do crime, motivo pelo qual se impõe a manutenção da Sentença condenatória, em seus próprios e jurídicos fundamentos, enfatizando-se que não se observa na Sentença, bem como no curso da instrução processual, qualquer ofensa aos princípios estampados na Constituição Federal de 1988. X. Apelos desprovidos. Decisão unânime." (STM. Apelação 7000364-88.2022.7.00.0000, Rel. Min. Dr. José Barroso Filho, julgado em 24.11.2022, DJe de 20.12.2022, grifo nosso).
+      
+      Passo a analisar a dosimetria da pena.
+      
+      1ª Fase de Dosimetria da Pena – art. 69 do CPM
+      
+      No tocante à Sra. Raquel Apolinário da Silva, a gravidade da fraude concorrencial perpetrada foi usual para o crime, bem como inexistiu dano ao erário. Da mesma forma, com relação à intensidade ou ao grau de culpa, nada há que extrapole a realidade delitiva comum, apesar de, como administradora, ter falhado diretamente na condução da gestão empresarial. Nos antecedentes penais, identifica-se um processo também referente à imputação por fraude licitatória, sem o trânsito em julgado, na Justiça Militar da União (JMU). No entanto, inquéritos e processos em andamento não podem agravar a pena-base (Súmula 444 – STJ). Carece nos autos informações sobre eventual personalidade voltada para o crime ou que a desabonem. Não se visualiza qualquer atitude de insensibilidade ou indiferença após o crime. Por fim, o meio de execução, os motivos determinantes, assim como as circunstâncias de tempo e lugar não possuem amplo antagonismo social para a majoração da reprimenda. Assim, a pena resta no mínimo de 2 anos de detenção e multa no mínimo de 2% sobre a vantagem potencialmente auferível, na forma do § 1º do art. 99 da Lei 8.666/1993.
+      
+      Em relação à Sra. Eduarla Cristina Anastari Apolinário não excedem o ordinário a gravidade do crime, a intensidade do dolo, o meio de execução, as circunstâncias de tempo e lugar, bem como os motivos determinantes. Inexistiu dano à Administração Militar, pois, apesar de a empresa Apoll Comércio de Móveis e Materiais de Construção ter logrado vencedora no Pregão 03/2017, não houve o pagamento com o cancelamento da Nota de Empenho e nem a convocação do segundo colocado no certame.  A respeito dos antecedentes penais, tem-se uma condenação com trânsito em julgado na JMU, Ação Penal Militar (APM) 7000118-43.2020.7.03.0303, também pelo crime do art. 90 da Lei 8.666/1993, porém, o fato foi posterior. Assim, no cálculo da pena-base, é impossível a consideração de condenação correspondente para valorar negativamente. Carecem informações nos autos acerca da personalidade para sua majoração. Nessa fase, a pena deve ficar no mínimo legal, 2 anos de detenção, e multa no mínimo de 2% sobre a vantagem potencialmente auferível.
+      
+      No que se refere ao Sr. Antônio Donizete da Silva, inexiste valoração prejudicial na gravidade do crime, na intensidade do dolo, no meio de execução, nas circunstâncias de tempo e lugar, assim como nos motivos determinantes. Não houve dano ao erário no certame do qual participou. Nos antecedentes penais, identifica-se uma condenação com trânsito em julgado na JMU, APM 7000118-43.2020.7.03.0303, igualmente pelo crime do art. 90 da Lei 8.666/1993, mas o fato foi posterior. Desse modo, no cálculo da pena-base, é impossível a consideração de condenação correspondente para valorar negativamente. Por fim, carecem informações nos autos sobre a personalidade do Réu para sua majoração. Nessa fase, a pena deve ficar no mínimo legal, 2 anos de detenção, e multa no mínimo de 2% sobre a vantagem potencialmente auferível.
+      
+      2ª Fase de Dosimetria da Pena – Agravantes e Atenuantes
+      
+      Na forma dos atigos 70 a 72 do CPM, não se verificam agravantes ou atenuantes. Logo, deve-se aplicar a pena de 2 anos de detenção e multa no mínimo de 2% sobre a vantagem potencialmente auferível.
+      
+      3ª Fase de Dosimetria da Pena – Majoração e Minoração
+      
+      Igualmente, inexistem causas para a majoração ou minoração da reprimenda. Sanção em 2 anos de detenção e multa no mínimo de 2% sobre a vantagem potencialmente auferível.
+      
+      No que diz respeito à pena de multa, no Pregão 03/2017, as Apeladas fizeram lances nos itens 77, 78, 80, 81 e 82, cujo valor total dos bens resultou em R$ 87.059,50.
+      
+      No pregão 05/2017, os Réus fizeram lances nos itens 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 69 e 70, cuja quantia final foi de R$ 152.546,00.
+      
+      Assim, para alcançar a vantagem potencial das Apeladas, deve-se somar os valores dos dois certames, cujo total é de R$ 239.605,50. A pena de multa final na porcentagem de 2% resulta em R$ 4.792,11. Na forma do art. 49, § 2º, do Código Penal (CP) comum, quando da execução, o valor será atualizado.
+      
+      No caso de Antônio Donizete da Silva, a pena de multa, na porcentagem de 2% sobre o valor potencial da vantagem auferida no Pregão 05/2017, totaliza R$ 3.050,92.
+      
+      Continuidade delitiva
+      
+      As Apeladas participaram da fraude concorrencial nos Pregões Eletrônicos 03/2017 e 05/2017. Logo, atuaram em continuidade delitiva, na forma do art. 71 do CP.
+      
+      Assim, a sanção deve ser majorada na fração de 1/6, cujo resultado final é de 2 anos e 4 meses. Jurisprudência desta Corte Castrense, nesse sentido, em Acórdão de lavra do eminente Ministro Gen Ex Marco Antonio de Farias:
+      
+      “EMENTA: EMBARGOS INFRINGENTES E DE NULIDADE. DPU. ESTELIONATO, ART. 251 DO CPM. TESE DEFENSIVA. INAPLICABILIDADE DA CONTINUIDADE DELITIVA. NÃO ACOLHIMENTO. PRESENÇA DOS REQUISITOS. APLICAÇÃO DO ART. 71 DO CP COMUM. EMBARGOS REJEITADOS. DECISÃO POR MAIORIA. 1. A continuidade delitiva ocorre quando as condutas imputadas ao réu, em mais de uma ação, correspondem a crimes da mesma espécie, praticados mediante semelhantes condições de tempo, lugar e maneira de execução. Ademais, as ações típicas revelam que os delitos subsequentes são continuidade do primeiro. 2. Segundo a consolidada jurisprudência do STM, verificada a continuidade delitiva, adota-se o disposto no art. 71 do CP. Dessa forma, o aumento da pena deve ser proporcional às infrações cometidas, regra que se mostra mais benéfica, em comparação ao art. 80 do CPM, para a sua exasperação. 3. A jurisprudência do STM assim fixa o critério de exasperação da pena prevista no art. 71 do CP: um sexto (1/6) para a prática de 2 (duas) infrações; um quinto (1/5) para 3 (três) infrações; um quarto (1/4) para 4 (quatro) infrações; um terço (1/3) para 5 (cinco) infrações; um meio (1/2) para 6 (seis) infrações; e dois terços (2/3) para 7 (sete) ou mais infrações. 4. Nessa senda, o STF firmou o entendimento de que o segundo delito será considerado como continuidade do primeiro quando ambos forem praticados no interregno de 30 (trinta) dias. 5. Embargos rejeitados. Decisão por maioria.” (STM. Embargos Infringentes e de Nulidade 7000095-15.2023.7.00.0000, Rel. Min. Gen Ex Marco Antônio de Farias, julgado em 17.8.2023, DJe de 29.8.2023; grifo nosso).
+      
+      Inviabilidade da pena restritiva de direitos e sursis penal aos Réus
+      
+      A Defesa constituída das Apeladas requereu o emprego das penas restritivas de direito. No entanto, a jurisprudência deste Superior Tribunal é cristalina pela impossibilidade jurídica do pleito:
+      
+      “EMENTA: APELAÇÃO. [...]. DESPROPORCIONALIDADE DA SANÇÃO COMINADA AO USUÁRIO DE DROGAS NO ART. 290 DO CPM. NÃO CABIMENTO. SUBSTITUIÇÃO DA PENA PRIVATIVA DE LIBERDADE POR RESTRITIVA DE DIREITOS. IMPOSSIBILIDADE. [...] 8. A jurisprudência é pacífica no sentido da impossibilidade da conversão da pena privativa de liberdade em restritiva de direitos, em função de a legislação penal militar não contemplar tal instituto e em razão da especialidade e da autonomia do Direito Penal Militar. 10. Recurso conhecido e não provido. Decisão por unanimidade.” (STM. Apelação Criminal 7000514-69.2022.7.00.0000, Rel. Min. Alte Esq Celso Luiz Nazareth, julgamento em 18.5.2023, DJe de 1.6.2023).
+      
+      Inviável, igualmente, a suspensão condicional da pena, na medida em que a sanção criminal das Acusadas restou em 2 anos e 4 meses de detenção. Ademais, em relação aos Réus Antônio Donizete da Silva e Eduarla Cristina Anastari Apolinário, o trânsito em julgado, na APM 7000118-43.2020.7.03.0303, impede a concessão do benefício.
+      
+      Impõe-se o regime inicial aberto de cumprimento da pena, segundo o art. 33, § 2º, alínea “c”, do CP, uma vez que, em sentido estrito, inexiste reincidência. Quanto ao ponto, cabe mencionar a seguinte Doutrina:
+      
+      “Reincidente é quem pratica um crime após ter transitado em julgado sentença que, no País ou no estrangeiro, condenou-o por crime anterior, enquanto não houver transcorrido cinco anos do cumprimento ou da extinção da pena” (BITENCOURT, Cezar Roberto. Código Penal Comentado. 6ª ed. São Paulo: Saraiva, 2010. p. 278).
+      
+      Ante o exposto, votei vencido no sentido conhecer e dar provimento ao Recurso Ministerial para condenar os Apelados como incursos nas penas do art. 90 da Lei 8.666/1993, c/c o art. 9º, inciso II, alínea “c”, do Código Penal Militar. A reprimenda final do Sr. Antônio Donizete da Silva é de 2 anos de detenção e a multa no valor de R$ 3.050,92, a ser atualizada quando da execução. Aplicada a continuidade delitiva, na forma do art. 71 do CP comum, às acusadas Raquel Apolinário da Silva e Eduarla Cristina Anastari Apolinário, cuja pena final resulta em 2 anos e 4 meses de detenção, além da multa de R$ 4.792,11, a ser atualizada quando da execução. Todas em regime aberto, sem o benefício do sursis penal e com o direito de recorrer em liberdade.
+      
+      
+      			
+      Documento eletrônico assinado por PÉRICLES AURÉLIO LIMA DE QUEIROZ, Ministro, na forma do artigo 1º, inciso III, da Lei 11.419. A conferência da autenticidade do documento está disponível no endereço eletrônico https://eproc2g.stm.jus.br/eproc_2g_prod/externo_controlador.php?acao=consulta_autenticidade_documentos, mediante o preenchimento do código verificador 40001357231v37 e do código CRC 6c05e203.
+      
+      Informações adicionais da assinatura:
+      Signatário (a): PÉRICLES AURÉLIO LIMA DE QUEIROZ
+      Data e Hora: 6/12/2023, às 15:39:43
+      
+      
+      
+       
+      
+      
+       
+      
+      				
+      					
+      					7000068-32.2023.7.00.0000
+      				
+      	
+      					
+      					40001357231
+      					.V37
+
+Ao responder, cite as pecas usadas com o link 'Original' de cada uma — o usuario clica e abre o arquivo do processo.

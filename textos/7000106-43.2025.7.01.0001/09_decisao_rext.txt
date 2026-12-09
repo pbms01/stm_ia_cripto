@@ -1,0 +1,140 @@
+(Gerada automaticamente pelo sistema.)
+      Documento 1
+      Tipo documento: 
+      DECISÃO
+      Evento: 
+      DECISÃO - NÃO-ADMISSÃO - RECURSO EXTRAORDINÁRIO - PRESIDENTE OU VICE-PRESIDENTE
+      Data: 
+      05/08/2026 16:57:13
+      Usuário.: 
+      8191 - MARIA ELIZABETH GUIMARÃES TEIXEIRA ROCHA - MAGISTRADO.
+      Processo: 
+      7000385-25.2026.7.00.0000
+      Sequência Evento: 
+      8
+      Processo 7000385-25.2026.7.00.0000/STM, Evento 8, DEC1, Página 1
+      Poder Judiciário
+      SUPERIOR TRIBUNAL MILITAR
+      RECURSO EXTRAORDINÁRIO Nº 7000385-25.2026.7.00.0000/DF
+      RECORRENTE: PEDRO DOS SANTOS FIDALGO
+      RECORRIDO: MINISTÉRIO PÚBLICO MILITAR
+      DECISÃO
+      Trata-se de Recurso Extraordinário interposto pela Defensoria Pública da União em favor de P. D. S.
+      F. (3º Sargento da Marinha do Brasil), com fundamento no art. 102, inciso III, alínea “a”, da Constituição Federal de
+      1988, c/c art. 1.029, do Código de Processo Civil, e com os arts. 136 e seguintes do Regimento Interno do Superior
+      Tribunal Militar (RISTM), contra o Acórdão prolatado em 12/3/2026, com ementa nos seguintes termos (evento 34
+      da Apelação Criminal nº 7000106-43.2025.7.01.0001):
+      DIREITO PENAL MILITAR E PROCESSUAL PENAL MILITAR. APELAÇÃO. DESERÇÃO. ART. 188, II, C/C ART. 187
+      DO CPM. NÃO APRESENTAÇÃO APÓS TÉRMINO DE LICENÇA. AUTORIA E MATERIALIDADE COMPROVADAS.
+      CONFISSÃO DO ACUSADO. ALEGAÇÕES DE ORDEM PESSOAL. ESTADO DE NECESSIDADE EXCULPANTE.
+      NÃO CONFIGURAÇÃO. SÚMULA Nº 3 DO STM. SUSPENSÃO CONDICIONAL DA PENA. VEDAÇÃO LEGAL. ART.
+      88, II, “A”, DO CPM. CONSTITUCIONALIDADE RECONHECIDA PELO STF. SENTENÇA MANTIDA. RECURSO
+      DESPROVIDO.
+      I. CASO EM EXAME
+      1. Apelação interposta pela Defesa contra sentença que condenou o 3º Sargento da Marinha à pena de 6 meses de
+      detenção pela prática do delito previsto no art. 188, II, do Código Penal Militar. A Defesa sustenta a atipicidade da
+      conduta ou a insuficiência de provas, bem como a ocorrência de estado de necessidade exculpante.
+      Subsidiariamente, requer a concessão da suspensão condicional da pena.
+      II. QUESTÃO EM DISCUSSÃO
+      2. Há duas questões em discussão: (i) definir se as circunstâncias pessoais e psicológicas alegadas pelo apelante
+      configuram estado de necessidade exculpante apto a afastar sua culpabilidade pelo crime de deserção em caso
+      assimilado; (ii) estabelecer se é possível a concessão do benefício da suspensão condicional da pena ao militar
+      condenado pelo referido delito.
+      III. RAZÕES DE DECIDIR
+      3. A materialidade e a autoria delitivas restam plenamente demonstradas pela prova documental constante da
+      instrução provisória de deserção, notadamente pelo termo de deserção, pela ata de inspeção de saúde que declarou
+      o militar apto para o serviço e pela portaria administrativa que determinou sua reversão ao serviço ativo.
+      4. O próprio apelante confessou a prática delituosa em interrogatório judicial, reconhecendo que deixou de se
+      apresentar à autoridade militar por período superior a dois anos, embora tenha atribuído a conduta às dificuldades
+      financeiras, perdas patrimoniais e quadro depressivo.
+      5. O delito de deserção tutela o serviço militar e os princípios estruturantes da hierarquia e da disciplina, de modo que
+      a ausência injustificada do militar por período superior ao prazo legal configura conduta típica e gravemente lesiva à
+      organização castrense.
+      6. Não se configura estado de necessidade exculpante quando as alegações defensivas decorrem de problemas
+      pessoais ou financeiros criados pelo próprio agente, sem comprovação de perigo certo e atual que tornasse inexigível
+      conduta diversa, circunstância incompatível com os requisitos previstos no art. 39 do CPM.
+      7. Nos crimes de deserção, alegações de ordem particular ou familiar desacompanhadas de prova idônea não
+      constituem excludente de culpabilidade, conforme orientação consolidada na Súmula nº 3 do Superior Tribunal Militar.
+      8. A suspensão condicional da pena é juridicamente incabível nos crimes de deserção, em razão da vedação
+      expressa prevista no art. 88, II, “a”, do Código Penal Militar, dispositivo recepcionado pela Constituição Federal e
+      reiteradamente reconhecido como constitucional pelo Supremo Tribunal Federal e pelo Superior Tribunal Militar.
+      IV. DISPOSITIVO E TESE
+      9. Recurso desprovido. Unanimidade.
+      Tese de julgamento: “1. Configura crime de deserção em caso assimilado a conduta do militar que deixa de se
+      Processo 7000385-25.2026.7.00.0000/STM, Evento 8, DEC1, Página 2
+      apresentar à autoridade competente dentro do prazo legal, após o término de licença, permanecendo ausente por
+      período superior ao previsto em lei. 2. Alegações de dificuldades pessoais, financeiras ou familiares
+      desacompanhadas de prova idônea não caracterizam estado de necessidade exculpante nos crimes de deserção. 3.
+      É vedada a concessão da suspensão condicional da pena ao condenado por crime de deserção, em razão da regra
+      prevista no art. 88, II, “a”, do Código Penal Militar, recepcionada pela Constituição Federal.”
+      Intimada do decisum em 27/3/2026 (eventos 36 e 39 da AP), a Defesa apresentou, em 6/4/2026,
+      petição noticiando a renúncia aos poderes que lhe foram conferidos pelo recorrente (evento 42 da AP).
+      Em 28/4/2026, o recorrente foi intimado sobre a necessidade de indicar nova defesa, oportunidade na
+      qual informou não possuir advogado (evento 49 da AP).
+      Intimada a Defensoria Pública da União em 8/5/2026 (eventos 50 e 51 da AP), interpôs o presente
+      Recurso Extraordinário em 8/6/2026 (evento 53 da AP).
+      Em suas razões recursais (evento 1), a DPU sustenta afronta aos princípios constitucionais da
+      presunção de inocência, da legalidade e da segurança jurídica (art. 5º, LVII,  XXXIX e XXXVI, da CF), alegando a
+      atipicidade da conduta, visto que o recorrente não estaria em condições de retornar ao serviço ativo perante a
+      Marinha do Brasil e, subsidiariamente, requer a concessão da suspensão condicional da pena, nos termos previstos
+      no art. 84 e seguintes do Código Penal Militar, em atenção à jurisprudência do STF.
+      A douta Procuradoria-Geral da Justiça Militar, em Contrarrazões subscritas pela Subprocuradora-Geral
+      Dra. Arilma Cunha da Silva (evento 6), manifestou-se pela inadmissibilidade do recurso, por ausência de
+      repercussão geral, e, no mérito, pelo não provimento do apelo extremo defensivo.
+      Relatado o essencial, decido. 
+      A irresignação mostra-se cabível e adequada. O recurso foi interposto por parte legítima e interessada,
+      sendo, também, tempestivo, e devidamente prequestionada a matéria.
+      Em síntese, a Defesa alega que o Acórdão recorrido teria violado os princípios constitucionais da
+      presunção de inocência na vertente do in dubio pro reo, da legalidade e da segurança jurídica (art. 5º, incisos
+      LVII, XXXIX, XXXVI, da CF/88).
+      No tocante à alegada ofensa ao princípio da presunção de inocência/in dubio pro reo (art. 5º,
+      inciso LVII, da CF/88), o que se pretende é o reexame de fatos e provas que ensejaram a condenação, na tentativa
+      de demonstrar que não haveria, nos autos, provas suficientes para a condenação pela atipicidade da conduta.
+      Não obstante, a Suprema Corte já firmou o consenso de que a suposta ofensa ao princípio da
+      presunção de inocência, em tais casos, ocorre sob a ótica exclusivamente infraconstitucional, que, por sua vez,
+      constitui mera ofensa reflexa à Constituição Federal, resultando na aplicação do Enunciado nº 279 da Súmula de
+      Jurisprudência do Excelso Pretório (“Para simples reexame de prova não cabe recurso extraordinário ”).
+      Corroborando o entendimento aqui exposto, colaciono os seguintes julgados, emanados da Excelsa
+      Corte:
+      AGRAVO REGIMENTAL NO RECURSO EXTRAORDINÁRIO COM AGRAVO. PENAL E PROCESSUAL PENAL.
+      [ … ] ALEGADA VIOLAÇÃO AOS PRINCÍPIOS DA PRESUNÇÃO DE INOCÊNCIA E DA ISONOMIA.
+      [ … ] . PRETENSÃO AO REVOLVIMENTO DO CONJUNTO FÁTICO-PROBATÓRIO DOS AUTOS.
+      IMPOSSIBILIDADE. SÚMULA 279 DO STF. […] AGRAVO REGIMENTAL DESPROVIDO. (Ag.Reg. no RE com
+      Agravo nº 1.146.761. Rel. Min. LUIZ FUX. Julgamento: 15/02/2019). (Grifos nossos.)
+      Agravo regimental no recurso extraordinário com agravo. Direito Penal e Processual Penal. Roubo. Absolvição.
+      Violação do princípio da prestação jurisdicional. Legislação infraconstitucional. Ofensa reflexa. Fatos e provas.
+      Reexame. Impossibilidade. Precedentes. 1. Ausência de repercussão geral do tema relativo à suposta violação dos
+      princípios do contraditório, da ampla defesa, dos limites da coisa julgada ou da prestação jurisdicional (ARE nº
+      748.371/MT, Relator o Ministro Gilmar Mendes, Tema 660, DJe de 1º/8/13). 2. Não se presta o recurso
+      extraordinário para a análise de matéria infraconstitucional, tampouco para o reexame dos fatos e das provas
+      constantes dos autos (Súmula nº 279/STF). 3. Agravo regimental não provido. (Ag.Reg. no RE com Agravo nº
+      1.279.385. Rel. Min.  DIAS TOFFOLI . Julgamento: 8/9/2020). (Grifo nosso.)
+      Observa-se que as alegações de afronta aos princípios da legalidade e da segurança jurídica estão
+      diretamente relacionadas à tese de atipicidade da conduta. As ideias estão intrinsecamente imbricadas e clamam
+      pela análise em conjunto, o que também determina seu afastamento pela ausência de repercussão geral, conforme
+      o Enunciado nº 279 da Súmula do STF.
+      De fato, a pretensão defensiva esbarra na consolidada jurisprudência da Excelsa Corte, que entende
+      pela inadmissibilidade do Recurso Extraordinário quando se mostrar imprescindível o revolvimento de conteúdo
+      fático-probatório, bem como o exame de normas de natureza infraconstitucional, para demonstrar algum tipo de
+      Processo 7000385-25.2026.7.00.0000/STM, Evento 8, DEC1, Página 3
+      ofensa aos princípios pretensamente violados.
+      Por fim, a questão sobre a concessão de suspensão condicional da pena arguida pela DPU está ligada
+      à vedação expressa contida na legislação infraconstitucional (art. 88, II, "a", do CPM, c/c art. 617, II, "a", CPPM), o
+      que, novamente, demandaria a sua reanálise, sendo incabível em sede de recurso extraordinário.
+      Ante o exposto, no que tange à alegada ofensa aos princípios presunção de inocência/ in dubio pro reo,
+      da legalidade e da segurança jurídica (art. 5º, incisos LVII, XXXIX, XXXVI, da CF/88), NÃO ADMITO  o presente
+      Recurso Extraordinário e deixo de remeter o feito ao Supremo Tribunal Federal, com fundamento no  art. 1.030,
+      inciso V, do Código de Processo Civil, e no art. 6º, inciso IV, do RISTM.
+      Providências pela Secretaria Judiciária.
+      Documento eletrônico assinado por MARIA ELIZABETH GUIMARÃES TEIXEIRA ROCHA, Ministra Presidente , na forma do artigo 1º, inciso III, da Lei
+      11.419. A conferência da autenticidade do documento  está disponível no endereço eletrônico
+      https://eproc2g.stm.jus.br/eproc_2g_prod/externo_controlador.php?acao=consulta_autenticidade_documentos, mediante o preenchimento do código
+      verificador 40001385532v26 e do código CRC df06783b.
+      Informações adicionais da assinatura:
+      Signatário (a): MARIA ELIZABETH GUIMARÃES TEIXEIRA ROCHA
+      Data e Hora: 05/08/2026, às 16:56:55
+       
+       
+      7000385-25.2026.7.00.0000 40001385532 .V26
+
+Ao responder, cite as pecas usadas com o link 'Original' de cada uma — o usuario clica e abre o arquivo do processo.

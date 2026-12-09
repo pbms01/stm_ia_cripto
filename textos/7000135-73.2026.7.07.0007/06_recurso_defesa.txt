@@ -1,0 +1,1893 @@
+Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      EXCELENTÍSSIMO SENHOR JUIZ FEDERAL SUBSTITUTO DA 
+      
+      JUSTIÇA MILITAR DA AUDITORIA DA 7ª CIRCUNSCRIÇÃO 
+      
+      JUDICIÁRIA MILITAR 
+      
+      Proc. nº 7000135-73.2026.7.07.0007/PE 
+      
+      JONNAS RAMIRO ARAÚJO SOARES, brasileiro, advogado, 
+      
+      inscrito na OAB/PI sob o nº 9.038 e na OAB/MA sob o nº 28.910-A, com 
+      
+      escritório localizado na Rua Lisandro Nogueira, nº 1.625, Prédio Suzana 
+      
+      Center, Sala 10, Centro, Teresina/PI, vem, respeitosamente, à presença 
+      
+      de Vossa Excelência, com fundamento no art. 1003 do CPC apresentar 
+      
+      RECURSO em face da imputação de litigância de má-fé e dos demais 
+      
+      efeitos decorrentes da decisão proferida no Evento 89 da Ação Penal 
+      
+      Militar nº 7000053-42.2026.7.07.0007, pelos fatos e fundamentos a 
+      
+      seguir expostos: 
+      
+      III – DOS FATOS: 
+      
+      O Requerente exerce profissão de advogado e atua como 
+      
+      defensor constituído do acusado na Ação Penal Militar em trâmite 
+      
+      perante a autoridade coatora, na Auditoria da 7ª Circunscrição Judiciária 
+      
+      Militar. No exercício regular de suas funções profissionais, apresentou 
+      
+      Resposta à Acusação em defesa de seu constituinte, conforme é direito e 
+      
+      dever do profissional da advocacia. 
+      
+      Ao apreciar a peça defensiva, foi identificado, em camada não 
+      
+      visível do documento eletrônico (texto em fonte branca), um comando 
+      
+      dirigido a sistemas de inteligência artificial, caracterizado como "prompt 
+      
+      injection". Consequentemente, a autoridade coatora condenou 
+      
+      pessoalmente o defendente ao pagamento de multa no valor de R$ 
+      
+      8.105,00 (equivalente a cinco salários-mínimos), fundamentando a 
+      
+      decisão no art. 81, § 2º, c/c art. 80, II e V, do CPC, c/c art. 3º do CPPM.  
+      
+      Assim, o presente caso não pode ser analisado de forma 
+      
+      dissociada da realidade contemporânea do exercício da advocacia. 
+      
+      O Defendente exerce a advocacia há mais de quinze anos, 
+      
+      período no qual acumulou significativa experiência profissional e 
+      
+      assumiu a responsabilidade pela condução de expressivo número de 
+      
+      processos judiciais em diversas áreas do Direito. A advocacia moderna, 
+      
+      entretanto, deixou de exigir exclusivamente conhecimento jurídico. O 
+      
+      exercício eficiente da profissão demanda habilidades de gestão 
+      
+      administrativa, organização de equipes, atendimento ao cliente, 
+      
+      gerenciamento de prazos, administração financeira, utilização de 
+      
+      recursos tecnológicos e coordenação de pessoas, além do domínio técnico 
+      
+      da ciência jurídica. 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      À medida que o escritório amplia sua atuação, torna-se 
+      
+      humanamente impossível que um único advogado desempenhe, 
+      
+      isoladamente, todas as atividades inerentes ao exercício profissional, tais 
+      
+      como atendimento aos clientes, elaboração integral de peças processuais, 
+      
+      realização de audiências, sustentações orais, acompanhamento 
+      
+      processual, gestão de prazos, administração do escritório e demais 
+      
+      atribuições inerentes à advocacia. 
+      
+      Por essa razão, assim como ocorre na absoluta maioria dos 
+      
+      escritórios de advocacia de médio e grande porte, as atividades são 
+      
+      desenvolvidas mediante divisão racional de funções. O escritório do 
+      
+      Defendente conta com estagiários, advogados colaboradores, 
+      
+      profissionais parceiros e equipe administrativa, responsáveis pelo apoio 
+      
+      na pesquisa jurídica, organização documental, padronização de modelos, 
+      
+      revisão preliminar de textos e demais atividades operacionais necessárias 
+      
+      ao adequado funcionamento da estrutura profissional. 
+      
+      Nesse contexto, a elaboração de uma peça processual não 
+      
+      constitui atividade desenvolvida exclusivamente por uma única pessoa 
+      
+      desde sua criação até o protocolo, mas resultado de um fluxo colaborativo 
+      
+      de trabalho, no qual diferentes profissionais participam de etapas 
+      
+      distintas da produção documental. 
+      
+      Foi justamente por essa razão que o Defendente recebeu com 
+      
+      absoluta surpresa a informação acerca da existência do texto oculto 
+      
+      identificado no documento eletrônico. 
+      
+      Em nenhum momento houve conhecimento prévio da 
+      
+      existência daquele conteúdo, tampouco qualquer intenção de inseri-lo ou 
+      
+      utilizá-lo para influenciar sistemas informatizados do Poder Judiciário. 
+      
+      Ao tomar conhecimento da situação, o Defendente prontamente 
+      
+      reconheceu a gravidade da ocorrência e manifesta, desde logo, sinceras 
+      
+      desculpas a este Juízo por qualquer transtorno eventualmente causado. 
+      
+      Todavia, o reconhecimento da inconveniência do ocorrido não pode ser 
+      
+      confundido com admissão de comportamento doloso ou de tentativa 
+      
+      deliberada de induzir o Poder Judiciário a erro. 
+      
+      Cumpre destacar que, à época do protocolo da peça processual, 
+      
+      a advocacia brasileira sequer dispunha de ferramenta específica 
+      
+      destinada à detecção de prompt injections ou de outros comandos ocultos 
+      
+      inseridos em documentos eletrônicos. Somente em 13 de julho de 2026, 
+      
+      com ampla divulgação nacional em 14 de julho de 2026, o Conselho 
+      
+      Federal da OAB lançou o OpenDetector, plataforma gratuita desenvolvida 
+      
+      justamente para auxiliar advogados na verificação da segurança de 
+      
+      documentos produzidos com o auxílio de inteligência artificial, 
+      
+      identificando, entre outras inconsistências, a presença de comandos 
+      
+      ocultos (prompt injections) e outras vulnerabilidades relacionadas ao uso 
+      
+      dessas tecnologias. O próprio lançamento da ferramenta demonstra que 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      a matéria era recente e que havia uma lacuna tecnológica enfrentada pela 
+      
+      advocacia, motivando a criação de um mecanismo específico para esse 
+      
+      fim.  
+      
+      Não havia, portanto, qualquer parâmetro objetivo que 
+      
+      impusesse ao Defendente o dever de orientar previamente sua equipe 
+      
+      quanto à prevenção desse tipo de ocorrência, simplesmente porque o 
+      
+      fenômeno ainda não integrava a rotina de fiscalização documental exigida 
+      
+      da advocacia brasileira. 
+      
+      Dessa forma, mesmo que se considere inadequada a 
+      
+      permanência do referido conteúdo no documento protocolado — 
+      
+      circunstância que o Defendente lamenta profundamente —, os fatos 
+      
+      narrados revelam, quando muito, um erro operacional decorrente do 
+      
+      fluxo interno de elaboração da peça processual, jamais uma conduta 
+      
+      consciente, voluntária e dirigida à manipulação do convencimento 
+      
+      judicial. 
+      
+      A boa-fé objetiva, a trajetória profissional ilibada do Defendente 
+      
+      ao longo de mais de quinze anos de advocacia, a inexistência de 
+      
+      antecedentes disciplinares relacionados a fatos semelhantes, a ausência 
+      
+      de qualquer vantagem concretamente obtida e a inexistência de prova 
+      
+      técnica capaz de demonstrar autoria consciente da inserção do texto 
+      
+      oculto afastam, de forma inequívoca, o elemento subjetivo indispensável 
+      
+      à imposição de qualquer sanção. 
+      
+      A mera existência do conteúdo oculto não autoriza presumir o 
+      
+      dolo. Ao contrário, diante das circunstâncias concretas do caso, 
+      
+      evidencia-se que inexiste qualquer prova idônea capaz de demonstrar que 
+      
+      o Defendente agiu com a intenção deliberada de induzir o Poder 
+      
+      Judiciário a erro, razão pela qual a imputação de litigância de má-fé não 
+      
+      pode subsistir. 
+      
+      IV – DO DIREITO: 
+      
+      VI.1 – DA INVIOLABILIDADE DO EXERCÍCIO DA ADVOCACIA E DA 
+      
+      PROTEÇÃO CONSTITUCIONAL PREVISTA NO ART. 133 DA 
+      
+      CONSTITUIÇÃO FEDERAL: 
+      
+      A decisão impugnada deve ser analisada à luz da posição 
+      
+      constitucional conferida à advocacia pelo ordenamento jurídico 
+      
+      brasileiro. 
+      
+      Dispõe o art. 133 da Constituição da República: 
+      
+      "O advogado é indispensável à administração da 
+      
+      justiça, sendo inviolável por seus atos e 
+      
+      manifestações no exercício da profissão, nos limites 
+      
+      da lei." 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      A norma constitucional não representa mera declaração 
+      
+      simbólica de valorização da advocacia. Ao contrário, consagra verdadeira 
+      
+      garantia institucional destinada a assegurar a independência técnica do 
+      
+      advogado e a proteção do livre exercício da defesa, pressupostos 
+      
+      indispensáveis à concretização do devido processo legal e do acesso à 
+      
+      Justiça. 
+      
+      A inviolabilidade assegurada pelo art. 133 da Constituição 
+      
+      Federal existe para impedir que o advogado seja constrangido ou 
+      
+      sancionado em razão dos atos praticados no exercício regular de sua 
+      
+      atividade profissional, ressalvadas, evidentemente, as hipóteses em que 
+      
+      reste comprovado, mediante regular processo legal e com observância do 
+      
+      contraditório e da ampla defesa, que extrapolou os limites legais de sua 
+      
+      atuação. 
+      
+      Essa proteção constitucional não confere imunidade absoluta 
+      
+      ao advogado, mas impede que sua responsabilização decorra de meras 
+      
+      presunções ou de ilações desprovidas de suporte probatório. A imposição 
+      
+      de qualquer sanção exige demonstração inequívoca de conduta dolosa ou 
+      
+      culposa, observando-se rigorosamente as garantias constitucionais do 
+      
+      devido processo legal. 
+      
+      No presente caso, entretanto, a conclusão de que o Defendente 
+      
+      teria atuado com a intenção de manipular sistemas de inteligência 
+      
+      artificial ou induzir o Poder Judiciário a erro foi construída 
+      
+      exclusivamente a partir da existência de um texto oculto no documento 
+      
+      eletrônico, sem a produção de prova técnica que demonstrasse sua 
+      
+      autoria, seu conhecimento acerca da existência daquele conteúdo ou sua 
+      
+      deliberada intenção de utilizá-lo para obter vantagem processual. 
+      
+      A responsabilização do advogado em tais circunstâncias 
+      
+      fragiliza a própria garantia constitucional prevista no art. 133 da 
+      
+      Constituição Federal, pois admite que o exercício da defesa seja 
+      
+      restringido mediante presunções, invertendo o ônus probatório e 
+      
+      atribuindo ao profissional a obrigação de demonstrar sua boa-fé. 
+      
+      A independência da advocacia constitui pressuposto da própria 
+      
+      independência do Poder Judiciário. O advogado deve exercer a defesa de 
+      
+      seu constituinte com liberdade técnica, sem receio de sofrer sanções 
+      
+      decorrentes de interpretações ampliativas ou de conclusões baseadas em 
+      
+      conjecturas. A adoção de entendimento diverso produziria indevido efeito 
+      
+      inibidor (chilling effect) sobre o exercício da advocacia, comprometendo a 
+      
+      plenitude do direito de defesa e enfraquecendo uma das funções 
+      
+      essenciais à administração da Justiça. 
+      
+      Por essa razão, a interpretação do art. 133 da Constituição 
+      
+      Federal impõe que eventual responsabilização do advogado somente 
+      
+      ocorra quando demonstrada, de forma objetiva, mediante prova robusta 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      e produzida sob o crivo do contraditório, a prática de conduta ilícita 
+      
+      dolosa. Ausente essa demonstração no caso concreto, não subsistem os 
+      
+      pressupostos constitucionais necessários à manutenção da sanção 
+      
+      imposta ao Defendente. 
+      
+      IV.2 - DA IMPOSSIBILIDADE DE APLICAÇÃO SUBSIDIÁRIA 
+      
+      DO CÓDIGO DE PROCESSO CIVIL PARA CRIAR SANÇÕES NO 
+      
+      PROCESSO PENAL MILITAR: 
+      
+      O processo penal militar constitui sistema processual 
+      
+      autônomo, regido por legislação específica que reflete a natureza peculiar 
+      
+      da Justiça Militar e as exigências da disciplina castrense. Embora o Art. 
+      
+      1º, § 2º do CPPM autorize a aplicação subsidiária de normas do Código 
+      
+      de Processo Penal comum quando aplicáveis ao caso concreto e sem 
+      
+      prejuízo da índole do processo penal militar, essa subsidiariedade 
+      
+      encontra limites intransponíveis quando se trata de criar obrigações, 
+      
+      penalidades ou sanções não previstas na legislação penal militar 
+      
+      específica. 
+      
+      A autoridade coatora, ao fundamentar a condenação do 
+      
+      Impetrante no Art. 81, § 2º, c/c Art. 80, II e V do CPC, c/c Art. 3º do 
+      
+      CPPM, cometeu um equívoco de interpretação. A subsidiariedade prevista 
+      
+      no CPPM não autoriza a transposição de institutos processuais civis para 
+      
+      o âmbito penal militar quando isso resultar na criação de sanções 
+      
+      inexistentes na legislação militar específica. Trata-se de aplicação 
+      
+      indevida que viola o princípio da legalidade estrita, que governa toda a 
+      
+      matéria penal. 
+      
+      O CP, Art. 1º estabelece com clareza que não há crime sem lei 
+      
+      anterior que o defina e não há pena sem prévia cominação legal. Esse 
+      
+      princípio fundamental do direito penal brasileiro não admite exceções, 
+      
+      nem mesmo quando se invoca a subsidiariedade processual. A criação de 
+      
+      sanção pecuniária por litigância de má-fé no processo penal militar, 
+      
+      mediante aplicação analógica de norma do CPC, representa precisamente 
+      
+      aquilo que a lei penal proíbe: a imposição de pena sem prévia cominação 
+      
+      legal. 
+      
+      A distinção entre aplicação subsidiária de normas processuais 
+      
+      e criação de novas sanções é essencial. A subsidiariedade pode autorizar 
+      
+      o uso de procedimentos ou técnicas processuais do CPC quando 
+      
+      compatíveis com a índole do processo penal militar, mas jamais pode 
+      
+      servir como fundamento para imposição de penalidades não previstas na 
+      
+      legislação militar específica. Permitir tal interpretação criaria 
+      
+      insegurança jurídica e violaria o princípio da legalidade, pois abriria 
+      
+      caminho para que qualquer norma do CPC fosse aplicada ao processo 
+      
+      penal militar mediante invocação da subsidiariedade, 
+      
+      independentemente de sua natureza sancionatória. 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      Ao fundamentar a condenação no CPC através da cláusula de 
+      
+      subsidiariedade do CPPM, ultrapassou os limites legais da 
+      
+      subsidiariedade. Não se trata de aplicação de norma processual 
+      
+      compatível com a índole do processo penal militar, mas de transposição 
+      
+      de sanção civil para contexto penal, o que é vedado pela estrutura legal e 
+      
+      pelos princípios que governam o direito penal brasileiro. 
+      
+      IV.3 - DA VEDAÇÃO À ANALOGIA IN MALAM PARTEM E DA 
+      
+      INEXISTÊNCIA DE PREVISÃO LEGAL PARA MULTA POR LITIGÂNCIA 
+      
+      DE MÁ-FÉ NO PROCESSO PENAL MILITAR: 
+      
+      A condenação do Impetrante fundamenta-se em aplicação de 
+      
+      analogia in malam partem, técnica interpretativa expressamente vedada 
+      
+      no direito penal brasileiro. A autoridade coatora, ao impor multa por 
+      
+      litigância de má-fé com base em normas do Código de Processo Civil, 
+      
+      utilizou-se de raciocínio analógico para criar sanção penal não prevista 
+      
+      na legislação penal militar, violando princípio basilar que governa toda a 
+      
+      matéria penal. 
+      
+      O CP, Art. 1º consagra que não há crime sem lei anterior que o 
+      
+      defina e não há pena sem prévia cominação legal. Esse dispositivo não 
+      
+      apenas proíbe a criação de crimes e penas por via interpretativa, mas 
+      
+      também veda expressamente a analogia in malam partem, isto é, a 
+      
+      extensão de norma penal desfavorável ao acusado para situações não 
+      
+      expressamente previstas em lei. A analogia, quando permitida no direito 
+      
+      penal, restringe-se à analogia in bonam partem, que favorece o acusado, 
+      
+      jamais podendo ser utilizada para agravar sua situação jurídica ou criar 
+      
+      novas sanções. 
+      
+      No processo penal militar, a vedação à analogia in malam 
+      
+      partem é ainda mais rigorosa. O CPPM, Art. 3º estabelece que os casos 
+      
+      omissos serão supridos pela legislação de processo penal comum, pela 
+      
+      jurisprudência, pelos usos e costumes militares, pelos princípios gerais 
+      
+      de Direito e pela analogia. Contudo, essa previsão de analogia como forma 
+      
+      de integração normativa não autoriza a criação de sanções penais 
+      
+      mediante raciocínio analógico. A analogia prevista no CPPM refere-se a 
+      
+      lacunas processuais, não a lacunas sancionatórias. Quando se trata de 
+      
+      impor pena ou sanção de natureza penal, a analogia é absolutamente 
+      
+      vedada, sob pena de violação do princípio da legalidade. 
+      
+      A jurisprudência do Superior Tribunal de Justiça é pacífica e 
+      
+      consolidada nesse sentido. No STJ - HC 452713/PR, a Corte Superior 
+      
+      consignou expressamente que é pacífico o entendimento do Superior 
+      
+      Tribunal de Justiça de que, em virtude da vedação à analogia in malam 
+      
+      partem e pela ausência de disposição expressa no Código de Processo 
+      
+      Penal, é descabida a imposição de multa por litigância de má-fé em 
+      
+      processos de natureza criminal. Esse precedente é absolutamente 
+      
+      aplicável ao processo penal militar, que integra o sistema penal brasileiro 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      e está sujeito aos mesmos princípios fundamentais. Vejamos a 
+      
+      jurisprudência citada: 
+      
+      HABEAS CORPUS. DIREITO PROCESSUAL PENAL. 
+      
+      MULTA. LITIGÂNCIA DE MÁ-FÉ. INVIABILIDADE. 
+      
+      ANALOGIA IN MALAM PARTEM. DESCABIMENTO. 
+      
+      CÓDIGO DE PROCESSO PENAL. PREVISÃO 
+      
+      EXPRESSA. INEXISTÊNCIA. ORDEM CONCEDIDA. 
+      
+      1. É pacífico o entendimento do Superior Tribunal de 
+      
+      Justiça de que, em virtude da vedação à analogia in 
+      
+      malam partem e pela ausência de disposição expressa 
+      
+      no Código de Processo Penal, é descabida a imposição 
+      
+      de multa por litigância de má-fé em processos de 
+      
+      natureza criminal. 2. Ordem concedida. (STJ - HC: 
+      
+      452713 PR 2018/0130591-0, Relator.: Ministra 
+      
+      LAURITA VAZ, Data de Julgamento: 25/09/2018, T6 
+      
+      - SEXTA TURMA, Data de Publicação: DJe 
+      
+      11/10/2018) (grifo nosso) 
+      
+      O mesmo entendimento foi reafirmado no STJ - AgRg no RMS 
+      
+      39859/PE, onde a Corte reconheceu que, apesar de a confiança e a boa-
+      
+      fé processual imporem a todos os sujeitos do processo posturas 
+      
+      condizentes com o dever geral de cooperação, é cediço que o processo 
+      
+      penal não comporta a aplicação de multa por litigância de má-fé, dada a 
+      
+      falta de previsão legal. A Corte Superior foi explícita ao afirmar que 
+      
+      somente em casos excepcionalíssimos as Cortes Superiores têm 
+      
+      determinado a certificação do trânsito em julgado da condenação e a 
+      
+      baixa imediata dos autos, jamais a imposição de multa pecuniária. 
+      
+      Vejamos a jurisprudência: 
+      
+      PROCESSUAL PENAL E PROCESSUAL CIVIL. 
+      
+      AGRAVO REGIMENTAL NO RECURSO ORDINÁRIO 
+      
+      EM MANDADO DE SEGURANÇA. 1. CABIMENTO DO 
+      
+      MANDADO DE SEGURANÇA CONTRA ATO JUDICIAL 
+      
+      PASSÍVEL DE RECURSO COM EFEITO 
+      
+      SUSPENSIVO: EXCEPCIONALIDADE DIANTE DE 
+      
+      MANIFESTA ILEGALIDADE OU TERATOLOGIA . 2. 
+      
+      IMPOSIÇÃO DE MULTA POR LITIGÂNCIA DE MÁ-FÉ 
+      
+      (ART. 18 DO CPC/1973) NA SEARA PENAL. 
+      
+      ILEGALIDADE . ANALOGIA IN MALAM PARTEM. 1. 
+      
+      Muito embora o art. 5º, inciso II, da Lei 12 .016/2009, 
+      
+      e o enunciado n. 267 da Súmula do STF reputem 
+      
+      incabível o manejo do mandado de segurança contra 
+      
+      decisão judicial da qual caiba recurso com efeito 
+      
+      suspensivo, a jurisprudência desta Corte admite, 
+      
+      excepcionalmente, que a parte prejudicada se utilize 
+      
+      do mandamus para se defender de ato judicial eivado 
+      
+      de ilegalidade, teratologia ou abuso de poder. 
+      
+      Precedentes. 2 . O mero fato de os recorrentes 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      repisarem, nos segundos embargos de declaração, 
+      
+      razões já postas em aclaratórios anteriores, por si só, 
+      
+      não evidencia a existência de intuito protelatório, 
+      
+      máxime quando a interposição do segundo recurso 
+      
+      claramente não visa a impedir o trânsito em julgado 
+      
+      da condenação, já que ainda lhe seria viável o acesso 
+      
+      às instâncias superiores por meio de recurso especial 
+      
+      e extraordinário. 3. Pelo menos desde 2009, quando 
+      
+      foi levada a julgamento a APn 477/PB, de relatoria da 
+      
+      Ministra ELIANA CALMON, a Corte Especial deste 
+      
+      Tribunal Superior vem afirmando a impossibilidade 
+      
+      de imposição de multa por litigância de má-fé na 
+      
+      seara penal, por considerar que sua aplicação 
+      
+      constitui analogia in malam partem, sem contar que 
+      
+      a imposição de tal multa não prevista expressamente 
+      
+      no Processo Penal implicaria prejuízo para o réu na 
+      
+      medida em que inibiria a atuação do defensor. 
+      
+      Precedentes . 4. É manifestamente ilegal o ato judicial 
+      
+      que, em maio/2012, anos após a pacificação do tema 
+      
+      pela jurisprudência desta Corte, insiste em impor 
+      
+      multa por litigância de má-fé (art. 18, CPC/1973) ao 
+      
+      réu, na seara penal, impõe multa por litigância de má-
+      
+      fé, quando tal sanção não encontra amparo na 
+      
+      legislação penal e não admite aplicação analógica por 
+      
+      caracterizar analogia in malam partem. 5 . Agravo 
+      
+      regimental do impetrante provido, para dar 
+      
+      provimento ao recurso ordinário em mandado de 
+      
+      segurança, e, por consequência, conceder a 
+      
+      segurança pleiteada, determinando seja excluída a 
+      
+      multa por litigância de má-fé imposta no ato judicial 
+      
+      apontado como coator. (STJ - AgRg no RMS: 44129 
+      
+      PE 2013/0359142-5, Relator.: Ministro REYNALDO 
+      
+      SOARES DA FONSECA, Data de Julgamento: 
+      
+      05/05/2016, T5 - QUINTA TURMA, Data de 
+      
+      Publicação: DJe 13/05/2016) 
+      
+      A inexistência de previsão legal expressa para multa por 
+      
+      litigância de má-fé no processo penal militar é fato inconteste. Não existe 
+      
+      artigo no Código de Processo Penal Militar que autorize a imposição dessa 
+      
+      sanção. A autoridade coatora, ao fundamentar a condenação no Art. 81, 
+      
+      § 2º, c/c Art. 80, II e V do CPC, tentou transpor norma processual civil 
+      
+      para contexto penal militar, utilizando-se de analogia para criar sanção 
+      
+      inexistente. Essa operação interpretativa é precisamente aquilo que a lei 
+      
+      penal proíbe. 
+      
+      A CF, Art. 5º, LV assegura aos acusados em geral o 
+      
+      contraditório e ampla defesa, com os meios e recursos a ela inerentes. 
+      
+      Essa garantia fundamental não se limita ao direito de defesa material, 
+      
+      mas compreende também a proteção contra sanções criadas por 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      interpretação extensiva ou por analogia in malam partem. Permitir que a 
+      
+      autoridade judiciária imponha multa por litigância de má-fé em processo 
+      
+      penal, mediante aplicação analógica de norma civil, representaria 
+      
+      violação frontal dessa garantia constitucional, pois o Impetrante não teria 
+      
+      como prever, ao exercer sua defesa técnica, que seria condenado a sanção 
+      
+      não prevista em lei. 
+      
+      A distinção entre o processo civil e o processo penal é 
+      
+      fundamental para compreender por que a analogia é vedada neste último. 
+      
+      No processo civil, a analogia é instrumento legítimo de integração 
+      
+      normativa, pois o direito civil não está sujeito ao princípio da legalidade 
+      
+      estrita que governa o direito penal. No processo penal, contudo, a 
+      
+      analogia in malam partem é absolutamente vedada porque a liberdade 
+      
+      individual está em jogo. Ninguém pode ser condenado a pena ou sanção 
+      
+      de natureza penal sem que lei anterior a tenha expressamente previsto. 
+      
+      Da jurisprudência aplicável ao tema: 
+      
+      EMENTA: MANDADO DE SEGURANÇA 
+      
+      CRIMINAL - APLICAÇÃO DE MULTA POR 
+      
+      LITIGÂNCIA DE MÁ-FÉ - IMPOSSIBILIDADE NA 
+      
+      SEARA PENAL - ANALOGIA IN MALAM PARTEM 
+      
+      - EXISTÊNCIA DA DEMONSTRAÇÃO DO 
+      
+      DIREITO LÍQUIDO E CERTO - CONCEDER A 
+      
+      SEGURANÇA. -Em regra a ação constitucional 
+      
+      do mandado de segurança é utilizada em matéria 
+      
+      penal para atacar decisão, apenas quando não 
+      
+      houver recurso específico - Não é possível a 
+      
+      aplicação de multa por litigância de má-fé ao 
+      
+      impetrante, por ausência de previsão legal no 
+      
+      âmbito do Processo Penal, bem como em 
+      
+      razão da impossibilidade de se invocar o 
+      
+      regramento do Código de Processo Civil no 
+      
+      presente caso, ante a vedação da analogia in 
+      
+      malam partem - Tendo sido demonstrado nos 
+      
+      autos o direito líquido e certo do impetrante, bem 
+      
+      como a flagrante ilegalidade ou abuso de poder 
+      
+      cometido pela autoridade apontada como 
+      
+      coatora, a concessão da ordem de segurança é 
+      
+      medida que se impõe. V.V. EMENTA: MANDADO 
+      
+      DE SEGURANÇA - TRIBUNAL DO JÚRI - MULTA 
+      
+      POR LITIGÂNCIA DE MÁ-FÉ EM PROCESSO 
+      
+      PENAL -. ABANDONO INJUSTIFICADO DO 
+      
+      PLENÁRIO - ATO PROTELATÓRIO - APLICAÇÃO 
+      
+      EXCEPCIONAL - DENEGAÇÃO DA 
+      
+      SEGURANÇA. É legítima, em caráter 
+      
+      excepcional, a imposição de multa por litigância 
+      
+      de má-fé em processo penal quando 
+      
+      demonstrado comportamento abusivo e 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      protelatório por parte da defesa técnica, com 
+      
+      efetivo prejuízo à regularidade e à celeridade 
+      
+      processual. (DES. JOSE LUIZ DE MOURA 
+      
+      FALEIROS - VOGAL VENCIDO) (TJ-MG - 
+      
+      Mandado de Segurança: 
+      
+      16633732820258130000, Relator: Des.(a) 
+      
+      Wanderley Paiva, Data de Julgamento: 
+      
+      02/09/2025, Câmaras Criminais / 1ª CÂMARA 
+      
+      CRIMINAL, Data de Publicação: 
+      
+      03/09/2025)(grifo nosso) 
+      
+      A condenação do Impetrante representa, portanto, aplicação 
+      
+      indevida de analogia in malam partem, técnica interpretativa vedada pelo 
+      
+      ordenamento jurídico penal brasileiro. A ausência de previsão legal 
+      
+      expressa para multa por litigância de má-fé no processo penal militar 
+      
+      torna a condenação absolutamente nula, pois foi proferida em violação 
+      
+      ao princípio da legalidade e à vedação à analogia que protege a liberdade 
+      
+      individual contra sanções arbitrárias. 
+      
+      IV.4 - DA AFRONTA AO PRINCÍPIO DA LEGALIDADE: 
+      
+      A decisão combatida viola frontalmente o princípio da 
+      
+      legalidade, fundamento essencial do Estado Democrático de Direito e 
+      
+      garantia inviolável contra o arbítrio estatal. A condenação foi proferida 
+      
+      sem que lei anterior tivesse definido a conduta como ilícita penal e sem 
+      
+      que lei anterior tivesse cominado a sanção imposta. 
+      
+      O princípio da legalidade não é proteção exclusiva do direito 
+      
+      penal, mas se manifesta com intensidade máxima nesse ramo jurídico 
+      
+      porque está em jogo a liberdade individual. A CF, Art. 5º, LV assegura 
+      
+      aos acusados em geral o contraditório e ampla defesa, com os meios e 
+      
+      recursos a ela inerentes. Essa garantia constitucional pressupõe que o 
+      
+      acusado conheça antecipadamente quais são as consequências legais de 
+      
+      sua conduta. Se a lei não prevê sanção, o acusado não pode ser 
+      
+      condenado a sofrer essa sanção, ainda que a autoridade judiciária a 
+      
+      considere justa ou necessária. Permitir que o juiz crie sanções não 
+      
+      previstas em lei seria transformar o magistrado em legislador, violando a 
+      
+      separação de poderes e o princípio da legalidade. 
+      
+      A segurança jurídica, corolário do princípio da legalidade, exige 
+      
+      que as normas jurídicas sejam previsíveis e estáveis. O Impetrante, ao 
+      
+      exercer sua profissão de advogado, confiava que seria responsabilizado 
+      
+      apenas pelas sanções expressamente previstas em lei. A condenação a 
+      
+      multa não prevista em lei representa violação dessa confiança legítima e 
+      
+      da segurança jurídica que deve caracterizar o Estado Democrático de 
+      
+      Direito. 
+      
+      A afronta ao princípio da legalidade é ainda mais grave quando 
+      
+      se considera que a autoridade coatora não apenas criou sanção não 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      prevista em lei, mas também inverteu o ônus probatório, presumindo o 
+      
+      dolo do Impetrante sem permitir que este se defendesse adequadamente. 
+      
+      Essa presunção de culpabilidade viola o princípio da legalidade porque 
+      
+      impõe ao acusado obrigação de provar sua inocência, quando a lei exige 
+      
+      que seja o Estado a demonstrar a culpabilidade além de dúvida razoável. 
+      
+      A violação ao princípio da legalidade torna a condenação 
+      
+      absolutamente nula, pois foi proferida sem fundamento legal válido. 
+      
+      Nenhuma sanção pode ser imposta a cidadão sem que lei anterior a tenha 
+      
+      expressamente previsto. A condenação do Impetrante, portanto, 
+      
+      representa exercício arbitrário do poder judiciário e violação de garantia 
+      
+      fundamental que protege toda pessoa contra o arbítrio estatal. 
+      
+      IV.5 - DA COMPETÊNCIA EXCLUSIVA DA ORDEM DOS 
+      
+      ADVOGADOS DO BRASIL PARA APURAÇÃO DE EVENTUAL 
+      
+      INFRAÇÃO DISCIPLINAR: 
+      
+      A condenação do Defendente por litigância de má-fé, ainda que 
+      
+      fosse legalmente possível no processo penal, não poderia ter sido 
+      
+      proferida pela autoridade judiciária, pois a apuração de eventual infração 
+      
+      disciplinar de advogado é competência exclusiva e indelegável da Ordem 
+      
+      dos Advogados do Brasil. Ao condenar pessoalmente o defensor, usurpou 
+      
+      atribuição que a lei reserva exclusivamente ao órgão de classe 
+      
+      responsável pela fiscalização da conduta profissional dos advogados. 
+      
+      O ordenamento jurídico estabelece distinção clara entre 
+      
+      responsabilidade penal, responsabilidade civil e responsabilidade 
+      
+      disciplinar. Cada uma dessas esferas de responsabilidade possui órgão 
+      
+      competente específico para sua apuração. A responsabilidade disciplinar 
+      
+      de advogado, decorrente de condutas praticadas no exercício profissional, 
+      
+      é matéria que compete exclusivamente à Ordem dos Advogados do Brasil. 
+      
+      A jurisprudência é expressa ao afirmar que eventual 
+      
+      responsabilidade disciplinar decorrente de atos praticados no exercício 
+      
+      de suas funções deverá ser apurada pelo respectivo órgão de classe, a 
+      
+      quem o magistrado oficiará. Essa orientação jurisprudencial reflete a 
+      
+      estrutura constitucional e legal que confere à Ordem dos Advogados do 
+      
+      Brasil a exclusividade na apuração de infrações disciplinares de seus 
+      
+      membros. Vejamos a jurisprudência: 
+      
+      PROCESSUAL CIVIL. RECURSO EM MANDADO DE 
+      
+      SEGURANÇA. ATO JUDICIAL. IMPETRAÇÃO. 
+      
+      EXCEPCIONAL CABIMENTO. ILEGALIDADE, 
+      
+      TERATOLOGIA OU ABUSO DE PODER. ADVOGADO. 
+      
+      TERCEIRO INTERESSADO. SÚMULA N. 202/STJ. 
+      
+      LITIGÂNCIA DE MÁ-FÉ. IMPOSIÇÃO DE MULTA AO 
+      
+      PROFISSIONAL. IMPOSSIBILIDADE. RECURSO 
+      
+      PROVIDO. 1. É excepcional o cabimento de mandado 
+      
+      de segurança contra ato judicial impugnável por 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      recurso em relação ao qual se faz possível atribuir 
+      
+      efeito suspensivo. A impetração, nessa hipótese, 
+      
+      somente é admitida em casos de flagrante ilegalidade, 
+      
+      teratologia ou abuso de poder. 2. Os advogados, 
+      
+      públicos ou privados, e os membros da Defensoria 
+      
+      Pública e do Ministério Público não estão sujeitos 
+      
+      à aplicação de pena por litigância de má-fé em 
+      
+      razão de sua atuação profissional. Eventual 
+      
+      responsabilidade disciplinar decorrente de atos 
+      
+      praticados no exercício de suas funções deverá ser 
+      
+      apurada pelo respectivo órgão de classe ou 
+      
+      corregedoria, a quem o magistrado oficiará . 
+      
+      Aplicação do art. 77, § 6º, do CPC/2015. 
+      
+      Precedentes do STJ. 3 . A contrariedade direta ao 
+      
+      dispositivo legal antes referido e à jurisprudência 
+      
+      consolidada desta Corte Superior evidencia 
+      
+      flagrante ilegalidade e autoriza o ajuizamento do 
+      
+      mandado de segurança, em caráter excepcional. 4. 
+      
+      "A impetração de segurança por terceiro, contra ato 
+      
+      judicial, não se condiciona à interposição de recurso" 
+      
+      (Súmula n. 202/STJ) . O advogado, representante 
+      
+      judicial de seu constituinte, é terceiro interessado na 
+      
+      causa originária em que praticado o ato coator, e, 
+      
+      nessa condição, tem legitimidade para impetrar 
+      
+      mandado de segurança para defender interesse 
+      
+      próprio. 5. Recurso provido. (STJ - RMS: 59322 MG 
+      
+      2018/0298229-5, Relator.: Ministro ANTONIO 
+      
+      CARLOS FERREIRA, Data de Julgamento: 
+      
+      05/02/2019, T4 - QUARTA TURMA, Data de 
+      
+      Publicação: DJe 14/02/2019) 
+      
+      A competência exclusiva da Ordem dos Advogados do Brasil 
+      
+      não é mera formalidade processual, mas garantia fundamental de 
+      
+      proteção às prerrogativas da advocacia. Ao transferir para o Poder 
+      
+      Judiciário a competência para apurar infrações disciplinares de 
+      
+      advogados, criaria-se situação de conflito de interesses incompatível com 
+      
+      a independência técnica do defensor.  
+      
+      A aplicação de multa por litigância de má-fé diretamente ao 
+      
+      advogado, em razão de ato praticado no exercício da defesa técnica, 
+      
+      constitui manifesta usurpação da competência legalmente atribuída à 
+      
+      Ordem dos Advogados do Brasil para apuração de eventual 
+      
+      responsabilidade disciplinar. O magistrado pode, se entender presentes 
+      
+      indícios de infração ética, comunicar os fatos ao órgão de classe 
+      
+      competente, mas não lhe é dado substituir-se à OAB para impor sanção 
+      
+      disciplinar ou patrimonial ao advogado. Trata-se de matéria submetida à 
+      
+      reserva legal de competência, cuja inobservância acarreta nulidade 
+      
+      absoluta do ato, por violação ao art. 133 da Constituição Federal, ao 
+      
+      Estatuto da Advocacia e ao art. 77, § 6º, do Código de Processo Civil. 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      IV.6 – DA IMPOSSIBILIDADE DE APLICAÇÃO, POR 
+      
+      ANALOGIA, DAS SANÇÕES DOS ARTS. 80 E 81 DO CÓDIGO DE 
+      
+      PROCESSO CIVIL AO PROCESSO PENAL: 
+      
+      A controvérsia acerca da aplicação subsidiária dos arts. 80 e 81 
+      
+      do Código de Processo Civil ao processo penal vem sendo objeto de 
+      
+      intenso debate no Supremo Tribunal Federal. O ponto central dessa 
+      
+      discussão consiste em saber se normas sancionatórias de natureza civil 
+      
+      podem ser utilizadas, por analogia, para impor penalidades patrimoniais 
+      
+      em processo penal. 
+      
+      A resposta que vem sendo construída pela Segunda Turma do 
+      
+      Supremo Tribunal Federal é negativa. 
+      
+      Conforme ressaltado pelo Ministro Nunes Marques, ao 
+      
+      inaugurar divergência nos Embargos de Declaração no HC 256.222, a 
+      
+      multa prevista nos arts. 80, VII, e 81 do Código de Processo Civil possui 
+      
+      inequívoca natureza sancionatória, impondo obrigação patrimonial à 
+      
+      parte acusada no processo penal. Por essa razão, sua incidência depende 
+      
+      de expressa previsão legal, sendo vedada sua aplicação mediante 
+      
+      analogia, em respeito aos princípios da legalidade estrita, da ampla 
+      
+      defesa e da vedação da analogia in malam partem. 
+      
+      Na oportunidade, Sua Excelência destacou: 
+      
+      "A multa fixada nos termos dos arts. 80, VII, e 81 do 
+      
+      CPC possui caráter sancionatório, porquanto impõe 
+      
+      ônus financeiro à parte acusada no processo penal. (...) 
+      
+      Entendo ser inviável a aplicação de analogia em 
+      
+      prejuízo do réu, mediante invocação de dispositivo 
+      
+      sancionador previsto no Código de Processo Civil." 
+      
+      O voto esclarece que essa conclusão não representa 
+      
+      posicionamento isolado, mas reproduz entendimento já consolidado na 
+      
+      Segunda Turma do Supremo Tribunal Federal, construído a partir da 
+      
+      fundamentação adotada pelo Ministro Edson Fachin em diversos 
+      
+      julgamentos, dentre eles o RE 1.416.530 AgR, o ARE 1.503.130 AgR, o 
+      
+      ARE 1.508.061 AgR e o ARE 1.437.006 AgR, todos de relatoria do 
+      
+      Ministro André Mendonça. 
+      
+      Nesses precedentes, a Segunda Turma assentou que, ainda 
+      
+      que determinado comportamento processual possa revelar abuso do 
+      
+      direito de recorrer ou violação aos deveres de lealdade processual, 
+      
+      inexiste fundamento jurídico para impor sanção mediante aplicação 
+      
+      analógica de dispositivos do Código de Processo Civil, por se tratar 
+      
+      de medida incompatível com os princípios da legalidade, da ampla 
+      
+      defesa, do contraditório e da vedação à analogia in malam partem. 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      Vejamos o voto na integra: 
+      
+      O VOTO DO SENHOR MINISTRO NUNES MARQUES: 
+      
+      (...) Todavia, a multa fixada nos termos dos 
+      
+      arts. 80, VII, e 81 do CPC, aplicada pelo 
+      
+      ministro Flávio Dino, possui caráter sancionatório, 
+      
+      porquanto impõe ônus financeiro à parte acusada no 
+      
+      processo penal. 
+      
+      Quanto ao ponto, com a devida vênia, entendo ser 
+      
+      inviável a aplicação de analogia em prejuízo do réu, 
+      
+      mediante invocação de dispositivo sancionador 
+      
+      previsto no Código de Processo Civil. Esse 
+      
+      entendimento encontra respaldo na fundamentação 
+      
+      adotada pelo ministro Edson Fachin em diversos 
+      
+      votos proferidos na Segunda Turma: RE 
+      
+      1.416.530 AgR, ARE 1.503.130 AgR, ARE 1.508.061 
+      
+      AgR-segundo e ARE 1.437.006 AgR, todos da 
+      
+      relatoria do ministro André Mendonça. Desse último 
+      
+      extraio o seguinte trecho: 
+      
+      Ainda que o manejo de recursos penais por vezes 
+      
+      possa ter o nítido caráter protelatório, constituindo-
+      
+      se em abuso de direito e violação dos deveres de 
+      
+      lealdade processual e de comportamento ético, além 
+      
+      de comprometer a integridade do princípio da ampla 
+      
+      de defesa e do contraditório, não há condições para o 
+      
+      sancionamento na via da analogia, sem prejuízo da 
+      
+      certificação do trânsito em julgado e baixa dos autos. 
+      
+      Nessa esteira, vale mencionar, também, a doutrina 
+      
+      de Gomes Filho, Toron e Badaró: 
+      
+      3. Restrições à interpretação extensiva e à analogia. 
+      
+      O art. 3º do CPP não pode ser aplicado em todos os 
+      
+      seus termos. Não há como utilizar a interpretação 
+      
+      extensiva ou aplicar a analogia no que diz respeito a 
+      
+      normas que restrinjam a liberdade pessoal do 
+      
+      imputado ou que limitem o direito de defesa. [...] 
+      
+      Como emanação das garantias constitucionais da 
+      
+      presunção de inocência e da ampla defesa, as 
+      
+      disposições de leis processuais penais que limitem ou 
+      
+      restrinjam a liberdade do acusado ou o exercício do 
+      
+      direito de defesa devem receber interpretação 
+      
+      restritiva. Em outras palavras, em tal campo, estão 
+      
+      proibidas a interpretação extensiva e a analogia, 
+      
+      salvo in bonam parte, isto é, em favor do acusado ou 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      para beneficiá-lo. Também não será cabível, por 
+      
+      analogia, restringir direitos do acusado!  
+      
+      Do exposto, acompanho o eminente Relator quanto ao 
+      
+      não conhecimento dos embargos, mas peço vênia 
+      
+      para dele divergir em parte, a fim de afastar a 
+      
+      imposição da multa, sem prejuízo da certificação 
+      
+      imediata do trânsito do acórdão e da determinação de 
+      
+      baixa dos autos. 
+      
+      É como voto. 
+      
+      (HC 256222 AgR-ED, Relator(a): FLÁVIO DINO, 
+      
+      Tribunal Pleno, julgado em 19-08-2025, PROCESSO 
+      
+      ELETRÔNICO DJe-s/n DIVULG 07-10- 2025 PUBLIC 
+      
+      08-10-2025) 
+      
+      A fundamentação adotada pela Segunda Turma também 
+      
+      encontra respaldo na doutrina de Antônio Magalhães Gomes Filho, 
+      
+      Alberto Zacharias Toron e Gustavo Henrique Badaró, segundo a qual o 
+      
+      art. 3º do Código de Processo Penal não autoriza a utilização da analogia 
+      
+      ou da interpretação extensiva quando disso resultar restrição ao direito 
+      
+      de defesa ou agravamento da situação jurídica do acusado, sendo 
+      
+      admissível apenas a analogia in bonam partem. 
+      
+      Todavia, o caso dos autos apresenta situação ainda mais 
+      
+      grave. 
+      
+      Enquanto os precedentes acima discutem a possibilidade — já 
+      
+      considerada juridicamente questionável — de impor multa à própria 
+      
+      parte no processo penal, a decisão ora impugnada foi além: aplicou 
+      
+      diretamente a sanção ao advogado, em razão de ato praticado 
+      
+      exclusivamente no exercício da defesa técnica. 
+      
+      Ou seja, pretendeu-se estender ao advogado uma sanção cuja 
+      
+      própria incidência sobre a parte acusada é objeto de expressa resistência 
+      
+      jurisprudencial no Supremo Tribunal Federal. 
+      
+      A conclusão é inevitável. 
+      
+      Se a Segunda Turma do Supremo Tribunal Federal entende que 
+      
+      sequer o acusado pode sofrer sanção patrimonial fundada na aplicação 
+      
+      analógica dos arts. 80 e 81 do Código de Processo Civil, por configurar 
+      
+      analogia in malam partem, com muito maior razão não pode essa mesma 
+      
+      sanção ser imposta diretamente ao advogado, que não ocupa a posição 
+      
+      de parte processual, exerce função essencial à administração da justiça 
+      
+      (art. 133 da Constituição Federal) e possui regime constitucional e legal 
+      
+      próprio de responsabilização, disciplinado pelo Estatuto da Advocacia e 
+      
+      pela competência exclusiva da Ordem dos Advogados do Brasil. 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      A jurisprudência citada na própria decisão impugnada, 
+      
+      portanto, não legitima a condenação do Defendente. Ao contrário, 
+      
+      evidencia que o debate travado no Supremo Tribunal Federal diz respeito, 
+      
+      quando muito, à possibilidade de imposição da multa à parte no processo 
+      
+      penal. Não há, nos precedentes invocados, autorização para condenar 
+      
+      diretamente o advogado, substituindo-se o Poder Judiciário à 
+      
+      competência disciplinar da Ordem dos Advogados do Brasil. 
+      
+      Desse modo, se já se revela juridicamente controvertida a 
+      
+      imposição da multa prevista nos arts. 80 e 81 do Código de Processo Civil 
+      
+      ao próprio acusado, mostra-se absolutamente incompatível com a 
+      
+      Constituição Federal, com o Estatuto da Advocacia e com os princípios 
+      
+      que regem o processo penal a aplicação dessa mesma sanção diretamente 
+      
+      ao advogado, razão pela qual a condenação imposta ao Defendente deve 
+      
+      ser integralmente desconstituída. 
+      
+      IV. 7 - DA AUSÊNCIA DE FUNDAMENTAÇÃO QUANTO À 
+      
+      FIXAÇÃO DO VALOR DA MULTA: 
+      
+      A decisão que condenou o Impetrante ao pagamento de multa 
+      
+      no valor de R$ 8.105,00 (cinco salários-mínimos) carece absolutamente 
+      
+      de fundamentação quanto aos critérios utilizados para fixação desse 
+      
+      quantum. Não foi apresentado qualquer justificativa racional, 
+      
+      proporcional ou legal que permitisse compreender por que 
+      
+      especificamente esse valor foi escolhido, violando o dever constitucional 
+      
+      de motivação das decisões judiciais. 
+      
+      Cabe destacar que no âmbito do Processo Civil o valor é 
+      
+      estipulado pelo valor da causa, sendo mais um motivo da 
+      
+      incompatibilidade do uso da condenação de litigância de má fé no 
+      
+      processo penal militar já que não existe valor da causa ou proveito 
+      
+      econômico que balize o quantum para uma condenação.  
+      
+      A motivação das decisões judiciais não constitui mera 
+      
+      formalidade processual, mas exigência fundamental do estado de direito. 
+      
+      Toda decisão que imponha obrigação pecuniária a qualquer pessoa deve 
+      
+      ser acompanhada de fundamentação clara e suficiente que demonstre os 
+      
+      critérios utilizados para quantificação da sanção. Sem essa 
+      
+      fundamentação, a decisão torna-se arbitrária e incontrolável, impedindo 
+      
+      que a parte condenada compreenda as razões que levaram à fixação 
+      
+      daquele valor específico e impossibilitando o controle jurisdicional 
+      
+      adequado. 
+      
+      No caso concreto, a autoridade coatora simplesmente fixou a 
+      
+      multa em cinco salários-mínimos sem apresentar qualquer análise que 
+      
+      justificasse essa escolha. Não foram considerados elementos como a 
+      
+      capacidade econômica do Defendente, a gravidade da conduta alegada, a 
+      
+      extensão do prejuízo causado, ou qualquer outro critério objetivo que 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      pudesse fundamentar a quantificação. A decisão apresenta-se como ato 
+      
+      de vontade pura, destituído de fundamentação racional. 
+      
+      A falta de fundamentação quanto à fixação do valor da multa 
+      
+      impede que o Impetrante compreenda se a autoridade coatora considerou 
+      
+      sua situação econômica, se levou em conta a natureza da alegada 
+      
+      infração, ou se simplesmente aplicou valor arbitrário. Essa obscuridade 
+      
+      viola o direito fundamental de acesso à justiça e de compreensão das 
+      
+      decisões que afetam direitos e obrigações. Uma decisão que não explica 
+      
+      suas razões não pode ser considerada legítima nem controlável. 
+      
+      A arbitrariedade na fixação de sanções pecuniárias representa 
+      
+      violação grave da segurança jurídica. Quando a autoridade judiciária fixa 
+      
+      multa sem critérios explícitos e sem fundamentação adequada, cria 
+      
+      precedente perigoso que permite condenações desproporcionais e 
+      
+      infundadas. O Defendente não pode ser obrigado a pagar quantia 
+      
+      determinada sem que lhe seja explicado por que aquele valor específico 
+      
+      foi escolhido em detrimento de outros possíveis. 
+      
+      IV. 9 – SUBSIDIARIAMENTE, CASO SE ENTENDA 
+      
+      APLICÁVEL O CÓDIGO DE PROCESSO CIVIL, IMPÕE-SE A 
+      
+      OBSERVÂNCIA INTEGRAL DE SUAS GARANTIAS PROCESSUAIS, 
+      
+      INCLUSIVE DA VEDAÇÃO À CONDENAÇÃO DO ADVOGADO E DA 
+      
+      PROIBIÇÃO DE DECISÃO-SURPRESA 
+      
+      Apenas por argumentar, na remota hipótese de Vossa 
+      
+      Excelência entender possível a incidência subsidiária do Código de 
+      
+      Processo Civil ao presente procedimento, impõe-se reconhecer que essa 
+      
+      aplicação deve ocorrer de forma sistemática e integral, observando-se não 
+      
+      apenas os dispositivos que tratam dos deveres processuais das partes, 
+      
+      mas também todas as garantias asseguradas pelo próprio diploma 
+      
+      processual civil. 
+      
+      Não é juridicamente admissível selecionar isoladamente os arts. 
+      
+      80 e 81 do Código de Processo Civil para fundamentar a imposição de 
+      
+      sanção, ignorando, simultaneamente, as normas do mesmo Código que 
+      
+      protegem o contraditório, vedam decisões-surpresa e disciplinam a 
+      
+      responsabilidade processual do advogado. 
+      
+      O Código de Processo Civil de 2015 adotou o modelo do 
+      
+      processo cooperativo, estabelecendo o contraditório como verdadeiro 
+      
+      direito de influência sobre a formação da decisão judicial. 
+      
+      Nesse sentido, dispõe o art. 9º do CPC: 
+      
+      "Não se proferirá decisão contra uma das partes sem 
+      
+      que ela seja previamente ouvida." 
+      
+      Da mesma forma, estabelece o art. 10 do CPC: 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      "O juiz não pode decidir, em grau algum de jurisdição, 
+      
+      com base em fundamento a respeito do qual não se 
+      
+      tenha dado às partes oportunidade de se manifestar, 
+      
+      ainda que se trate de matéria sobre a qual deva 
+      
+      decidir de ofício." 
+      
+      Esses dispositivos consagram a vedação às chamadas decisões-
+      
+      surpresa, impondo ao magistrado o dever de oportunizar manifestação 
+      
+      prévia sempre que pretenda fundamentar decisão em circunstância que 
+      
+      possa produzir consequências desfavoráveis ao jurisdicionado. 
+      
+      No caso concreto, entretanto, ocorreu exatamente o contrário. 
+      
+      A multa foi aplicada antes mesmo da instauração deste 
+      
+      procedimento. 
+      
+      O Defendente somente foi chamado a exercer o contraditório 
+      
+      após já ter sido condenado ao pagamento da penalidade, evidenciando 
+      
+      manifesta violação aos arts. 9º e 10 do Código de Processo Civil, caso se 
+      
+      entenda pela sua incidência subsidiária. 
+      
+      Mas a incongruência torna-se ainda mais evidente quando se 
+      
+      observa que o próprio Código de Processo Civil estabelece expressa 
+      
+      limitação quanto à responsabilização do advogado. 
+      
+      O art. 79 do CPC dispõe que responde por perdas e danos 
+      
+      aquele que litigar de má-fé. 
+      
+      Todavia, ao disciplinar especificamente a responsabilidade do 
+      
+      patrono, o legislador estabeleceu regra diversa no art. 79, § 1º, e, 
+      
+      sobretudo, no art. 77, § 6º, segundo o qual: 
+      
+      "A violação ao disposto nos incisos IV e VI constitui 
+      
+      ato atentatório à dignidade da justiça, devendo o juiz 
+      
+      aplicar ao responsável multa de até vinte por cento do 
+      
+      valor da causa, de acordo com a gravidade da 
+      
+      conduta. 
+      
+      § 6º Aos advogados públicos ou privados e aos 
+      
+      membros da Defensoria Pública e do Ministério 
+      
+      Público não se aplica o disposto nos §§ 2º a 5º, 
+      
+      devendo eventual responsabilidade disciplinar ser 
+      
+      apurada pelo respectivo órgão de classe ou 
+      
+      corregedoria, ao qual o juiz oficiará." 
+      
+      A lógica adotada pelo Código é inequívoca. 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      Quando a suposta irregularidade decorrer da atuação 
+      
+      profissional do advogado, o magistrado não deve impor diretamente 
+      
+      sanções processuais pessoais ao patrono, mas, se entender pertinente, 
+      
+      comunicar os fatos ao órgão competente para apuração disciplinar. 
+      
+      Essa sistemática decorre do reconhecimento da independência 
+      
+      técnica da advocacia e harmoniza-se com o art. 133 da Constituição 
+      
+      Federal e com o Estatuto da Advocacia (Lei nº 8.906/94). 
+      
+      Ainda que se sustente que a multa aplicada decorreu dos arts. 
+      
+      80 e 81 do CPC, não se pode ignorar que a responsabilização pessoal do 
+      
+      advogado possui disciplina própria no mesmo diploma legal, a qual 
+      
+      prestigia a atuação institucional da Ordem dos Advogados do Brasil e 
+      
+      impede que o advogado seja diretamente sancionado pelo magistrado em 
+      
+      razão de atos praticados no exercício da representação processual, 
+      
+      ressalvadas as hipóteses expressamente previstas em lei. 
+      
+      Assim, admitir a incidência subsidiária do Código de Processo 
+      
+      Civil apenas para impor penalidade, desprezando as garantias do 
+      
+      contraditório prévio (arts. 9º e 10) e a disciplina específica da 
+      
+      responsabilidade do advogado (art. 77, § 6º), configuraria evidente 
+      
+      aplicação parcial e seletiva da legislação processual, em afronta aos 
+      
+      princípios da unidade do sistema jurídico, da boa-fé objetiva e da 
+      
+      segurança jurídica. 
+      
+      Em outras palavras, se o Código de Processo Civil é considerado 
+      
+      aplicável ao caso, deve sê-lo em sua integralidade. E, aplicado 
+      
+      integralmente, conduz inevitavelmente à nulidade da decisão por violação 
+      
+      ao contraditório e à impossibilidade de responsabilização direta do 
+      
+      advogado, impondo-se a remessa dos fatos ao órgão de classe competente 
+      
+      para eventual apuração disciplinar, jamais a manutenção da multa 
+      
+      pessoal imposta ao Defendente. 
+      
+      V. DOS PEDIDOS: 
+      
+      Diante do exposto, requer o Defendente a Vossa Excelência: 
+      
+      a) O acolhimento da presente defesa, para que seja 
+      
+      julgada improcedente a imputação de litigância de 
+      
+      má-fé formulada em seu desfavor; 
+      
+      b) O reconhecimento da inaplicabilidade dos arts. 80 
+      
+      e 81 do Código de Processo Civil ao Processo Penal 
+      
+      Militar, por ausência de previsão legal específica, 
+      
+      em respeito ao princípio da legalidade estrita, à 
+      
+      vedação da analogia in malam partem e à 
+      
+      orientação consolidada da Segunda Turma do 
+      
+      Supremo Tribunal Federal, afastando-se 
+      
+      integralmente a multa aplicada; 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      c) O reconhecimento da nulidade absoluta da 
+      
+      decisão que aplicou a multa ao Defendente, por 
+      
+      violação ao devido processo legal, ao contraditório 
+      
+      e à ampla defesa, diante da ausência de prévia 
+      
+      oitiva do advogado antes da imposição da sanção, 
+      
+      em afronta ao art. 5º, LIV e LV, da Constituição 
+      
+      Federal e, subsidiariamente, aos arts. 9º e 10 do 
+      
+      Código de Processo Civil, que vedam 
+      
+      expressamente as chamadas decisões-surpresa; 
+      
+      d) O reconhecimento de que eventual 
+      
+      responsabilização decorrente de atos praticados 
+      
+      no exercício da advocacia deve observar as 
+      
+      garantias constitucionais previstas no art. 133 da 
+      
+      Constituição Federal, bem como o regime jurídico 
+      
+      estabelecido pelo Estatuto da Advocacia, 
+      
+      preservando-se a independência técnica do 
+      
+      advogado e vedando-se a imposição de sanções 
+      
+      mediante meras presunções; 
+      
+      e) Subsidiariamente, caso Vossa Excelência entenda 
+      
+      possível a incidência do Código de Processo Civil, 
+      
+      requer seja ele aplicado em sua integralidade, 
+      
+      reconhecendo-se: (i) a nulidade da decisão por 
+      
+      violação aos arts. 9º e 10 do CPC, diante da 
+      
+      ausência de contraditório prévio; (ii) a incidência 
+      
+      do art. 77, § 6º, do CPC, que expressamente exclui 
+      
+      a aplicação das sanções processuais diretamente 
+      
+      ao advogado, determinando que eventual 
+      
+      responsabilidade disciplinar seja apurada 
+      
+      exclusivamente pelo órgão de classe competente, 
+      
+      mediante expedição de ofício, sem imposição de 
+      
+      multa pessoal pelo Juízo; 
+      
+      f) O reconhecimento de que, à época dos fatos, 
+      
+      inexistiam ferramenta institucional 
+      
+      disponibilizada à advocacia, regulamentação 
+      
+      específica, protocolo oficial, orientação dos 
+      
+      Tribunais ou diretriz da Ordem dos Advogados do 
+      
+      Brasil acerca da identificação de prompt injections 
+      
+      em documentos eletrônicos, circunstância que 
+      
+      afasta o elemento subjetivo indispensável à 
+      
+      configuração da litigância de má-fé, especialmente 
+      
+      considerando que o OpenDetector somente foi 
+      
+      disponibilizado posteriormente pelo Conselho 
+      
+      Federal da OAB justamente para suprir essa 
+      
+      lacuna tecnológica enfrentada pela advocacia. 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
+      Dol
+      
+      JONNAS RAMIRO
+      
+      ADVOCACIA & CONSULTORIA JURÍDICA
+      g) O reconhecimento de que a multa aplicada carece 
+      
+      de fundamentação concreta quanto ao seu valor, 
+      
+      em afronta ao dever constitucional de motivação 
+      
+      das decisões judiciais, previsto no art. 93, inciso 
+      
+      IX, da Constituição Federal, razão pela qual 
+      
+      também deve ser declarada nula; 
+      
+      h) Seja declarada a insubsistência de todos os efeitos 
+      
+      acessórios decorrentes da decisão impugnada, 
+      
+      tornando-se sem efeito a multa aplicada e as 
+      
+      comunicações dela decorrentes, especialmente 
+      
+      aquelas dirigidas à Ordem dos Advogados do 
+      
+      Brasil e ao Ministério Público Militar, por 
+      
+      constituírem atos dependentes da validade da 
+      
+      sanção principal; 
+      
+      i) Requer, por fim, a produção de todos os meios de 
+      
+      prova admitidos em direito, especialmente prova 
+      
+      documental complementar, prova pericial, prova 
+      
+      testemunhal, depoimentos, esclarecimentos 
+      
+      técnicos, juntada de pareceres especializados e 
+      
+      demais provas que se mostrarem necessárias ao 
+      
+      completo esclarecimento dos fatos. 
+      
+      Nestes termos, 
+      
+      Pede deferimento. 
+      
+      Teresina/PI, 21 de julho de 2026. 
+      
+      _________Assinado Eletronicamente________ 
+      
+      JONNAS RAMIRO ARAÚJO SOARES 
+      
+      OAB/PI nº 9.038 / OAB/MA nº 28.910-A 
+      8 Jonnas Ramiro Araújo Soares 9 [TELEFONE SUPRIMIDO] Mjonnassoaresanotmail.com
+      OAB/P| 9.038 OAB/MA 28.910-A O ajonnasramiro 9 R. Lisandro Nogueira 1625, Prédio Suzana Center, Sala 10
+      Bairro Centro, Teresina/PI
