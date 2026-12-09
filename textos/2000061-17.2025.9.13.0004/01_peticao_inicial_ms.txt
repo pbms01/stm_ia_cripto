@@ -5,8 +5,7 @@ CHAVES,KON E SOUZA
       AO JUÍZO DA JUSTIÇA MILITAR DE MINAS GERAIS
       
       Willian Pereira da Silva, brasileiro, solteiro, policial militar, [RG SUPRIMIDO]
-      SSP/MG, CPF [CPF SUPRIMIDO], residente de domiciliado na rua Araripe, 125, Goiânia,
-      Belo Horizonte/MG, [CEP SUPRIMIDO], representado por seus advogados (procuração
+      SSP/MG, CPF [CPF SUPRIMIDO], residente de domiciliado [ENDEREÇO SUPRIMIDO], [CEP SUPRIMIDO], representado por seus advogados (procuração
       anexa) que possuem endereço profissional na av. Getúlio Vargas, 874, sala 407, Savassi,
       Belo Horizonte/MG e endereço eletrônico: christianOcksadvgados.com.br, vem,
       respeitosamente, com fulcro no artigo 5º, LXIX, da CR/88 e artigo 1º e seguintes da Lei

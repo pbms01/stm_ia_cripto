@@ -30,7 +30,7 @@ REGRAS = [
     ("EMAIL", re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")),
     # Endereço residencial: do gatilho até a próxima vírgula seguida de palavra-chave
     # de qualificação, ou até 160 caracteres. Endereços de órgãos não usam esses gatilhos.
-    ("ENDERECO", re.compile(r"(?i)\b(resid(e|ente|entes|indo)(\s+e\s+domiciliad[oa]s?)?|domiciliad[oa]|com\s+endere[çc]o)\s+(n[ao]s?|à|em)\s+(?-i:[A-ZÀ-Ý0-9])[^;]{5,160}?(?=,?\s*(\bCEP\b|\btelefone\b|\bfone\b|\bcelular\b|\be-mail\b|\[CEP|\[TELEFONE|\bonde\b|\bpodendo\b|\bpela\s+pr[aá]tica\b|\bpelos\s+fatos\b|\bvisando\b|\b(foi|foram|vem|vêm|por|que|tendo|sendo|acusad[oa]|denunciad[oa]|brasileir[oa]|qualificad[oa]|atualmente)\b|\.\s))")),
+    ("ENDERECO", re.compile(r"(?i)\b(resid(e|ente|entes|indo)(\s+e\s+domiciliad[oa]s?)?|domiciliad[oa]|com\s+endere[çc]o)\s+(n[ao]s?|à|em)\s+(?:(?-i:[A-ZÀ-Ý0-9])|(?:rua|avenida|av\.|travessa|alameda|estrada|rodovia)\s)[^;]{5,160}?(?=,?\s*(\bCEP\b|\btelefone\b|\bfone\b|\bcelular\b|\be-mail\b|\[CEP|\[TELEFONE|\bonde\b|\bpodendo\b|\bpela\s+pr[aá]tica\b|\bpelos\s+fatos\b|\bvisando\b|\b(foi|foram|vem|vêm|por|que|tendo|sendo|acusad[oa]|denunciad[oa]|brasileir[oa]|qualificad[oa]|atualmente)\b|\.\s))")),
     # Logradouro com número, onde quer que apareça (qualificação, local do fato,
     # escritório). A regra de endereço acima falha quando a qualificação quebra
     # linha ou usa "endereço:"; esta pega o logradouro em si. O tipo de via é
@@ -42,7 +42,7 @@ REGRAS = [
     # linha e hifenização no meio dos nomes, por isso \s e hífen entram na classe.
     ("FILIACAO", re.compile(r"(?i)\bfilh[oa]s?\s+de\s+[A-ZÀ-Ý][^,;()]{2,140}?(?=\s*[,;)]|\s+natural|\s+nascid|\s+(RG|CPF|portador|resid|inscrit))")),
     # Data de nascimento, por extenso ou numérica.
-    ("NASCIMENTO", re.compile(r"(?i)\b(nascid[oa]s?\s+(em|aos)|data de nascimento:?)\s+(\d{1,2}\s*[./]\s*\d{1,2}\s*[./]\s*\d{2,4}|\d{1,2}\s+de\s+[a-zç]+\s+de\s+\d{4})")),
+    ("NASCIMENTO", re.compile(r"(?i)\b(nascid[oa]s?\s+(em|aos)|data de nascimento:?|anos\s+de\s+idade\s*\()\s*(\d{1,2}\s*[./]\s*\d{1,2}\s*[./]\s*\d{2,4}|\d{1,2}\s+de\s+[a-zç]+\s+de\s+\d{4})")),
 ]
 
 def mascarar(texto, cont):

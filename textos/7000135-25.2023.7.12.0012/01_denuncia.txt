@@ -12,10 +12,10 @@ MINISTÉRIO	PÚBLICO	DA	UNIÃO
       
       Consta	 do	 incluso	 Inquérito	 Policial	 Militar	 que	 no	 interior	 do	 1º	 Batalhão	 de	 Operações	 Ribeirinhas,	 em	 Manaus/AM,	 no	 período
       compreendido	entre	o	segundo	semestre	de	2018	e	o	primeiro	semestre	de	2019,	os	nacionais	SO	RM1	FN	ES	JOSÉ	BOSCO	DE	ARAÚJO,
-      brasileiro,	filiação [SUPRIMIDA],	com	61	anos	de	idade	(06/05/1961),	portador	da	cédula	de	[RG SUPRIMIDO]	 MB	 e	 CPF	 nº	 [CPF SUPRIMIDO],	 residente	 na	 rua	 Amazonas,	 173,	 Educandos,	 Manaus-AM,	 2º	 SG	 RM1	 FN	 ES	 ANSELMO
-      FERREIRA	MATOS,	brasileiro,	 filiação [SUPRIMIDA],	com	60	anos	de	 idade	 (24/08/1962),
+      brasileiro,	filiação [SUPRIMIDA],	com	61	anos	de	idade	([DATA SUPRIMIDA]),	portador	da	cédula	de	[RG SUPRIMIDO]	 MB	 e	 CPF	 nº	 [CPF SUPRIMIDO],	 residente [ENDEREÇO SUPRIMIDO], Manaus-AM,	 2º	 SG	 RM1	 FN	 ES	 ANSELMO
+      FERREIRA	MATOS,	brasileiro,	 filiação [SUPRIMIDA],	com	60	anos	de	 idade	 ([DATA SUPRIMIDA]),
       portador	do	CPF	nº	[CPF SUPRIMIDO],	residente [ENDEREÇO SUPRIMIDO],	[CEP SUPRIMIDO],	e	2º	SG	FN	EF
-      JOSÉ	GARCIA	JÚNIOR,	brasileiro,	filiação [SUPRIMIDA],	com	43	anos	de	idade	(27/09/1979),	portador	do	CPF
+      JOSÉ	GARCIA	JÚNIOR,	brasileiro,	filiação [SUPRIMIDA],	com	43	anos	de	idade	([DATA SUPRIMIDA]),	portador	do	CPF
       nº	[CPF SUPRIMIDO],	 residente	na	Rua	Comandante	Ferraz,	nº	08-A,	Betânia,	Manaus/AM,	 induziram	e	mantiveram	em	erro	os	militares	ao
       final	 nominados,	 obtendo	 vantagem	 ilícita	 mediante	 artifício,	 ardil	 ou	 qualquer	 outro	 meio	 fraudulento,	 conforme	 valores	 abaixo
       discriminados	em	Relatório	de	Análise	nº	190/2022/SPAI/DA.
@@ -392,8 +392,7 @@ MINISTÉRIO	PÚBLICO	DA	UNIÃO
       
       SD	CLEBER	WELLERSON	DE	SOUSA	BOLORIN,	qualificado	no	Evento	93,	ANEXO2,	Página	8;
       
-      SD	BRENDO	BEZERRA	DE	LIMA,	 qualificado	 no	Evento	 93,	ANEXO3,	Página	 19,	 residente	 na	 rua	 38,	 nº	 220,	 bairro	Cidade	Nova,
-      Manaus/AM.
+      SD	BRENDO	BEZERRA	DE	LIMA,	 qualificado	 no	Evento	 93,	ANEXO3,	Página	 19,	 residente [ENDEREÇO SUPRIMIDO].
       
       Manaus,	data	da	assinatura	eletrônica.
       
