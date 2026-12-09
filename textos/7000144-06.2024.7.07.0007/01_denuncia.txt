@@ -486,7 +486,7 @@ portador do CPF nº [CPF SUPRIMIDO], nascido em [DATA SUPRIMIDA], filiação [SU
 
 [LOGRADOURO SUPRIMIDO], PONTA NEGRA, [CEP SUPRIMIDO], cidade de
 
-NATAL/RN, telefone 28998853069, e-mail gabriel machado.fernandes@eb.mil.br.
+NATAL/RN, telefone [TELEFONE SUPRIMIDO], e-mail gabriel machado.fernandes@eb.mil.br.
 
 TESTEMUNHAS:
 
@@ -494,7 +494,7 @@ TESTEMUNHAS:
 
 Inf (Cmt), portador do CPF nº [CPF SUPRIMIDO], nascido em [DATA SUPRIMIDA], filiação [SUPRIMIDA], domiciliado no(a) [LOGRADOURO SUPRIMIDO], vila militar, Centro, [CEP SUPRIMIDO], cidade de PAULO AFONSO/BA, telefone
 
-75981513827, e-mail matiasjunior.valdenor@eb.mil.br;
+[TELEFONE SUPRIMIDO], e-mail matiasjunior.valdenor@eb.mil.br;
 
 2) Maj RENATO FERREIRA COELHO JÚNIOR, militar, servindo no 24º BIS, portador
 
@@ -502,7 +502,7 @@ do CPF nº [CPF SUPRIMIDO], nascido em [DATA SUPRIMIDA], filiação [SUPRIMIDA],
 
 no(a) Rua 01, casa 04, Conjunto São José, Bairro João Paulo, [CEP SUPRIMIDO], cidade
 
-de SÃO LUÍS/MA, telefone 11998862728, e-mail [EMAIL SUPRIMIDO];
+de SÃO LUÍS/MA, telefone [TELEFONE SUPRIMIDO], e-mail [EMAIL SUPRIMIDO];
 
 3) 2º Sgt EDUARDO ALEXANDRE QUINEBRE ALVES, militar, servindo no 7º BE
 
@@ -510,7 +510,7 @@ Cmb, portador do CPF nº [CPF SUPRIMIDO], nascido em [DATA SUPRIMIDA], filiaçã
 
 2090, Nova Descoberta, [CEP SUPRIMIDO], cidade de NATAL/RN, telefone
 
-87988572262, e-mail [EMAIL SUPRIMIDO];
+[TELEFONE SUPRIMIDO], e-mail [EMAIL SUPRIMIDO];
 
 4) ex-3º Sgt LUCAS WILLIAM ANDRADE COSTA, ex-militar, portador do CPF nº
 
@@ -518,12 +518,12 @@ Cmb, portador do CPF nº [CPF SUPRIMIDO], nascido em [DATA SUPRIMIDA], filiaçã
 
 Amarante, [CEP SUPRIMIDO], cidade de SÃO GONÇALO DO AMARANTE/RN, telefone
 
-84991552896, e-mail [EMAIL SUPRIMIDO];
+[TELEFONE SUPRIMIDO], e-mail [EMAIL SUPRIMIDO];
 
 5) Cb PATRIK PEREIRA FERREIRA, militar, servindo no 7º BE Cmb, portador do CPF
 
 nº [CPF SUPRIMIDO], nascido em [DATA SUPRIMIDA], filiação [SUPRIMIDA], domiciliado no(a) Trav. Roldão A Botelho, 5,
-Lagoa Nova, cidade de NATAL/RN, telefone 84981849976, e-mail
+Lagoa Nova, cidade de NATAL/RN, telefone [TELEFONE SUPRIMIDO], e-mail
 
 [EMAIL SUPRIMIDO];
 
@@ -531,13 +531,13 @@ Lagoa Nova, cidade de NATAL/RN, telefone 84981849976, e-mail
 
 nº [CPF SUPRIMIDO], nascido em [DATA SUPRIMIDA], filiação [SUPRIMIDA], domiciliado no(a) [LOGRADOURO SUPRIMIDO], PONTA NEGRA, [CEP SUPRIMIDO], cidade de NATAL/RN, telefone
 
-84996284287, e-mail [EMAIL SUPRIMIDO];
+[TELEFONE SUPRIMIDO], e-mail [EMAIL SUPRIMIDO];
 
 7) Sd KAUÃ CAVALCANTI BARBOSA, militar, servindo no 7º BE Cmb, portador do
 
 CPF nº [CPF SUPRIMIDO], nascido em [DATA SUPRIMIDA], filiação [SUPRIMIDA], domiciliado no(a) [LOGRADOURO SUPRIMIDO],
 
-POTENGI, [CEP SUPRIMIDO], cidade de NATAL/RN, telefone 84992207728, e-mail
+POTENGI, [CEP SUPRIMIDO], cidade de NATAL/RN, telefone [TELEFONE SUPRIMIDO], e-mail
 
 [EMAIL SUPRIMIDO]; e
 
@@ -547,4 +547,4 @@ CPF nº [CPF SUPRIMIDO], nascido em [DATA SUPRIMIDA], filiação [SUPRIMIDA], do
 
 2174, Dix-Sept Rosado, [CEP SUPRIMIDO], cidade de NATAL/RN, telefone
 
-84987412456, e-mail [EMAIL SUPRIMIDO].
+[TELEFONE SUPRIMIDO], e-mail [EMAIL SUPRIMIDO].

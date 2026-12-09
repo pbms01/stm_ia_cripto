@@ -29,8 +29,8 @@ As fichas IA01 a IA18, CR01 a CR06, R01 e R02 foram conferidas nos autos pelo Co
 
 Não verificado, e marcado como tal nas fichas:
 
-- CR07, CR08, CR09 e R04 vêm de fonte jornalística; número do processo, capitulação exata e desfecho não foram localizados. A base do TJMRS exige reCAPTCHA e o caso do RS depende de consulta manual.
-- R03 vem de ementa reproduzida pelo CJPol, sem conferência do acórdão.
+- CR07 foi conferido nos autos (0070086-18.2021.9.21.0001, absolvição em 17/11/2022). CR08 tem dados de consulta processual ainda não conferidos nas peças, com a ação principal em segredo de justiça; CR09 e R04 seguem só com fonte jornalística.
+- R03 foi conferido nos autos (extrato de ata e acórdão do STM).
 - O teor dos arts. 296 e 502 do CPPM (IA01, IA02 e IA06) foi tomado das decisões que os aplicaram; o texto compilado do Planalto não abriu até esses artigos em 8 e 9/12/2026.
 - A ferramenta de detecção de comandos ocultos que a OAB teria disponibilizado em julho de 2026, alegada pela defesa em IA09.
 - Algumas fichas não têm data exata ou pena porque o levantamento não as registrou; a coluna `pendencias` diz quais.

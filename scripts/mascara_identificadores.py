@@ -24,6 +24,8 @@ REGRAS = [
     ("TELEFONE", re.compile(r"\(\s?\d{2}\s?\)\s*9?\s*\.?\s*\d{4,5}\s*[.\-]?\s*\d{4}")),
     # Celular sem DDD entre parênteses (9XXXX-XXXX); o 9 inicial reduz falso positivo.
     ("TELEFONE", re.compile(r"(?<![\d-])9\d{4}-\d{4}(?![\d-])")),
+    # DDD e celular sem parênteses (51-999898709 ou 51 99989-8709).
+    ("TELEFONE", re.compile(r"(?<![\d.-])\d{2}\s*-?\s*9\d{4}-?\d{4}(?![\d-])")),
     ("CEP", re.compile(r"(?i)\bCEP\s*:?\s*\d{2}\.?\d{3}\s?-\s?\d{3}")),
     ("EMAIL", re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")),
     # Endereço residencial: do gatilho até a próxima vírgula seguida de palavra-chave

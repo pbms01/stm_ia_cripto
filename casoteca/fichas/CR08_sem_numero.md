@@ -8,13 +8,13 @@ Processo não localizado (Justiça Militar de Goiás, ação penal militar), dec
 
 **Papel da tecnologia.** cripto como pretexto da fraude
 
-**Capitulação ou base da sanção.** estelionato
+**Capitulação ou base da sanção.** estelionato (CPM, art. 251)
 
-**Solução.** preventiva, denúncia e bloqueio de bens no Brasil e no exterior em julho de 2022; desfecho não localizado
+**Solução.** duas ações penais por estelionato (CPM, art. 251) na Auditoria Militar de Goiânia; a principal, com cerca de 20 vítimas, corre em segredo de justiça, com julgamento marcado para 19/5/2026 e resultado não publicado; na outra, a tese de incompetência foi rejeitada
 
 **Prova técnica.** desconhecida
 
-**Ponto para análise.** primeiro ato de constrição patrimonial encontrado na Justiça Militar em caso cripto
+**Ponto para análise.** nos autos a captação aparece como apostas na BET365; a criptomoeda só aparece na imprensa, o que enfraquece o caso como exemplo de cripto e o aproxima dos contrastes
 
 **Tópicos do curso.** 9, 10
 
@@ -24,6 +24,6 @@ Processo não localizado (Justiça Militar de Goiás, ação penal militar), dec
 
 **Levantamento.** https://claude.ai/artifact/QAeDvvM8He5xrrZbkgUmPB
 
-**Verificação.** NÃO VERIFICADO nos autos: só fonte jornalística
+**Verificação.** NÃO VERIFICADO por esta casoteca: dados de consulta processual feita pela pesquisa do levantamento cripto em 9/12/2026, sem leitura das peças aqui
 
-**Pendências.** número do processo, se o bloqueio alcançou criptoativos e desfecho
+**Pendências.** número dos processos, resultado do julgamento de 19/5/2026 (segredo de justiça)

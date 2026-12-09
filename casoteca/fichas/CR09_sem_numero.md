@@ -24,4 +24,4 @@ Processo não localizado (PMDF (IPM na Corregedoria) e MPDFT/GAECO (Operação M
 
 **Verificação.** NÃO VERIFICADO nos autos: só fonte jornalística
 
-**Pendências.** número do IPM e da ação, capitulação e desfecho
+**Pendências.** número do IPM e da ação, capitulação e desfecho; nenhum processo público localizado na consulta de 9/12/2026

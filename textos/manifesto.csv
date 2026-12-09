@@ -1,4 +1,7 @@
 caso,processo,arquivo,tipo,data_documento,documento_id,nome_original,procedencia,caracteres,data_leitura
+CR07,0070086-18.2021.9.21.0001,0070086-18.2021.9.21.0001/01_denuncia.txt,denuncia,2021-02-10,5f2dd862-9e2c-56c2-ac2d-b317159f53ef,0070529-03.2020 corrupcao passiva Cel.Regis.pdf,Texto nativo do PJe,4924,2026-12-09
+CR07,0070086-18.2021.9.21.0001,0070086-18.2021.9.21.0001/02_alegacoes_finais_defesa.txt,alegacoes_finais_defesa,2022-06-27,63f3561c-0f9f-5233-a8af-d01f345407a3,RAZOES FINAIS DE DEFESA.pdf,Texto nativo do PJe,33857,2026-12-09
+CR07,0070086-18.2021.9.21.0001,0070086-18.2021.9.21.0001/03_sentenca.txt,sentenca,2022-11-21,2104efb8-e3b9-5b06-8e18-c3d1f6906969,gproc_710006142448.html,Texto nativo do PJe,18668,2026-12-09
 IA08,0800018-36.2026.9.26.0020,0800018-36.2026.9.26.0020/01_peticao_inicial.txt,peticao_inicial,2026-03-07,eb15c49a-7b1f-58c4-aed7-38f9d1b7fb30,Petição Inicial (Outras).pdf,Texto nativo do PJe,123028,2026-12-09
 IA08,0800018-36.2026.9.26.0020,0800018-36.2026.9.26.0020/02_emenda_inicial.txt,emenda_inicial,2026-03-09,73fe04c7-c94a-592f-9910-324070fb9370,Emenda à Inicial.pdf,Texto nativo do PJe,12284,2026-12-09
 IA08,0800018-36.2026.9.26.0020,0800018-36.2026.9.26.0020/03_decisao_liminar.txt,decisao_liminar,2026-03-08,a6aec67a-ae0c-5af0-8a1e-5e01799c7e35,Decisão Parcial de Mérito.html,Texto nativo do PJe,23272,2026-12-09
